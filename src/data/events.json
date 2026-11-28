@@ -192,7 +192,7 @@
       }
     ],
     "cardFetchError": null,
-    "cardCheckedAt": "2026-11-27T00:44:41.972Z",
+    "cardCheckedAt": "2026-11-28T19:40:11.161Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -340,6 +340,18 @@
           "Bruno Gustavo da Silva vs. Jafel Filho",
           "Marco Tulio vs. Park Jun-yong"
         ]
+      },
+      {
+        "checkedAt": "2026-11-28T19:40:11.161Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
+        "added": [
+          "Bruno Silva vs. Jafel Filho",
+          "JunYong Park vs. Marco Tulio"
+        ],
+        "removed": [
+          "Bruno Gustavo da Silva vs. Jafel Filho",
+          "Marco Tulio vs. Park Jun-yong"
+        ]
       }
     ],
     "espnEventId": "600062700",
@@ -349,7 +361,7 @@
     "country": "Saudi Arabia",
     "programmingStartUTC": "2026-12-05T15:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
-    "scheduleCheckedAt": "2026-11-27T00:44:41.972Z",
+    "scheduleCheckedAt": "2026-11-28T19:40:11.161Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc",
     "cardSupplement": null,
     "bg": "#FFD600",
@@ -445,6 +457,30 @@
         "segmentInferred": true,
         "f1Id": "quentin-pasley",
         "f2Id": "junior-tafa"
+      },
+      {
+        "f1": "Roque Conceição",
+        "f2": "Nilson Rojas",
+        "sourceFightId": "401936140",
+        "weightClass": "Flyweight",
+        "bout": "prelim",
+        "order": 6,
+        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true
+      },
+      {
+        "f1": "Jacqueline Cavalcanti",
+        "f2": "Michelle Montague",
+        "sourceFightId": "401936998",
+        "weightClass": "W Bantamweight",
+        "bout": "prelim",
+        "order": 7,
+        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "jacqueline-cavalcanti",
+        "f2Id": "michelle-montague"
       }
     ],
     "cardHistory": [
@@ -560,10 +596,20 @@
           "Jacqueline Cavalcanti vs. Michelle Montague",
           "Roque Conceição Jr. vs. Nilson Rojas"
         ]
+      },
+      {
+        "checkedAt": "2026-11-28T19:40:11.238Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
+        "added": [
+          "Roque Conceição vs. Nilson Rojas"
+        ],
+        "removed": [
+          "Roque Conceição Jr. vs. Nilson Rojas"
+        ]
       }
     ],
     "espnEventId": "600061401",
-    "cardCheckedAt": "2026-11-27T00:44:42.044Z",
+    "cardCheckedAt": "2026-11-28T19:40:11.238Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
     "cardSource": "ESPN",
     "cardFetchError": null,
@@ -572,7 +618,7 @@
     "country": "USA",
     "programmingStartUTC": "2026-12-12T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-    "scheduleCheckedAt": "2026-11-27T00:44:42.044Z",
+    "scheduleCheckedAt": "2026-11-28T19:40:11.238Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
     "cardSupplement": null,
     "bg": "#E53935",
@@ -759,7 +805,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-11-27T00:44:42.139Z",
+    "cardCheckedAt": "2026-11-28T19:40:11.313Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -863,6 +909,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-11-28T19:40:11.313Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -874,7 +930,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T23:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-11-27T00:44:42.139Z",
+    "scheduleCheckedAt": "2026-11-28T19:40:11.313Z",
     "cardSupplement": null,
     "bg": "#7B1FA2",
     "color": "#fff"
