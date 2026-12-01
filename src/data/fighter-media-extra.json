@@ -24,5 +24,22 @@
       "athleteSlug": "matthieu-letho-duclos",
       "provider": "UFC"
     }
+  },
+  {
+    "name": "Cam Nelson",
+    "slug": "cam-nelson",
+    "img": "/fighters/cam-nelson.webp",
+    "photoSource": {
+      "profileUrl": "https://www.ufc.com/athlete/cam-nelson",
+      "provider": "UFC",
+      "athleteName": "Cam Nelson",
+      "athleteSlug": "cam-nelson",
+      "sourceImages": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NELSON_CAM_R_08-29.png?itok=Sjvpig8N",
+        "https://ufc.com/images/styles/teaser/s3/2026-08/NELSON_CAM_08-29.png?h=a30e7339&itok=9kbRQtnS"
+      ],
+      "imageUrl": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/NELSON_CAM_R_08-29.png?itok=Ab4vpdkS",
+      "checkedAt": "2026-12-01T01:19:22.703Z"
+    }
   }
 ]

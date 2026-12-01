@@ -6,12 +6,12 @@
     "importancia": "INFERIDA, no publicada por Wikipedia: titulo si las notas mencionan campeonato, main-event si el apellido aparece en el nombre del evento, main-card por defecto. El campo importanciaInferida lo marca.",
     "orden": "peleas[] va en orden cronologico ascendente (la mas antigua primero)."
   },
-  "actualizado": "2026-11-29T20:02:32.847Z",
+  "actualizado": "2026-12-01T01:19:21.177Z",
   "peleadores": {
     "charles-oliveira": {
       "ufcStatsId": "07225ba28ae309b6",
       "wikipedia": "Charles_Oliveira",
-      "actualizado": "2026-11-29T20:02:16.727Z",
+      "actualizado": "2026-12-01T01:18:38.481Z",
       "recordWiki": "36-11",
       "bio": {
         "nacimiento": "1989-10-17",
@@ -1757,7 +1757,7 @@
     "tom-aspinall": {
       "ufcStatsId": "399afbabc02376b5",
       "wikipedia": "Tom_Aspinall",
-      "actualizado": "2026-11-29T20:02:23.571Z",
+      "actualizado": "2026-12-01T01:19:13.246Z",
       "recordWiki": "15-3",
       "bio": {
         "nacimiento": "1993-04-11",
@@ -2083,7 +2083,7 @@
     "sean-strickland": {
       "ufcStatsId": "0d8011111be000b2",
       "wikipedia": "Sean_Strickland",
-      "actualizado": "2026-11-23T23:31:47.504Z",
+      "actualizado": "2026-12-01T01:18:56.055Z",
       "recordWiki": "31-7",
       "bio": {
         "nacimiento": "1991-02-27",
@@ -2713,7 +2713,7 @@
     "islam-makhachev": {
       "ufcStatsId": "275aca31f61ba28c",
       "wikipedia": "Islam_Makhachev",
-      "actualizado": "2026-11-23T23:31:47.837Z",
+      "actualizado": "2026-12-01T01:18:56.603Z",
       "recordWiki": "29-1",
       "bio": {
         "nacimiento": null,
@@ -3215,7 +3215,7 @@
     "justin-gaethje": {
       "ufcStatsId": "9e8f6c728eb01124",
       "wikipedia": "Justin_Gaethje",
-      "actualizado": "2026-11-23T23:31:48.166Z",
+      "actualizado": "2026-12-01T01:18:57.233Z",
       "recordWiki": "28-5",
       "bio": {
         "nacimiento": "1988-11-14",
@@ -3765,7 +3765,7 @@
     "alexander-volkanovski": {
       "ufcStatsId": "e1248941344b3288",
       "wikipedia": "Alexander_Volkanovski",
-      "actualizado": "2026-11-23T23:31:48.513Z",
+      "actualizado": "2026-12-01T01:18:57.758Z",
       "recordWiki": "29-4",
       "bio": {
         "nacimiento": "1988-09-29",
@@ -4315,7 +4315,7 @@
     "petr-yan": {
       "ufcStatsId": "d661ce4da776fc20",
       "wikipedia": "Petr_Yan",
-      "actualizado": "2026-11-23T23:31:48.845Z",
+      "actualizado": "2026-12-01T01:18:58.251Z",
       "recordWiki": "21-5",
       "bio": {
         "nacimiento": "1993-02-11",
@@ -4753,7 +4753,7 @@
     "joshua-van": {
       "ufcStatsId": "17e97649403ba428",
       "wikipedia": "Joshua_Van",
-      "actualizado": "2026-11-23T23:31:49.174Z",
+      "actualizado": "2026-12-01T01:18:58.729Z",
       "recordWiki": "18-2",
       "bio": {
         "nacimiento": "2001-10-10",
@@ -5095,7 +5095,7 @@
     "curtis-blaydes": {
       "ufcStatsId": "fa6796c55d6c5440",
       "wikipedia": "Curtis_Blaydes",
-      "actualizado": "2026-11-23T23:31:49.522Z",
+      "actualizado": "2026-12-01T01:18:59.141Z",
       "recordWiki": "20-6",
       "bio": {
         "nacimiento": "1991-02-18",
@@ -5549,7 +5549,7 @@
     "sergei-pavlovich": {
       "ufcStatsId": "f14cf73e51b29254",
       "wikipedia": "Sergei_Pavlovich",
-      "actualizado": "2026-11-29T20:02:15.776Z",
+      "actualizado": "2026-12-01T01:18:36.971Z",
       "recordWiki": "21-3",
       "bio": {
         "nacimiento": "1992-05-13",
@@ -6265,7 +6265,7 @@
     "alexander-volkov": {
       "ufcStatsId": "279566840aa55bf2",
       "wikipedia": "Alexander_Volkov_(fighter)",
-      "actualizado": "2026-11-23T23:31:50.737Z",
+      "actualizado": "2026-12-01T01:19:00.485Z",
       "recordWiki": "41-11",
       "bio": {
         "nacimiento": "1988-10-24",
@@ -7119,7 +7119,7 @@
     "alex-pereira": {
       "ufcStatsId": "e5549c82bfb5582d",
       "wikipedia": "Alex_Pereira",
-      "actualizado": "2026-11-29T20:02:16.096Z",
+      "actualizado": "2026-12-01T01:18:37.484Z",
       "recordWiki": "13-4",
       "bio": {
         "nacimiento": "1987-07-07",
@@ -7413,7 +7413,7 @@
     "jiri-prochazka": {
       "ufcStatsId": "009341ed974bad72",
       "wikipedia": "Jiri_Prochazka",
-      "actualizado": "2026-11-29T20:02:16.396Z",
+      "actualizado": "2026-12-01T01:18:37.940Z",
       "recordWiki": "32-7-1",
       "bio": {
         "nacimiento": "1992-10-14",
@@ -8337,7 +8337,7 @@
     "magomed-ankalaev": {
       "ufcStatsId": "d802174b0c0c1f4e",
       "wikipedia": "Magomed_Ankalaev",
-      "actualizado": "2026-11-29T20:02:27.397Z",
+      "actualizado": "2026-12-01T01:19:18.067Z",
       "recordWiki": "21-2-1",
       "bio": {
         "nacimiento": "1992-06-02",
@@ -8759,7 +8759,7 @@
     "dricus-du-plessis": {
       "ufcStatsId": "0d7b51c9d2649a6e",
       "wikipedia": "Dricus_Du_Plessis",
-      "actualizado": "2026-11-23T23:31:51.051Z",
+      "actualizado": "2026-12-01T01:19:00.952Z",
       "recordWiki": "24-3",
       "bio": {
         "nacimiento": "1994-01-14",
@@ -9213,7 +9213,7 @@
     "robert-whittaker": {
       "ufcStatsId": "e1147d3d2dabe1ce",
       "wikipedia": "Robert_Whittaker_(fighter)",
-      "actualizado": "2026-11-29T20:02:28.571Z",
+      "actualizado": "2026-12-01T01:19:19.466Z",
       "recordWiki": "26-9",
       "bio": {
         "nacimiento": "1990-12-20",
@@ -9699,7 +9699,7 @@
     "paulo-costa": {
       "ufcStatsId": "2e5c2aa8e4ab9d82",
       "wikipedia": "Paulo_Costa",
-      "actualizado": "2026-11-29T20:02:28.865Z",
+      "actualizado": "2026-12-01T01:19:19.929Z",
       "recordWiki": "15-4",
       "bio": {
         "nacimiento": "1991-04-21",
@@ -10025,7 +10025,7 @@
     "belal-muhammad": {
       "ufcStatsId": "b1b0729d27936f2f",
       "wikipedia": "Belal_Muhammad",
-      "actualizado": "2026-11-23T23:31:51.371Z",
+      "actualizado": "2026-12-01T01:19:01.454Z",
       "recordWiki": "24-6",
       "bio": {
         "nacimiento": "1988-07-09",
@@ -10543,7 +10543,7 @@
     "leon-edwards": {
       "ufcStatsId": "f1fac969a1d70b08",
       "wikipedia": "Leon_Edwards",
-      "actualizado": "2026-11-23T23:31:51.683Z",
+      "actualizado": "2026-12-01T01:19:01.935Z",
       "recordWiki": "22-6",
       "bio": {
         "nacimiento": "1991-08-25",
@@ -11029,7 +11029,7 @@
     "arman-tsarukyan": {
       "ufcStatsId": "eae48ff31db420c2",
       "wikipedia": "Arman_Tsarukyan",
-      "actualizado": "2026-11-23T23:31:52.042Z",
+      "actualizado": "2026-12-01T01:19:02.424Z",
       "recordWiki": "24-3",
       "bio": {
         "nacimiento": "1996-10-11",
@@ -12017,7 +12017,7 @@
     "mateusz-gamrot": {
       "ufcStatsId": "72db2a14ffa73ece",
       "wikipedia": "Mateusz_Gamrot",
-      "actualizado": "2026-11-23T23:31:52.395Z",
+      "actualizado": "2026-12-01T01:19:02.909Z",
       "recordWiki": "26-5",
       "bio": {
         "nacimiento": "1990-12-11",
@@ -12551,7 +12551,7 @@
     "max-holloway": {
       "ufcStatsId": "150ff4cc642270b9",
       "wikipedia": "Max_Holloway",
-      "actualizado": "2026-11-29T20:02:29.175Z",
+      "actualizado": "2026-12-01T01:19:20.458Z",
       "recordWiki": "28-9",
       "bio": {
         "nacimiento": "1991-12-04",
@@ -13149,7 +13149,7 @@
     "brian-ortega": {
       "ufcStatsId": "def8166ff24bd237",
       "wikipedia": "Brian_Ortega",
-      "actualizado": "2026-11-29T20:02:17.041Z",
+      "actualizado": "2026-12-01T01:18:38.920Z",
       "recordWiki": "16-6",
       "bio": {
         "nacimiento": "1991-02-21",
@@ -13539,7 +13539,7 @@
     "yair-rodriguez": {
       "ufcStatsId": "cbf5e6f231b55443",
       "wikipedia": "Yair_Rodriguez",
-      "actualizado": "2026-11-29T20:02:29.492Z",
+      "actualizado": "2026-12-01T01:19:20.927Z",
       "recordWiki": "20-5",
       "bio": {
         "nacimiento": "1992-10-06",
@@ -13977,7 +13977,7 @@
     "arnold-allen": {
       "ufcStatsId": "040a74bb0a465c54",
       "wikipedia": "Arnold_Allen",
-      "actualizado": "2026-11-23T23:31:52.730Z",
+      "actualizado": "2026-12-01T01:19:03.329Z",
       "recordWiki": "21-4",
       "bio": {
         "nacimiento": "1994-01-22",
@@ -14399,7 +14399,7 @@
     "sean-omalley": {
       "ufcStatsId": "b50a426a33da0012",
       "wikipedia": "Sean_O'Malley_(fighter)",
-      "actualizado": "2026-11-23T23:31:53.810Z",
+      "actualizado": "2026-12-01T01:19:04.705Z",
       "recordWiki": "20-3",
       "bio": {
         "nacimiento": "1994-10-24",
@@ -14805,7 +14805,7 @@
     "merab-dvalishvili": {
       "ufcStatsId": "c03520b5c88ed6b4",
       "wikipedia": "Merab_Dvalishvili",
-      "actualizado": "2026-11-23T23:31:54.135Z",
+      "actualizado": "2026-12-01T01:19:05.193Z",
       "recordWiki": "21-6",
       "bio": {
         "nacimiento": "1991-01-10",
@@ -15323,7 +15323,7 @@
     "aljamain-sterling": {
       "ufcStatsId": "cb696ebfb6598724",
       "wikipedia": "Aljamain_Sterling",
-      "actualizado": "2026-11-29T20:02:17.338Z",
+      "actualizado": "2026-12-01T01:18:39.523Z",
       "recordWiki": "26-6",
       "bio": {
         "nacimiento": "1989-07-31",
@@ -15857,7 +15857,7 @@
     "brandon-moreno": {
       "ufcStatsId": "792be9a24df82ed6",
       "wikipedia": "Brandon_Moreno",
-      "actualizado": "2026-11-29T20:02:17.635Z",
+      "actualizado": "2026-12-01T01:18:39.992Z",
       "recordWiki": "24-10-2",
       "bio": {
         "nacimiento": "1993-12-07",
@@ -16455,7 +16455,7 @@
     "alexandre-pantoja": {
       "ufcStatsId": "a0f0004aadf10b71",
       "wikipedia": "Alexandre_Pantoja",
-      "actualizado": "2026-11-23T23:31:54.452Z",
+      "actualizado": "2026-12-01T01:19:05.672Z",
       "recordWiki": "30-7",
       "bio": {
         "nacimiento": "1990-04-16",
@@ -17069,7 +17069,7 @@
     "brandon-royval": {
       "ufcStatsId": "6e15f63b6c2e2c15",
       "wikipedia": "Brandon_Royval",
-      "actualizado": "2026-11-23T23:31:54.792Z",
+      "actualizado": "2026-12-01T01:19:06.153Z",
       "recordWiki": "18-9",
       "bio": {
         "nacimiento": "1992-08-16",
@@ -17523,7 +17523,7 @@
     "amir-albazi": {
       "ufcStatsId": "6d35bf94f7d30241",
       "wikipedia": "Amir_Albazi",
-      "actualizado": "2026-11-29T20:02:17.934Z",
+      "actualizado": "2026-12-01T01:18:40.404Z",
       "recordWiki": "18-3",
       "bio": {
         "nacimiento": "1993-10-27",
@@ -17881,7 +17881,7 @@
     "israel-adesanya": {
       "ufcStatsId": "1338e2c7480bdf9e",
       "wikipedia": "Israel_Adesanya",
-      "actualizado": "2026-11-29T20:02:18.248Z",
+      "actualizado": "2026-12-01T01:18:40.817Z",
       "recordWiki": "24-6",
       "bio": {
         "nacimiento": "1989-07-22",
@@ -18971,7 +18971,7 @@
     "ikram-aliskerov": {
       "ufcStatsId": "b07aed698fba8624",
       "wikipedia": "Ikram_Aliskerov",
-      "actualizado": "2026-11-29T20:02:18.547Z",
+      "actualizado": "2026-12-01T01:18:41.266Z",
       "recordWiki": "19-2",
       "bio": {
         "nacimiento": "1992-12-07",
@@ -19329,7 +19329,7 @@
     "brendan-allen": {
       "ufcStatsId": "2f181c0467965b98",
       "wikipedia": "Brendan_Allen",
-      "actualizado": "2026-11-23T23:31:55.115Z",
+      "actualizado": "2026-12-01T01:19:06.623Z",
       "recordWiki": "28-7",
       "bio": {
         "nacimiento": "1995-12-28",
@@ -19911,7 +19911,7 @@
     "asu-almabayev": {
       "ufcStatsId": "8d3273573b85be09",
       "wikipedia": "Asu_Almabayev",
-      "actualizado": "2026-11-29T20:02:18.844Z",
+      "actualizado": "2026-12-01T01:18:41.631Z",
       "recordWiki": "24-4",
       "bio": {
         "nacimiento": "1994-01-25",
@@ -20381,7 +20381,7 @@
     "jessica-andrade": {
       "ufcStatsId": "6a1901c62ab3870f",
       "wikipedia": "Jessica_Andrade",
-      "actualizado": "2026-11-23T23:31:55.458Z",
+      "actualizado": "2026-12-01T01:19:07.083Z",
       "recordWiki": "26-15",
       "bio": {
         "nacimiento": "1991-09-25",
@@ -21059,7 +21059,7 @@
     "maycee-barber": {
       "ufcStatsId": "6a740daf1b279661",
       "wikipedia": "Maycee_Barber",
-      "actualizado": "2026-11-29T20:02:24.819Z",
+      "actualizado": "2026-12-01T01:19:15.057Z",
       "recordWiki": "15-2",
       "bio": {
         "nacimiento": "1998-05-18",
@@ -21353,7 +21353,7 @@
     "raoni-barcelos": {
       "ufcStatsId": "b9f28e7045fdfce7",
       "wikipedia": "Raoni_Barcelos",
-      "actualizado": "2026-11-23T23:31:55.764Z",
+      "actualizado": "2026-12-01T01:19:07.509Z",
       "recordWiki": "22-6",
       "bio": {
         "nacimiento": "1987-05-01",
@@ -22101,7 +22101,7 @@
     "mario-bautista": {
       "ufcStatsId": "bc711b6dd95c1af6",
       "wikipedia": "Mario_Bautista",
-      "actualizado": "2026-11-23T23:31:56.089Z",
+      "actualizado": "2026-12-01T01:19:07.934Z",
       "recordWiki": "18-3",
       "bio": {
         "nacimiento": "1993-07-01",
@@ -22459,7 +22459,7 @@
     "erin-blanchfield": {
       "ufcStatsId": "669970f7feba8ecd",
       "wikipedia": "Erin_Blanchfield",
-      "actualizado": "2026-11-23T23:31:56.405Z",
+      "actualizado": "2026-12-01T01:19:08.357Z",
       "recordWiki": "14-3",
       "bio": {
         "nacimiento": "1999-05-04",
@@ -23843,7 +23843,7 @@
     "joaquin-buckley": {
       "ufcStatsId": "b9437600497350f3",
       "wikipedia": "Joaquin_Buckley",
-      "actualizado": "2026-11-23T23:31:56.742Z",
+      "actualizado": "2026-12-01T01:19:08.836Z",
       "recordWiki": "21-9",
       "bio": {
         "nacimiento": "1994-04-27",
@@ -24345,7 +24345,7 @@
     "jared-cannonier": {
       "ufcStatsId": "13a0275fa13c4d26",
       "wikipedia": "Jared_Cannonier",
-      "actualizado": "2026-11-29T20:02:19.160Z",
+      "actualizado": "2026-12-01T01:18:42.082Z",
       "recordWiki": "18-11",
       "bio": {
         "nacimiento": "1984-03-16",
@@ -24831,7 +24831,7 @@
     "jacqueline-cavalcanti": {
       "ufcStatsId": "e3964ece586e0635",
       "wikipedia": "Jacqueline_Cavalcanti",
-      "actualizado": "2026-11-29T20:02:03.812Z",
+      "actualizado": "2026-12-01T01:18:22.762Z",
       "recordWiki": "10-2",
       "bio": {
         "nacimiento": "1997-08-29",
@@ -25045,7 +25045,7 @@
     "edgar-chairez": {
       "ufcStatsId": "5ef94841c4bc3f86",
       "wikipedia": "Édgar_Cháirez",
-      "actualizado": "2026-11-29T20:02:25.991Z",
+      "actualizado": "2026-12-01T01:19:16.341Z",
       "recordWiki": "14-7",
       "bio": {
         "nacimiento": "1996-01-27",
@@ -25419,7 +25419,7 @@
     "macy-chiasson": {
       "ufcStatsId": "9cdd2da1a9104a0b",
       "wikipedia": "Macy_Chiasson",
-      "actualizado": "2026-11-29T20:02:23.263Z",
+      "actualizado": "2026-12-01T01:19:12.772Z",
       "recordWiki": "10-7",
       "bio": {
         "nacimiento": "1991-07-27",
@@ -25713,7 +25713,7 @@
     "khamzat-chimaev": {
       "ufcStatsId": "767755fd74662dbf",
       "wikipedia": "Khamzat_Chimaev",
-      "actualizado": "2026-11-23T23:31:57.420Z",
+      "actualizado": "2026-12-01T01:19:09.406Z",
       "recordWiki": "15-1",
       "bio": {
         "nacimiento": "1994-05-01",
@@ -25991,7 +25991,7 @@
     "nora-cornolle": {
       "ufcStatsId": "f2b3f4ef3f780168",
       "wikipedia": "Nora_Cornolle",
-      "actualizado": "2026-11-23T23:31:57.746Z",
+      "actualizado": "2026-12-01T01:19:09.849Z",
       "recordWiki": "10-4",
       "bio": {
         "nacimiento": "1989-12-06",
@@ -26237,7 +26237,7 @@
     "waldo-cortes-acosta": {
       "ufcStatsId": "fc08099550072fe4",
       "wikipedia": "Waldo_Cortes-Acosta",
-      "actualizado": "2026-11-23T23:31:58.081Z",
+      "actualizado": "2026-12-01T01:19:10.264Z",
       "recordWiki": "17-5",
       "bio": {
         "nacimiento": "1991-10-03",
@@ -26611,7 +26611,7 @@
     "tracy-cortez": {
       "ufcStatsId": "68d4a891e5cf2029",
       "wikipedia": "Tracy_Cortez",
-      "actualizado": "2026-11-23T23:31:58.427Z",
+      "actualizado": "2026-12-01T01:19:10.691Z",
       "recordWiki": "12-4",
       "bio": {
         "nacimiento": "1993-12-10",
@@ -33593,7 +33593,7 @@
     "rafa-garcia": {
       "ufcStatsId": "e132d47bd9efbbe0",
       "wikipedia": "Rafa_García_(fighter)",
-      "actualizado": "2026-11-29T20:02:27.099Z",
+      "actualizado": "2026-12-01T01:19:17.590Z",
       "recordWiki": "18-5",
       "bio": {
         "nacimiento": "1994-08-05",
@@ -36911,7 +36911,7 @@
     "dan-hooker": {
       "ufcStatsId": "193b9d1858bc4df3",
       "wikipedia": "Dan_Hooker",
-      "actualizado": "2026-11-29T20:02:19.469Z",
+      "actualizado": "2026-12-01T01:18:42.550Z",
       "recordWiki": "25-15",
       "bio": {
         "nacimiento": "1990-02-13",
@@ -37573,7 +37573,7 @@
     "kyoji-horiguchi": {
       "ufcStatsId": "98aa60cf58071fd6",
       "wikipedia": "Kyoji_Horiguchi",
-      "actualizado": "2026-11-29T20:02:19.791Z",
+      "actualizado": "2026-12-01T01:18:43.004Z",
       "recordWiki": "37-6",
       "bio": {
         "nacimiento": "1990-10-12",
@@ -40003,7 +40003,7 @@
     "charles-johnson": {
       "ufcStatsId": "814e5233e2acf2ee",
       "wikipedia": "Charles_Johnson_(fighter)",
-      "actualizado": "2026-11-29T20:02:21.086Z",
+      "actualizado": "2026-12-01T01:18:44.302Z",
       "recordWiki": "20-9",
       "bio": {
         "nacimiento": "1991-01-10",
@@ -43347,7 +43347,7 @@
     "diego-lopes": {
       "ufcStatsId": "f166e93d04a8c274",
       "wikipedia": "Diego_Lopes_(fighter)",
-      "actualizado": "2026-11-29T20:02:22.335Z",
+      "actualizado": "2026-12-01T01:18:45.654Z",
       "recordWiki": "28-8",
       "bio": {
         "nacimiento": "1994-12-30",
@@ -43945,7 +43945,7 @@
     "ian-machado-garry": {
       "ufcStatsId": "442c9011034ae1fd",
       "wikipedia": "Ian_Machado_Garry",
-      "actualizado": "2026-11-29T20:02:22.644Z",
+      "actualizado": "2026-12-01T01:18:46.018Z",
       "recordWiki": "17-2",
       "bio": {
         "nacimiento": "1997-11-17",
@@ -64975,7 +64975,7 @@
     "navajo-stirling": {
       "ufcStatsId": "b4b496ec2197ee3e",
       "wikipedia": "Navajo_Stirling",
-      "actualizado": "2026-11-29T20:02:04.107Z",
+      "actualizado": "2026-12-01T01:18:23.158Z",
       "recordWiki": "12-0",
       "bio": {
         "nacimiento": "1997-11-07",
@@ -65189,7 +65189,7 @@
     "tatiana-suarez": {
       "ufcStatsId": "b08012bbe542592a",
       "wikipedia": "Tatiana_Suarez",
-      "actualizado": "2026-11-29T20:02:23.880Z",
+      "actualizado": "2026-12-01T01:19:13.704Z",
       "recordWiki": "13-1",
       "bio": {
         "nacimiento": "1990-12-19",
@@ -68731,7 +68731,7 @@
     "kevin-vallejos": {
       "ufcStatsId": "239d8e5359022f3b",
       "wikipedia": "Kevin_Vallejos",
-      "actualizado": "2026-11-29T20:02:05.339Z",
+      "actualizado": "2026-12-01T01:18:24.751Z",
       "recordWiki": "19-1",
       "bio": {
         "nacimiento": "2001-12-08",
@@ -71253,7 +71253,7 @@
     "yaroslav-amosov": {
       "ufcStatsId": "f139d6836efd43dd",
       "wikipedia": "Yaroslav_Amosov",
-      "actualizado": "2026-11-29T20:02:04.430Z",
+      "actualizado": "2026-12-01T01:18:23.570Z",
       "recordWiki": "30-1",
       "bio": {
         "nacimiento": "1993-09-09",
@@ -71771,7 +71771,7 @@
     "modestas-bukauskas": {
       "ufcStatsId": "476fe566d2df676e",
       "wikipedia": "Modestas_Bukauskas",
-      "actualizado": "2026-11-23T23:31:40.399Z",
+      "actualizado": "2026-12-01T01:18:46.426Z",
       "recordWiki": "21-7",
       "bio": {
         "nacimiento": "1994-02-10",
@@ -72241,7 +72241,7 @@
     "jamall-emmers": {
       "ufcStatsId": "e00a3dee329a51f7",
       "wikipedia": "Jamall_Emmers",
-      "actualizado": "2026-11-23T23:31:40.745Z",
+      "actualizado": "2026-12-01T01:18:46.839Z",
       "recordWiki": "23-8",
       "bio": {
         "nacimiento": "1989-07-24",
@@ -73517,7 +73517,7 @@
     "sam-hughes": {
       "ufcStatsId": "e94085e821bd81de",
       "wikipedia": "Sam_Hughes_(fighter)",
-      "actualizado": "2026-11-23T23:31:41.908Z",
+      "actualizado": "2026-12-01T01:18:48.702Z",
       "recordWiki": "11-7",
       "bio": {
         "nacimiento": "1992-06-28",
@@ -73827,7 +73827,7 @@
     "roman-kopylov": {
       "ufcStatsId": "9d83f6da776ff7d6",
       "wikipedia": "Roman_Kopylov",
-      "actualizado": "2026-11-23T23:31:42.219Z",
+      "actualizado": "2026-12-01T01:18:49.174Z",
       "recordWiki": "16-5",
       "bio": {
         "nacimiento": "1991-05-04",
@@ -74185,7 +74185,7 @@
     "nikita-krylov": {
       "ufcStatsId": "1091d4d957141094",
       "wikipedia": "Nikita_Krylov",
-      "actualizado": "2026-11-23T23:31:42.535Z",
+      "actualizado": "2026-12-01T01:18:49.698Z",
       "recordWiki": "31-13",
       "bio": {
         "nacimiento": "1992-03-07",
@@ -74911,7 +74911,7 @@
     "iasmin-lucindo": {
       "ufcStatsId": "abcf2cc6efc42031",
       "wikipedia": "Iasmin_Lucindo",
-      "actualizado": "2026-11-23T23:31:42.844Z",
+      "actualizado": "2026-12-01T01:18:50.145Z",
       "recordWiki": "19-6",
       "bio": {
         "nacimiento": "2002-01-08",
@@ -75333,7 +75333,7 @@
     "shara-magomedov": {
       "ufcStatsId": "06734ca9d88dec3a",
       "wikipedia": "Shara_Magomedov",
-      "actualizado": "2026-11-29T20:02:15.472Z",
+      "actualizado": "2026-12-01T01:18:36.559Z",
       "recordWiki": "17-1",
       "bio": {
         "nacimiento": "1994-05-16",
@@ -75643,7 +75643,7 @@
     "tofiq-musayev": {
       "ufcStatsId": "ae81a3ac7b260411",
       "wikipedia": "Tofiq_Musayev",
-      "actualizado": "2026-11-23T23:31:43.193Z",
+      "actualizado": "2026-12-01T01:18:50.602Z",
       "recordWiki": "24-6",
       "bio": {
         "nacimiento": "1989-12-15",
@@ -76145,7 +76145,7 @@
     "esteban-ribovics": {
       "ufcStatsId": "323d4ca260dfa0ba",
       "wikipedia": "Esteban_Ribovics",
-      "actualizado": "2026-11-23T23:31:43.547Z",
+      "actualizado": "2026-12-01T01:18:51.033Z",
       "recordWiki": "17-3",
       "bio": {
         "nacimiento": "1996-04-27",
@@ -76487,7 +76487,7 @@
     "imanol-rodriguez": {
       "ufcStatsId": "6e8349a0a0476d60",
       "wikipedia": "Imanol_Rodríguez",
-      "actualizado": "2026-11-23T23:31:44.725Z",
+      "actualizado": "2026-12-01T01:18:52.421Z",
       "recordWiki": "8-0",
       "bio": {
         "nacimiento": "1999-11-15",
@@ -76637,7 +76637,7 @@
     "edmen-shahbazyan": {
       "ufcStatsId": "4144798612ef96e5",
       "wikipedia": "Edmen_Shahbazyan",
-      "actualizado": "2026-11-23T23:31:45.062Z",
+      "actualizado": "2026-12-01T01:18:52.892Z",
       "recordWiki": "17-6",
       "bio": {
         "nacimiento": "1997-11-20",
@@ -77027,7 +77027,7 @@
     "ramazan-temirov": {
       "ufcStatsId": "7d0a1968b38ca439",
       "wikipedia": "Ramazan_Temirov",
-      "actualizado": "2026-11-23T23:31:45.380Z",
+      "actualizado": "2026-12-01T01:18:53.264Z",
       "recordWiki": "20-4",
       "bio": {
         "nacimiento": "1997-01-31",
@@ -77433,7 +77433,7 @@
     "abdul-rakhman-yakhyaev": {
       "ufcStatsId": "95aff2fd8d09a5f0",
       "wikipedia": "Abdul-Rakhman_Yakhyaev",
-      "actualizado": "2026-11-23T23:31:46.528Z",
+      "actualizado": "2026-12-01T01:18:54.580Z",
       "recordWiki": "11-0",
       "bio": {
         "nacimiento": "2001-01-03",
@@ -77631,7 +77631,7 @@
     "anthony-wint": {
       "ufcStatsId": "b34976c022b24568",
       "wikipedia": "Anthony_Wint",
-      "actualizado": "2026-11-23T23:31:46.833Z",
+      "actualizado": "2026-12-01T01:18:55.017Z",
       "recordWiki": "9-0",
       "bio": {
         "nacimiento": "1995-09-14",
@@ -77797,7 +77797,7 @@
     "salahdine-parnasse": {
       "ufcStatsId": "b3cb9dfccff3be76",
       "wikipedia": "Salahdine_Parnasse",
-      "actualizado": "2026-11-23T23:31:47.140Z",
+      "actualizado": "2026-12-01T01:18:55.474Z",
       "recordWiki": "24-2",
       "bio": {
         "nacimiento": "1997-12-04",
@@ -80626,7 +80626,7 @@
     "marvin-vettori": {
       "ufcStatsId": "7acbb0972e75281a",
       "wikipedia": "Marvin_Vettori",
-      "actualizado": "2026-11-29T20:02:24.177Z",
+      "actualizado": "2026-12-01T01:19:14.193Z",
       "recordWiki": "19-11-1",
       "bio": {
         "nacimiento": "1993-09-20",
@@ -83254,7 +83254,7 @@
     "matheus-nicolau": {
       "ufcStatsId": "1a31ef98efce7a79",
       "wikipedia": "Matheus_Nicolau",
-      "actualizado": "2026-11-29T20:02:24.495Z",
+      "actualizado": "2026-12-01T01:19:14.619Z",
       "recordWiki": "19-5-1",
       "bio": {
         "nacimiento": "1993-01-06",
@@ -83938,7 +83938,7 @@
     "ion-cutelaba": {
       "ufcStatsId": "cd13728ae1151f46",
       "wikipedia": "Ion_Cutelaba",
-      "actualizado": "2026-11-29T20:02:05.630Z",
+      "actualizado": "2026-12-01T01:18:25.202Z",
       "recordWiki": "20-12-1",
       "bio": {
         "nacimiento": "1993-12-14",
@@ -85262,7 +85262,7 @@
     "islam-dulatov": {
       "ufcStatsId": "e803242fb2e41112",
       "wikipedia": "Islam_Dulatov",
-      "actualizado": "2026-11-29T20:02:05.926Z",
+      "actualizado": "2026-12-01T01:18:25.621Z",
       "recordWiki": "12-1",
       "bio": {
         "nacimiento": "1998-08-02",
@@ -85818,7 +85818,7 @@
     "shamil-gaziev": {
       "ufcStatsId": "6747ccd6d1acd266",
       "wikipedia": "Shamil_Gaziev",
-      "actualizado": "2026-11-29T20:02:06.232Z",
+      "actualizado": "2026-12-01T01:18:26.022Z",
       "recordWiki": "15-4",
       "bio": {
         "nacimiento": "1990-02-10",
@@ -86144,7 +86144,7 @@
     "santiago-luna": {
       "ufcStatsId": "faf317c665546a36",
       "wikipedia": "Santiago_Luna_(fighter)",
-      "actualizado": "2026-11-29T20:02:07.360Z",
+      "actualizado": "2026-12-01T01:18:27.294Z",
       "recordWiki": "9-1",
       "bio": {
         "nacimiento": "2004-08-06",
@@ -86326,7 +86326,7 @@
     "jake-matthews": {
       "ufcStatsId": "a845f0735bc67405",
       "wikipedia": "Jake_Matthews_(fighter)",
-      "actualizado": "2026-11-29T20:02:08.612Z",
+      "actualizado": "2026-12-01T01:18:28.573Z",
       "recordWiki": "23-9",
       "bio": {
         "nacimiento": "1994-08-19",
@@ -88312,7 +88312,7 @@
     "nikolas-motta": {
       "ufcStatsId": "37f560436d745c18",
       "wikipedia": "Nikolas_Motta",
-      "actualizado": "2026-11-29T20:02:08.986Z",
+      "actualizado": "2026-12-01T01:18:28.986Z",
       "recordWiki": "style=\"text-align:center;\" | 15-7",
       "bio": {
         "nacimiento": "1993-02-08",
@@ -88718,7 +88718,7 @@
     "amanda-nunes": {
       "ufcStatsId": "80fa8218c99f9c58",
       "wikipedia": "Amanda_Nunes",
-      "actualizado": "2026-11-29T20:02:22.956Z",
+      "actualizado": "2026-12-01T01:19:11.194Z",
       "recordWiki": "23-6",
       "bio": {
         "nacimiento": "1988-05-30",
@@ -89204,7 +89204,7 @@
     "junyong-park": {
       "ufcStatsId": "285ae0b4a68221f4",
       "wikipedia": "Jun_Yong_Park",
-      "actualizado": "2026-11-29T20:02:10.174Z",
+      "actualizado": "2026-12-01T01:18:30.271Z",
       "recordWiki": "19-7",
       "bio": {
         "nacimiento": "1991-02-27",
@@ -89642,7 +89642,7 @@
     "quentin-pasley": {
       "ufcStatsId": "15b1f83a90302adf",
       "wikipedia": "Junior_Tafa",
-      "actualizado": "2026-11-29T20:02:11.579Z",
+      "actualizado": "2026-12-01T01:18:31.950Z",
       "recordWiki": "7-6",
       "bio": {
         "nacimiento": "1996-09-21",
@@ -90134,7 +90134,7 @@
     "bruno-silva": {
       "ufcStatsId": "294aa73dbf37d281",
       "wikipedia": "Bruno_Gustavo_da_Silva",
-      "actualizado": "2026-11-29T20:02:12.793Z",
+      "actualizado": "2026-12-01T01:18:33.286Z",
       "recordWiki": "15-9-2",
       "bio": {
         "nacimiento": "1990-03-16",
@@ -90588,7 +90588,7 @@
     "junior-tafa": {
       "ufcStatsId": "c15fa95b9a12fde4",
       "wikipedia": "Junior_Tafa",
-      "actualizado": "2026-11-29T20:02:13.094Z",
+      "actualizado": "2026-12-01T01:18:33.707Z",
       "recordWiki": "7-6",
       "bio": {
         "nacimiento": "1996-09-21",
@@ -90818,7 +90818,7 @@
     "tallison-teixeira": {
       "ufcStatsId": "17923f676f100e16",
       "wikipedia": "Tallison_Teixeira",
-      "actualizado": "2026-11-29T20:02:13.388Z",
+      "actualizado": "2026-12-01T01:18:34.063Z",
       "recordWiki": "10-2",
       "bio": {
         "nacimiento": "1999-12-07",
@@ -91502,7 +91502,7 @@
     "aleksandre-topuria": {
       "ufcStatsId": "4a6dff1b260bcf61",
       "wikipedia": "Aleksandre_Topuria",
-      "actualizado": "2026-11-29T20:02:13.730Z",
+      "actualizado": "2026-12-01T01:18:34.505Z",
       "recordWiki": "7-2",
       "bio": {
         "nacimiento": "1996-01-28",
@@ -92090,7 +92090,7 @@
     "akbar-abdullaev": {
       "ufcStatsId": "24cb8f04de1310cb",
       "wikipedia": "Akbar_Abdullaev",
-      "actualizado": "2026-11-29T20:02:14.037Z",
+      "actualizado": "2026-12-01T01:18:34.907Z",
       "recordWiki": "14-0",
       "bio": {
         "nacimiento": "1997-09-20",
@@ -92550,7 +92550,7 @@
     "abdul-hussein": {
       "ufcStatsId": "0e6bc8d1d6c0ad90",
       "wikipedia": "Abdul_Hussein_(fighter)",
-      "actualizado": "2026-11-29T20:02:15.177Z",
+      "actualizado": "2026-12-01T01:18:36.171Z",
       "recordWiki": "16-2",
       "bio": {
         "nacimiento": "1997-08-02",
@@ -92860,7 +92860,7 @@
     "damian-pinas": {
       "ufcStatsId": "fdd22e895a70e4a8",
       "wikipedia": "Damian_Pinas",
-      "actualizado": "2026-11-29T20:02:04.728Z",
+      "actualizado": "2026-12-01T01:18:23.943Z",
       "recordWiki": "11-1",
       "bio": {
         "nacimiento": "2002-03-12",
@@ -93074,7 +93074,7 @@
     "kyler-phillips": {
       "ufcStatsId": "60425d07ef4b91a7",
       "wikipedia": "Kyler_Phillips",
-      "actualizado": "2026-11-29T20:02:05.027Z",
+      "actualizado": "2026-12-01T01:18:24.343Z",
       "recordWiki": "12-5",
       "bio": {
         "nacimiento": "1995-06-12",
@@ -94598,6 +94598,1432 @@
           "notas": null
         }
       ]
+    },
+    "chase-hooper": {
+      "ufcStatsId": "971246648e162f0d",
+      "wikipedia": "Chase_Hooper",
+      "actualizado": "2026-12-01T01:18:16.409Z",
+      "recordWiki": "17-5-1",
+      "bio": {
+        "nacimiento": "1999-09-13",
+        "paisNacimiento": "U.S.",
+        "nacionalidad": null
+      },
+      "desglose": {
+        "koVictorias": 4,
+        "subVictorias": 9,
+        "decVictorias": 4,
+        "koDerrotas": 3,
+        "subDerrotas": 0,
+        "decDerrotas": 2
+      },
+      "desgloseCuadra": true,
+      "peleas": [
+        {
+          "fecha": null,
+          "resultado": "victoria",
+          "registro": "1-0",
+          "rivalNombre": "Patrick Harris",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "2:10",
+          "evento": "Rumble on the Ridge 36",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": null,
+          "resultado": "victoria",
+          "registro": "2-0",
+          "rivalNombre": "Luke Main",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "2:15",
+          "evento": "Reign FC: MMA Fight Night",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": null,
+          "resultado": "victoria",
+          "registro": "3-0",
+          "rivalNombre": "Byron Fernandus Jr",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (guillotine choke)",
+          "round": 1,
+          "tiempo": "0:26",
+          "evento": "Supreme Showdown 2",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": null,
+          "resultado": "victoria",
+          "registro": "4-0",
+          "rivalNombre": "Gurpal Sahota",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (guillotine choke)",
+          "round": 1,
+          "tiempo": "0:53",
+          "evento": "Rumble on the Ridge 38",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Won the Rumble on the Ridge Amateur Featherweight Championship"
+        },
+        {
+          "fecha": null,
+          "resultado": "victoria",
+          "registro": "5-0",
+          "rivalNombre": "Jorge Alcala",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "2:45",
+          "evento": "Summer Showdown 4",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2017-10-07",
+          "resultado": "victoria",
+          "registro": "1-0",
+          "rivalNombre": "Edson Penado",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "2:45",
+          "evento": "Rumble on the Ridge 40",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Lightweight debut."
+        },
+        {
+          "fecha": "2017-12-16",
+          "resultado": "victoria",
+          "registro": "2-0",
+          "rivalNombre": "Sean Soliz",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "3:01",
+          "evento": "CageSport 48",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2018-02-10",
+          "resultado": "victoria",
+          "registro": "3-0",
+          "rivalNombre": "Wyatt Gonzalez",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (triangle choke)",
+          "round": 1,
+          "tiempo": "3:57",
+          "evento": "CageSport 49",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2018-02-24",
+          "resultado": "victoria",
+          "registro": "4-0",
+          "rivalNombre": "Drew Brokenshire",
+          "rivalSlug": "drew-brokenshire",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 5,
+          "tiempo": "5:00",
+          "evento": "Dominate FC 1",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Featherweight debut. Won the DFC Featherweight Championship."
+        },
+        {
+          "fecha": "2018-04-21",
+          "resultado": "victoria",
+          "registro": "5-0",
+          "rivalNombre": "Brett Malone",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 2,
+          "tiempo": "4:08",
+          "evento": "Combat Games 61",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Won the COGA Lightweight Championship."
+        },
+        {
+          "fecha": "2018-07-24",
+          "resultado": "victoria",
+          "registro": "6-0",
+          "rivalNombre": "Canaan Kawaihae",
+          "rivalSlug": "canaan-kawaihae",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Dana White's Contender Series 14",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Return to Featherweight."
+        },
+        {
+          "fecha": "2018-12-14",
+          "resultado": "empate",
+          "registro": "6-0-1",
+          "rivalNombre": "Lashawn Alcocks",
+          "rivalSlug": null,
+          "metodo": "otro",
+          "metodoDetalle": "Draw (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Cage Fury FC 71",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2019-03-22",
+          "resultado": "victoria",
+          "registro": "7-0-1",
+          "rivalNombre": "Sky Moiseichik",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 2,
+          "tiempo": "3:47",
+          "evento": "Island Fights 54",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2019-06-28",
+          "resultado": "victoria",
+          "registro": "8-0-1",
+          "rivalNombre": "Luis Gomez",
+          "rivalSlug": "luis-gomez",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "3:31",
+          "evento": "Titan FC 55",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (147.8 lb) bout; Gomez missed weight."
+        },
+        {
+          "fecha": "2019-12-14",
+          "resultado": "victoria",
+          "registro": "9-0-1",
+          "rivalNombre": "Daniel Teymur",
+          "rivalSlug": "daniel-teymur",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (elbows and punches)",
+          "round": 1,
+          "tiempo": "4:34",
+          "evento": "UFC 245",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2020-06-06",
+          "resultado": "derrota",
+          "registro": "9-1-1",
+          "rivalNombre": "Alex Caceres",
+          "rivalSlug": "alex-caceres",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC 250",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2020-12-12",
+          "resultado": "victoria",
+          "registro": "10-1-1",
+          "rivalNombre": "Peter Barrett",
+          "rivalSlug": "peter-barrett",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (heel hook)",
+          "round": 3,
+          "tiempo": "3:02",
+          "evento": "UFC 256",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2021-06-12",
+          "resultado": "derrota",
+          "registro": "10-2-1",
+          "rivalNombre": "Steven Peterson",
+          "rivalSlug": "steven-peterson",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC 263",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (148.5 lb) bout; Peterson missed weight."
+        },
+        {
+          "fecha": "2022-05-21",
+          "resultado": "victoria",
+          "registro": "11-2-1",
+          "rivalNombre": "Felipe Colares",
+          "rivalSlug": "felipe-colares",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 3,
+          "tiempo": "3:00",
+          "evento": "UFC Fight Night: Holm vs. Vieira",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Performance of the Night."
+        },
+        {
+          "fecha": "2022-10-29",
+          "resultado": "derrota",
+          "registro": "11-3-1",
+          "rivalNombre": "Steve Garcia",
+          "rivalSlug": "steve-garcia",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "1:32",
+          "evento": "UFC Fight Night: Kattar vs. Allen",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-05-20",
+          "resultado": "victoria",
+          "registro": "12-3-1",
+          "rivalNombre": "Nick Fiore",
+          "rivalSlug": "nick-fiore",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Dern vs. Hill",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Return to Lightweight."
+        },
+        {
+          "fecha": "2023-11-18",
+          "resultado": "victoria",
+          "registro": "13-3-1",
+          "rivalNombre": "Jordan Leavitt",
+          "rivalSlug": "jordan-leavitt",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "2:58",
+          "evento": "UFC Fight Night: Allen vs. Craig",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2024-05-11",
+          "resultado": "victoria",
+          "registro": "14-3-1",
+          "rivalNombre": "Viacheslav Borshchev",
+          "rivalSlug": "viacheslav-borshchev",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (brabo choke)",
+          "round": 2,
+          "tiempo": "3:00",
+          "evento": "UFC on ESPN: Lewis vs. Nascimento",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2024-12-07",
+          "resultado": "victoria",
+          "registro": "15-3-1",
+          "rivalNombre": "Clay Guida",
+          "rivalSlug": "clay-guida",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (armbar)",
+          "round": 1,
+          "tiempo": "3:41",
+          "evento": "UFC 310",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Performance of the Night."
+        },
+        {
+          "fecha": "2025-04-12",
+          "resultado": "victoria",
+          "registro": "16-3-1",
+          "rivalNombre": "Jim Miller",
+          "rivalSlug": "jim-miller",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC 314",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2025-08-16",
+          "resultado": "derrota",
+          "registro": "16-4-1",
+          "rivalNombre": "Alexander Hernandez",
+          "rivalSlug": "alexander-hernandez",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "4:58",
+          "evento": "UFC 319",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2026-03-28",
+          "resultado": "derrota",
+          "registro": "16-5-1",
+          "rivalNombre": "Lance Gibson Jr.",
+          "rivalSlug": "lance-gibson-jr",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (knees)",
+          "round": 1,
+          "tiempo": "2:56",
+          "evento": "UFC Fight Night: Adesanya vs. Pyfer",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2026-07-18",
+          "resultado": "victoria",
+          "registro": "17-5-1",
+          "rivalNombre": "Mitch Ramirez",
+          "rivalSlug": "mitch-ramirez",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "2:15",
+          "evento": "UFC Fight Night: du Plessis vs. Usman",
+          "eventoSlug": "ufc-fight-night-2026-07-18",
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (157.5 lb) bout; Hooper missed weight."
+        }
+      ]
+    },
+    "chris-gutierrez": {
+      "ufcStatsId": "45f0cc9d18f35137",
+      "wikipedia": "Chris_Gutiérrez",
+      "actualizado": "2026-12-01T01:18:17.702Z",
+      "recordWiki": "22-7-2",
+      "bio": {
+        "nacimiento": "1991-04-22",
+        "paisNacimiento": "U.S.",
+        "nacionalidad": null
+      },
+      "desglose": {
+        "koVictorias": 9,
+        "subVictorias": 1,
+        "decVictorias": 12,
+        "koDerrotas": 0,
+        "subDerrotas": 1,
+        "decDerrotas": 6
+      },
+      "desgloseCuadra": true,
+      "peleas": [
+        {
+          "fecha": "2013-05-15",
+          "resultado": "victoria",
+          "registro": "1-0",
+          "rivalNombre": "Dawond Pickney",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 3,
+          "tiempo": "1:51",
+          "evento": "Ring Rulers: Spa City Stomp Out Hunger",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (151 lb) bout."
+        },
+        {
+          "fecha": "2013-08-17",
+          "resultado": "victoria",
+          "registro": "2-0",
+          "rivalNombre": "Tristan Grimsley",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 2,
+          "tiempo": "0:19",
+          "evento": "Xtreme Knockout 19",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Bantamweight debut."
+        },
+        {
+          "fecha": "2013-10-12",
+          "resultado": "derrota",
+          "registro": "2-1",
+          "rivalNombre": "Jake Constant",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "C3 Fights: Fall Brawl 2013",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2013-11-23",
+          "resultado": "empate",
+          "registro": "2-1-1",
+          "rivalNombre": "Brandon Seyler",
+          "rivalSlug": null,
+          "metodo": "otro",
+          "metodoDetalle": "Draw (majority)",
+          "round": 3,
+          "tiempo": "3:00",
+          "evento": "Xtreme Knockout 20",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2014-03-07",
+          "resultado": "victoria",
+          "registro": "3-1-1",
+          "rivalNombre": "Justin McNally",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "2:50",
+          "evento": "Bellator 111",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2014-04-05",
+          "resultado": "victoria",
+          "registro": "4-1-1",
+          "rivalNombre": "Evan Woolsey",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Black Gold Promotions: Battle at the Fort 9",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2014-10-03",
+          "resultado": "victoria",
+          "registro": "5-1-1",
+          "rivalNombre": "Tyler Shinn",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "BattleGrounds MMA 5",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2014-11-15",
+          "resultado": "victoria",
+          "registro": "6-1-1",
+          "rivalNombre": "Craig Ross",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "0:42",
+          "evento": "Sugar Creek Showdown 23",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Won the vacant SCS Bantamweight Championship."
+        },
+        {
+          "fecha": "2015-02-28",
+          "resultado": "victoria",
+          "registro": "7-1-1",
+          "rivalNombre": "Aaron Phillips",
+          "rivalSlug": "aaron-phillips",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (retirement)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "WFC 35",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Won the vacant WFC Bantamweight Championship."
+        },
+        {
+          "fecha": "2015-08-22",
+          "resultado": "victoria",
+          "registro": "8-1-1",
+          "rivalNombre": "Bendy Casimir",
+          "rivalSlug": "bendy-casimir",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 5,
+          "tiempo": "5:00",
+          "evento": "Sugar Creek Showdown 27",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Defended the SCS Bantamweight Championship."
+        },
+        {
+          "fecha": "2016-02-20",
+          "resultado": "victoria",
+          "registro": "9-1-1",
+          "rivalNombre": "Timur Valiev",
+          "rivalSlug": "timur-valiev",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "WSOF 28",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2016-10-07",
+          "resultado": "derrota",
+          "registro": "9-2-1",
+          "rivalNombre": "Timur Valiev",
+          "rivalSlug": "timur-valiev",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "WSOF 33",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2017-07-22",
+          "resultado": "derrota",
+          "registro": "9-3-1",
+          "rivalNombre": "Jerrod Sanders",
+          "rivalSlug": "jerrod-sanders",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "C3 Fights: Fight Night",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2017-09-08",
+          "resultado": "victoria",
+          "registro": "10-3-1",
+          "rivalNombre": "Mario Israel",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "LFA 22",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (140 lb) bout."
+        },
+        {
+          "fecha": "2018-04-06",
+          "resultado": "victoria",
+          "registro": "11-3-1",
+          "rivalNombre": "Jimmy Flick",
+          "rivalSlug": "jimmy-flick",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (leg kicks)",
+          "round": 3,
+          "tiempo": "2:59",
+          "evento": "Xtreme Fight Night 347",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2018-10-19",
+          "resultado": "victoria",
+          "registro": "12-3-1",
+          "rivalNombre": "Ray Rodriguez",
+          "rivalSlug": "ray-rodriguez",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 1,
+          "tiempo": "4:47",
+          "evento": "LFA 52",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2018-11-30",
+          "resultado": "derrota",
+          "registro": "12-4-1",
+          "rivalNombre": "Raoni Barcelos",
+          "rivalSlug": "raoni-barcelos",
+          "metodo": "sub",
+          "metodoDetalle": "Submission (rear-naked choke)",
+          "round": 2,
+          "tiempo": "4:12",
+          "evento": "The Ultimate Fighter: Heavy Hitters Finale",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2019-03-23",
+          "resultado": "victoria",
+          "registro": "13-4-1",
+          "rivalNombre": "Ryan MacDonald",
+          "rivalSlug": "ryan-macdonald",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Thompson vs. Pettis",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2019-08-10",
+          "resultado": "victoria",
+          "registro": "14-4-1",
+          "rivalNombre": "Geraldo de Freitas",
+          "rivalSlug": "geraldo-de-freitas",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Shevchenko vs. Carmouche 2",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2020-05-30",
+          "resultado": "victoria",
+          "registro": "15-4-1",
+          "rivalNombre": "Vince Morales",
+          "rivalSlug": "vince-morales",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (leg kicks)",
+          "round": 2,
+          "tiempo": "4:27",
+          "evento": "UFC on ESPN: Woodley vs. Burns",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Featherweight debut."
+        },
+        {
+          "fecha": "2020-08-01",
+          "resultado": "empate",
+          "registro": "15-4-2",
+          "rivalNombre": "Cody Durden",
+          "rivalSlug": "cody-durden",
+          "metodo": "otro",
+          "metodoDetalle": "Draw (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Brunson vs. Shahbazyan",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Return to Bantamweight."
+        },
+        {
+          "fecha": "2021-02-13",
+          "resultado": "victoria",
+          "registro": "16-4-2",
+          "rivalNombre": "Andre Ewell",
+          "rivalSlug": "andre-ewell",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC 258",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (140 lb) bout."
+        },
+        {
+          "fecha": "2021-10-09",
+          "resultado": "victoria",
+          "registro": "17-4-2",
+          "rivalNombre": "Felipe Colares",
+          "rivalSlug": "felipe-colares",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Dern vs. Rodriguez",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2022-03-26",
+          "resultado": "victoria",
+          "registro": "18-4-2",
+          "rivalNombre": "Danaa Batgerel",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (spinning backfist and elbows)",
+          "round": 2,
+          "tiempo": "2:34",
+          "evento": "UFC on ESPN: Blaydes vs. Daukaus",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Performance of the Night."
+        },
+        {
+          "fecha": "2022-11-12",
+          "resultado": "victoria",
+          "registro": "19-4-2",
+          "rivalNombre": "Frankie Edgar",
+          "rivalSlug": "frankie-edgar",
+          "metodo": "ko",
+          "metodoDetalle": "KO (knee)",
+          "round": 1,
+          "tiempo": "2:01",
+          "evento": "UFC 281",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-04-15",
+          "resultado": "derrota",
+          "registro": "19-5-2",
+          "rivalNombre": "Pedro Munhoz",
+          "rivalSlug": "pedro-munhoz",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC on ESPN: Holloway vs. Allen",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-10-14",
+          "resultado": "victoria",
+          "registro": "20-5-2",
+          "rivalNombre": "Alateng Heili",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Yusuff vs. Barboza",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-12-09",
+          "resultado": "derrota",
+          "registro": "20-6-2",
+          "rivalNombre": "Song Yadong",
+          "rivalSlug": "song-yadong",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 5,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Song vs. Gutiérrez",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2024-08-10",
+          "resultado": "victoria",
+          "registro": "21-6-2",
+          "rivalNombre": "Quang Le",
+          "rivalSlug": "quang-le",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC on ESPN: Tybura vs. Spivac 2",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2025-04-26",
+          "resultado": "victoria",
+          "registro": "22-6-2",
+          "rivalNombre": "John Castañeda",
+          "rivalSlug": "john-castaneda",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (split)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC on ESPN: Machado Garry vs. Prates",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Featherweight bout."
+        },
+        {
+          "fecha": "2025-10-04",
+          "resultado": "derrota",
+          "registro": "22-7-2",
+          "rivalNombre": "Farid Basharat",
+          "rivalSlug": "farid-basharat",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC 320",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        }
+      ]
+    },
+    "robert-bryczek": {
+      "ufcStatsId": "f96856f9d69fd7e4",
+      "wikipedia": "Robert_Bryczek",
+      "actualizado": "2026-12-01T01:18:22.354Z",
+      "recordWiki": "18-8",
+      "bio": {
+        "nacimiento": "1990-07-04",
+        "paisNacimiento": "Poland",
+        "nacionalidad": null
+      },
+      "desglose": {
+        "koVictorias": 12,
+        "subVictorias": 1,
+        "decVictorias": 5,
+        "koDerrotas": 1,
+        "subDerrotas": 1,
+        "decDerrotas": 6
+      },
+      "desgloseCuadra": true,
+      "peleas": [
+        {
+          "fecha": "2011-09-18",
+          "resultado": "victoria",
+          "registro": "1-0",
+          "rivalNombre": "Łukasz Christ",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (triangle choke)",
+          "round": 1,
+          "tiempo": "2:17",
+          "evento": "Kazimierza Wielka Fight Night 1",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Middleweight debut."
+        },
+        {
+          "fecha": "2012-04-27",
+          "resultado": "derrota",
+          "registro": "1-1",
+          "rivalNombre": "Livio Victoriano",
+          "rivalSlug": null,
+          "metodo": "sub",
+          "metodoDetalle": "Submission (heel hook)",
+          "round": 1,
+          "tiempo": "1:38",
+          "evento": "MMA Attack 2",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2012-11-24",
+          "resultado": "victoria",
+          "registro": "2-1",
+          "rivalNombre": "Paweł Krzeszowiec",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "1:39",
+          "evento": "PLMMA 9",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2012-12-29",
+          "resultado": "victoria",
+          "registro": "3-1",
+          "rivalNombre": "Mateusz Pogudz",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "PLMMA 10",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2013-10-19",
+          "resultado": "derrota",
+          "registro": "3-2",
+          "rivalNombre": "Sadibou Sy",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "International Ring Fight Arena 5",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2013-11-30",
+          "resultado": "victoria",
+          "registro": "4-2",
+          "rivalNombre": "Dawid Nowak",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 2,
+          "tiempo": "4:15",
+          "evento": "Fight Night Łobez 2",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2015-03-21",
+          "resultado": "victoria",
+          "registro": "5-2",
+          "rivalNombre": "Mateusz Rycak",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "3:19",
+          "evento": "PLMMA 52",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2015-06-19",
+          "resultado": "victoria",
+          "registro": "6-2",
+          "rivalNombre": "Łukasz Witos",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "PLMMA 56",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2015-12-12",
+          "resultado": "victoria",
+          "registro": "7-2",
+          "rivalNombre": "Alexander Bergman",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "1:32",
+          "evento": "Superkombat FC: Special Edition",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2016-08-06",
+          "resultado": "victoria",
+          "registro": "8-2",
+          "rivalNombre": "Grzegorz Siwy",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Spartan Fight 4",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2016-11-04",
+          "resultado": "victoria",
+          "registro": "9-2",
+          "rivalNombre": "Artur Kamiński",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 5,
+          "tiempo": "5:00",
+          "evento": "PLMMA 70",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Welterweight debut. Won the vacant PLMMA Welterweight Championship."
+        },
+        {
+          "fecha": "2019-06-08",
+          "resultado": "victoria",
+          "registro": "10-2",
+          "rivalNombre": "Máté Kertész",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Oktagon 12",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2019-11-09",
+          "resultado": "derrota",
+          "registro": "10-3",
+          "rivalNombre": "Leandro Silva",
+          "rivalSlug": "leandro-silva",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Oktagon 15",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2020-08-22",
+          "resultado": "victoria",
+          "registro": "11-3",
+          "rivalNombre": "Jacek Jędraszczyk",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "1:13",
+          "evento": "Fight Exclusive Night 29",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2020-10-03",
+          "resultado": "victoria",
+          "registro": "12-3",
+          "rivalNombre": "Virgiliu Frasineac",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 5,
+          "tiempo": "3:28",
+          "evento": "Fight Exclusive Night 30",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Won the vacant FEN Welterweight Championship."
+        },
+        {
+          "fecha": "2021-05-01",
+          "resultado": "derrota",
+          "registro": "12-4",
+          "rivalNombre": "Kaik Brito",
+          "rivalSlug": "kaik-brito",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "1:33",
+          "evento": "Oktagon 23",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2021-11-06",
+          "resultado": "derrota",
+          "registro": "12-5",
+          "rivalNombre": "Zdenek Polivka",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "Oktagon Prime 4",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Return to Middleweight."
+        },
+        {
+          "fecha": "2022-03-12",
+          "resultado": "victoria",
+          "registro": "13-5",
+          "rivalNombre": "Silas Robson",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "0:17",
+          "evento": "Fight Exclusive Night 39",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2022-09-24",
+          "resultado": "victoria",
+          "registro": "14-5",
+          "rivalNombre": "Mateusz Strzelczyk",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "KO (punch)",
+          "round": 1,
+          "tiempo": "1:57",
+          "evento": "MMA Attack 4",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (190 lb) bout."
+        },
+        {
+          "fecha": "2022-12-03",
+          "resultado": "victoria",
+          "registro": "15-5",
+          "rivalNombre": "Abdel Rahmane Driai",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "KO (punch)",
+          "round": 1,
+          "tiempo": "1:25",
+          "evento": "Oktagon 37",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-05-20",
+          "resultado": "victoria",
+          "registro": "16-5",
+          "rivalNombre": "Lee Chadwick",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "KO (punch)",
+          "round": 1,
+          "tiempo": "2:41",
+          "evento": "Oktagon 43",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2023-07-28",
+          "resultado": "victoria",
+          "registro": "17-5",
+          "rivalNombre": "Samuel Krištofič",
+          "rivalSlug": null,
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 1,
+          "tiempo": "0:55",
+          "evento": "Oktagon 45 Special",
+          "eventoSlug": null,
+          "importancia": "titulo",
+          "importanciaInferida": true,
+          "notas": "Oktagon Middleweight title eliminator."
+        },
+        {
+          "fecha": "2024-02-10",
+          "resultado": "derrota",
+          "registro": "17-6",
+          "rivalNombre": "Ihor Potieria",
+          "rivalSlug": "ihor-potieria",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Hermansson vs. Pyfer",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": "Catchweight (187.5 lb) bout; Potieria missed weight."
+        },
+        {
+          "fecha": "2025-09-06",
+          "resultado": "victoria",
+          "registro": "18-6",
+          "rivalNombre": "Brad Tavares",
+          "rivalSlug": "brad-tavares",
+          "metodo": "ko",
+          "metodoDetalle": "TKO (punches)",
+          "round": 3,
+          "tiempo": "1:43",
+          "evento": "UFC Fight Night: Imavov vs. Borralho",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2026-05-02",
+          "resultado": "derrota",
+          "registro": "18-7",
+          "rivalNombre": "Cameron Rowston",
+          "rivalSlug": null,
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Della Maddalena vs. Prates",
+          "eventoSlug": null,
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        },
+        {
+          "fecha": "2026-09-26",
+          "resultado": "derrota",
+          "registro": "18-8",
+          "rivalNombre": "Rodolfo Vieira",
+          "rivalSlug": "rodolfo-vieira",
+          "metodo": "dec",
+          "metodoDetalle": "Decision (unanimous)",
+          "round": 3,
+          "tiempo": "5:00",
+          "evento": "UFC Fight Night: Rosas Jr. vs. Barcelos",
+          "eventoSlug": "ufc-fight-night-2026-09-26",
+          "importancia": "main-card",
+          "importanciaInferida": true,
+          "notas": null
+        }
+      ]
     }
   },
   "sinPagina": [
@@ -94605,11 +96031,14 @@
     "alexia-thainara",
     "alice-pereira",
     "alik-lorenz",
+    "anvarbek-daniyalbekov",
     "baisangur-susurkaev",
     "carli-judice",
     "carlos-ulberg",
     "charles-radtke",
     "chelsea-chandler",
+    "chris-padilla",
+    "cody-haddon",
     "daria-zhelezniakova",
     "diyar-nurgozhay",
     "dom-mar-fan",
@@ -103617,6 +105046,18 @@
     },
     "samuel-sanches": {
       "checkedAt": "2026-11-28T19:40:25.147Z",
+      "found": false
+    },
+    "anvarbek-daniyalbekov": {
+      "checkedAt": "2026-12-01T01:18:15.987Z",
+      "found": false
+    },
+    "chris-padilla": {
+      "checkedAt": "2026-12-01T01:18:19.906Z",
+      "found": false
+    },
+    "cody-haddon": {
+      "checkedAt": "2026-12-01T01:18:21.952Z",
       "found": false
     }
   }
