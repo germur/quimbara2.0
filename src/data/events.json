@@ -192,7 +192,7 @@
       }
     ],
     "cardFetchError": null,
-    "cardCheckedAt": "2026-12-01T01:18:13.055Z",
+    "cardCheckedAt": "2026-12-02T10:18:21.457Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -377,6 +377,18 @@
           "Bruno Gustavo da Silva vs. Jafel Filho",
           "Marco Tulio vs. Park Jun-yong"
         ]
+      },
+      {
+        "checkedAt": "2026-12-02T10:18:21.457Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
+        "added": [
+          "Bruno Silva vs. Jafel Filho",
+          "JunYong Park vs. Marco Tulio"
+        ],
+        "removed": [
+          "Bruno Gustavo da Silva vs. Jafel Filho",
+          "Marco Tulio vs. Park Jun-yong"
+        ]
       }
     ],
     "espnEventId": "600062700",
@@ -386,7 +398,7 @@
     "country": "Saudi Arabia",
     "programmingStartUTC": "2026-12-05T15:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
-    "scheduleCheckedAt": "2026-12-01T01:18:13.055Z",
+    "scheduleCheckedAt": "2026-12-02T10:18:21.457Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc",
     "cardSupplement": null,
     "bg": "#FFD600",
@@ -675,10 +687,23 @@
         "removed": [
           "Roque Conceição Jr. vs. Nilson Rojas"
         ]
+      },
+      {
+        "checkedAt": "2026-12-02T10:18:21.582Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
+        "added": [
+          "Damian Pinas vs. Baisangur Susurkaev",
+          "Roque Conceição vs. Nilson Rojas",
+          "Chris Padilla vs. Chase Hooper",
+          "Chris Gutierrez vs. Cody Haddon"
+        ],
+        "removed": [
+          "Roque Conceição Jr. vs. Nilson Rojas"
+        ]
       }
     ],
     "espnEventId": "600061401",
-    "cardCheckedAt": "2026-12-01T01:18:13.158Z",
+    "cardCheckedAt": "2026-12-02T10:18:21.582Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
     "cardSource": "ESPN",
     "cardFetchError": null,
@@ -687,7 +712,7 @@
     "country": "USA",
     "programmingStartUTC": "2026-12-12T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-    "scheduleCheckedAt": "2026-12-01T01:18:13.158Z",
+    "scheduleCheckedAt": "2026-12-02T10:18:21.582Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
     "cardSupplement": null,
     "bg": "#E53935",
@@ -874,7 +899,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-01T01:18:13.282Z",
+    "cardCheckedAt": "2026-12-02T10:18:21.690Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -1008,6 +1033,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-02T10:18:21.690Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -1019,7 +1054,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-01T01:18:13.282Z",
+    "scheduleCheckedAt": "2026-12-02T10:18:21.690Z",
     "cardSupplement": null,
     "bg": "#7B1FA2",
     "color": "#fff"
