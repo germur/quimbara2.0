@@ -1,75 +1,75 @@
 {
   "event-details": {
-    "lastAttempt": "2026-12-02T10:18:21.886Z",
+    "lastAttempt": "2026-12-03T14:38:37.052Z",
     "ok": true,
     "detail": {
       "updated": 5,
       "failed": 0,
       "partial": []
     },
-    "lastSuccessfulFetch": "2026-12-02T10:18:21.886Z"
+    "lastSuccessfulFetch": "2026-12-03T14:38:37.052Z"
   },
   "Events": {
-    "lastAttempt": "2026-12-02T10:16:10.119Z",
+    "lastAttempt": "2026-12-03T14:36:37.815Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-02T10:16:10.119Z"
+      "completedAt": "2026-12-03T14:36:37.815Z"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:10.119Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:37.815Z"
   },
   "Fight Cards": {
-    "lastAttempt": "2026-12-02T10:16:16.555Z",
+    "lastAttempt": "2026-12-03T14:36:45.791Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-02T10:16:16.555Z"
+      "completedAt": "2026-12-03T14:36:45.791Z"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:16.555Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:45.791Z"
   },
   "Fighters": {
-    "lastAttempt": "2026-12-02T10:16:17.274Z",
+    "lastAttempt": "2026-12-03T14:36:46.903Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-02T10:16:17.274Z"
+      "completedAt": "2026-12-03T14:36:46.903Z"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:17.274Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:46.903Z"
   },
   "Results": {
-    "lastAttempt": "2026-12-02T10:16:17.801Z",
+    "lastAttempt": "2026-12-03T14:36:47.330Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-02T10:16:17.801Z"
+      "completedAt": "2026-12-03T14:36:47.330Z"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:17.801Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:47.330Z"
   },
   "Event Photos": {
-    "lastAttempt": "2026-12-02T10:16:17.937Z",
+    "lastAttempt": "2026-12-03T14:36:47.491Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-02T10:16:17.937Z"
+      "completedAt": "2026-12-03T14:36:47.491Z"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:17.937Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:47.491Z"
   },
   "rankings": {
-    "lastAttempt": "2026-12-02T10:16:18.474Z",
+    "lastAttempt": "2026-12-03T14:36:48.097Z",
     "ok": true,
     "detail": {
       "sourceEntries": 176,
       "assigned": 176,
       "divisions": 11
     },
-    "lastSuccessfulFetch": "2026-12-02T10:16:18.474Z"
+    "lastSuccessfulFetch": "2026-12-03T14:36:48.097Z"
   },
   "fight-history": {
-    "lastAttempt": "2026-12-02T10:19:46.485Z",
+    "lastAttempt": "2026-12-03T14:39:37.693Z",
     "ok": true,
     "detail": {
-      "updated": 69,
+      "updated": 97,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-02T10:19:46.485Z"
+    "lastSuccessfulFetch": "2026-12-03T14:39:37.693Z"
   },
   "images": {
-    "lastAttempt": "2026-12-02T10:19:47.923Z",
+    "lastAttempt": "2026-12-03T14:39:39.162Z",
     "ok": true,
     "detail": {
       "attempted": 0,
@@ -80,10 +80,10 @@
       "directoryProfiles": 3238,
       "remaining": 2088
     },
-    "lastSuccessfulFetch": "2026-12-02T10:19:47.923Z"
+    "lastSuccessfulFetch": "2026-12-03T14:39:39.162Z"
   },
   "records": {
-    "lastAttempt": "2026-12-02T10:18:20.867Z",
+    "lastAttempt": "2026-12-03T14:38:36.207Z",
     "ok": true,
     "detail": {
       "attempted": 100,
@@ -91,16 +91,16 @@
       "unavailable": 0,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-02T10:18:20.867Z"
+    "lastSuccessfulFetch": "2026-12-03T14:38:36.207Z"
   },
   "event-programs": {
-    "lastAttempt": "2026-12-02T10:18:22.089Z",
+    "lastAttempt": "2026-12-03T14:38:37.253Z",
     "ok": true,
     "detail": {
-      "checkedAt": "2026-12-02T10:18:22.087Z",
+      "checkedAt": "2026-12-03T14:38:37.252Z",
       "matched": 6,
       "sourceUrl": "https://www.ufc.com/events"
     },
-    "lastSuccessfulFetch": "2026-12-02T10:18:22.089Z"
+    "lastSuccessfulFetch": "2026-12-03T14:38:37.253Z"
   }
 }
