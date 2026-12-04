@@ -2767,22 +2767,35 @@
     "status": "completed"
   },
   {
+    "slug": "ufc-fight-night-295-2026-12-05",
+    "name": "UFC Fight Night 295",
+    "main": "TBD",
+    "loc": "Riyadh, Saudi Arabia",
+    "date": "2026-12-05",
+    "dateLabel": "5 dic 2026",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "unconfirmed"
+  },
+  {
     "slug": "ufc-fight-night-2026-12-05",
     "name": "UFC Fight Night",
-    "main": "Israel Adesanya vs. Sharabutdin Magomedov",
+    "main": "Israel Adesanya vs. Roman Kopylov",
     "loc": "Riyadh, Saudi Arabia",
     "date": "2026-12-05",
     "dateLabel": "5 dic 2026",
     "f1": "Israel Adesanya",
     "f1img": "/fighters/israel-adesanya.png",
-    "f2": "Sharabutdin Magomedov",
-    "f2img": "/fighters/shara-magomedov.png",
-    "status": "unconfirmed",
+    "f2": "Roman Kopylov",
+    "f2img": "/fighters/roman-kopylov.png",
+    "status": "upcoming",
     "fightCard": [
       {
         "f1": "Israel Adesanya",
-        "f2": "Sharabutdin Magomedov",
-        "sourceFightId": "401933595",
+        "f2": "Roman Kopylov",
+        "sourceFightId": "401938020",
         "weightClass": "Middleweight",
         "bout": "Main Event",
         "order": 0,
@@ -2790,7 +2803,7 @@
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "israel-adesanya",
-        "f2Id": "shara-magomedov"
+        "f2Id": "roman-kopylov"
       },
       {
         "f1": "Ian Machado Garry",
@@ -2918,9 +2931,7 @@
         "order": 10,
         "sourceStartUTC": "2026-12-05T15:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "bruno-silva",
-        "f2Id": "jafel-filho"
+        "segmentInferred": true
       },
       {
         "f1": "Pavel Andrusca",
@@ -2944,9 +2955,7 @@
         "order": 12,
         "sourceStartUTC": "2026-12-05T15:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "junyong-park",
-        "f2Id": "marco-tulio"
+        "segmentInferred": true
       },
       {
         "f1": "Anvarbek Daniyalbekov",
@@ -2963,7 +2972,7 @@
       }
     ],
     "cardFetchError": null,
-    "cardCheckedAt": "2026-12-03T14:38:36.667Z",
+    "cardCheckedAt": "2026-12-04T20:26:24.538Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -3160,6 +3169,18 @@
           "Bruno Gustavo da Silva vs. Jafel Filho",
           "Marco Tulio vs. Park Jun-yong"
         ]
+      },
+      {
+        "checkedAt": "2026-12-04T20:26:24.538Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
+        "added": [
+          "Bruno Silva vs. Jafel Filho",
+          "JunYong Park vs. Marco Tulio"
+        ],
+        "removed": [
+          "Bruno Gustavo da Silva vs. Jafel Filho",
+          "Marco Tulio vs. Park Jun-yong"
+        ]
       }
     ],
     "espnEventId": "600062700",
@@ -3169,22 +3190,9 @@
     "country": "Saudi Arabia",
     "programmingStartUTC": "2026-12-05T15:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261205",
-    "scheduleCheckedAt": "2026-12-03T14:38:36.667Z",
+    "scheduleCheckedAt": "2026-12-04T20:26:24.538Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc",
     "cardSupplement": null
-  },
-  {
-    "slug": "ufc-fight-night-295-2026-12-05",
-    "name": "UFC Fight Night 295",
-    "main": "TBD",
-    "loc": "Riyadh, Saudi Arabia",
-    "date": "2026-12-05",
-    "dateLabel": "5 dic 2026",
-    "f1": "TBD",
-    "f1img": "",
-    "f2": "TBD",
-    "f2img": "",
-    "status": "upcoming"
   },
   {
     "slug": "ufc-335-2026-12-12",
@@ -3239,23 +3247,12 @@
         "f2Id": "charles-johnson"
       },
       {
-        "f1": "Damian Pinas",
-        "f2": "Baisangur Susurkaev",
-        "sourceFightId": "401936139",
-        "weightClass": "Middleweight",
-        "bout": "maincard",
-        "order": 3,
-        "sourceStartUTC": "2026-12-13T02:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
-      },
-      {
         "f1": "Kyler Phillips",
         "f2": "Ethyn Ewing",
         "sourceFightId": "401936138",
         "weightClass": "Bantamweight",
         "bout": "maincard",
-        "order": 4,
+        "order": 3,
         "sourceStartUTC": "2026-12-13T02:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
@@ -3263,12 +3260,38 @@
         "f2Id": "ethyn-ewing"
       },
       {
+        "f1": "Chris Padilla",
+        "f2": "Chase Hooper",
+        "sourceFightId": "401937587",
+        "weightClass": "Lightweight",
+        "bout": "maincard",
+        "order": 4,
+        "sourceStartUTC": "2026-12-12T23:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "chris-padilla",
+        "f2Id": "chase-hooper"
+      },
+      {
+        "f1": "Chris Gutierrez",
+        "f2": "Cody Haddon",
+        "sourceFightId": "401937588",
+        "weightClass": "Bantamweight",
+        "bout": "maincard",
+        "order": 5,
+        "sourceStartUTC": "2026-12-12T23:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "chris-gutierrez",
+        "f2Id": "cody-haddon"
+      },
+      {
         "f1": "Quentin Pasley",
         "f2": "Junior Tafa",
         "sourceFightId": "401930356",
         "weightClass": "Light Heavyweight",
         "bout": "maincard",
-        "order": 5,
+        "order": 6,
         "sourceStartUTC": "2026-12-12T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
@@ -3281,8 +3304,8 @@
         "sourceFightId": "401936998",
         "weightClass": "W Bantamweight",
         "bout": "prelim",
-        "order": 6,
-        "sourceStartUTC": "2026-12-12T22:00Z",
+        "order": 7,
+        "sourceStartUTC": "2026-12-12T21:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "jacqueline-cavalcanti",
@@ -3294,36 +3317,10 @@
         "sourceFightId": "401936140",
         "weightClass": "Flyweight",
         "bout": "prelim",
-        "order": 7,
-        "sourceStartUTC": "2026-12-12T22:00Z",
+        "order": 8,
+        "sourceStartUTC": "2026-12-12T21:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true
-      },
-      {
-        "f1": "Chris Padilla",
-        "f2": "Chase Hooper",
-        "sourceFightId": "401937587",
-        "weightClass": "Lightweight",
-        "bout": "prelim",
-        "order": 8,
-        "sourceStartUTC": "2026-12-12T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "chris-padilla",
-        "f2Id": "chase-hooper"
-      },
-      {
-        "f1": "Chris Gutierrez",
-        "f2": "Cody Haddon",
-        "sourceFightId": "401937588",
-        "weightClass": "Bantamweight",
-        "bout": "prelim",
-        "order": 9,
-        "sourceStartUTC": "2026-12-12T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "chris-gutierrez",
-        "f2Id": "cody-haddon"
       }
     ],
     "cardHistory": [
@@ -3497,10 +3494,20 @@
         "removed": [
           "Roque Conceição Jr. vs. Nilson Rojas"
         ]
+      },
+      {
+        "checkedAt": "2026-12-04T20:26:24.673Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
+        "added": [
+          "Roque Conceição vs. Nilson Rojas"
+        ],
+        "removed": [
+          "Roque Conceição Jr. vs. Nilson Rojas"
+        ]
       }
     ],
     "espnEventId": "600061401",
-    "cardCheckedAt": "2026-12-03T14:38:36.781Z",
+    "cardCheckedAt": "2026-12-04T20:26:24.673Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
     "cardSource": "ESPN",
     "cardFetchError": null,
@@ -3509,7 +3516,7 @@
     "country": "USA",
     "programmingStartUTC": "2026-12-12T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-    "scheduleCheckedAt": "2026-12-03T14:38:36.781Z",
+    "scheduleCheckedAt": "2026-12-04T20:26:24.673Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
     "cardSupplement": null
   },
@@ -3707,7 +3714,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-03T14:38:36.900Z",
+    "cardCheckedAt": "2026-12-04T20:26:24.778Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -3861,6 +3868,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-04T20:26:24.778Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -3872,7 +3889,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-03T14:38:36.900Z",
+    "scheduleCheckedAt": "2026-12-04T20:26:24.778Z",
     "cardSupplement": null
   },
   {
@@ -4045,7 +4062,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-03T14:38:36.971Z",
+    "cardCheckedAt": "2026-12-04T20:26:24.923Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4074,7 +4091,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-03T14:38:36.971Z",
+    "scheduleCheckedAt": "2026-12-04T20:26:24.923Z",
     "cardSupplement": null
   },
   {
@@ -4208,7 +4225,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-03T14:38:37.051Z",
+    "cardCheckedAt": "2026-12-04T20:26:25.073Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4232,7 +4249,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T23:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-03T14:38:37.051Z"
+    "scheduleCheckedAt": "2026-12-04T20:26:25.073Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
