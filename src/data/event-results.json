@@ -285,5 +285,165 @@
         "checkedAt": "2026-12-05T19:57:43.958Z"
       }
     ]
+  },
+  {
+    "eventId": "ufc-fight-night-2026-12-05",
+    "date": "2026-12-05",
+    "results": [
+      {
+        "w": "Roman Kopylov",
+        "l": "Israel Adesanya",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 5,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Ian Garry",
+        "l": "Yaroslav Amosov",
+        "outcome": "win",
+        "method": "TKO (Front Kick to the Body and Punches)",
+        "round": 4,
+        "time": "3:48",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Luke Riley",
+        "l": "Gabriel Santos",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Levan Chokheli",
+        "l": "Islam Dulatov",
+        "outcome": "win",
+        "method": "Decision (Split)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Mairon Santos",
+        "l": "Akbar Abdullaev",
+        "outcome": "win",
+        "method": "KO (Head Kick)",
+        "round": 2,
+        "time": "0:44",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Magomed Tuchalov",
+        "l": "Ion Cutelaba",
+        "outcome": "win",
+        "method": "Decision (Split)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Uran Satybaldiev",
+        "l": "Ivan Gnizditskiy",
+        "outcome": "win",
+        "method": "TKO (Punches)",
+        "round": 2,
+        "time": "4:03",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Abdul Hussein",
+        "l": "Hecher Sosa",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Elves Brener",
+        "l": "Mateusz Rebecki",
+        "outcome": "win",
+        "method": "TKO (Punches)",
+        "round": 2,
+        "time": "4:01",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Matthieu Letho Duclos",
+        "l": "Modestino Rodrigues",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Jafel Filho",
+        "l": "Bruno Silva",
+        "outcome": "win",
+        "method": "Submission (Triangle Choke)",
+        "round": 1,
+        "time": "3:23",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Pavel Andrusca",
+        "l": "Mehemmedali Osmanli",
+        "outcome": "win",
+        "method": "Decision (Split)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Jun Yong Park",
+        "l": "Marco Tulio",
+        "outcome": "win",
+        "method": "Decision (Split)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      },
+      {
+        "w": "Anvarbek Daniyalbekov",
+        "l": "Robert Bryczek",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
+        "checkedAt": "2026-12-06T19:57:22.185Z"
+      }
+    ]
   }
 ]

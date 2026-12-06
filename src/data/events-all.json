@@ -2777,7 +2777,7 @@
     "f1img": "",
     "f2": "TBD",
     "f2img": "",
-    "status": "unconfirmed"
+    "status": "completed"
   },
   {
     "slug": "ufc-fight-night-2026-12-05",
@@ -2790,7 +2790,7 @@
     "f1img": "/fighters/israel-adesanya.png",
     "f2": "Roman Kopylov",
     "f2img": "/fighters/roman-kopylov.png",
-    "status": "unconfirmed",
+    "status": "completed",
     "fightCard": [
       {
         "f1": "Israel Adesanya",
@@ -2803,7 +2803,9 @@
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "israel-adesanya",
-        "f2Id": "roman-kopylov"
+        "f2Id": "roman-kopylov",
+        "f1StatsId": "1338e2c7480bdf9e",
+        "f2StatsId": "9d83f6da776ff7d6"
       },
       {
         "f1": "Ian Machado Garry",
@@ -2816,7 +2818,9 @@
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "ian-machado-garry",
-        "f2Id": "yaroslav-amosov"
+        "f2Id": "yaroslav-amosov",
+        "f1StatsId": "442c9011034ae1fd",
+        "f2StatsId": "f139d6836efd43dd"
       },
       {
         "f1": "Luke Riley",
@@ -2829,7 +2833,9 @@
         "sourceStatus": "STATUS_IN_PROGRESS_2",
         "segmentInferred": true,
         "f1Id": "luke-riley",
-        "f2Id": "gabriel-santos"
+        "f2Id": "gabriel-santos",
+        "f1StatsId": "b1de86d835638319",
+        "f2StatsId": "f2f140ce7532e327"
       },
       {
         "f1": "Levan Chokheli",
@@ -2842,7 +2848,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "levan-chokheli",
-        "f2Id": "islam-dulatov"
+        "f2Id": "islam-dulatov",
+        "f1StatsId": "a69a7120cf26669d",
+        "f2StatsId": "e803242fb2e41112"
       },
       {
         "f1": "Mairon Santos",
@@ -2855,7 +2863,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "mairon-santos",
-        "f2Id": "akbar-abdullaev"
+        "f2Id": "akbar-abdullaev",
+        "f1StatsId": "480779d7f9a424d3",
+        "f2StatsId": "24cb8f04de1310cb"
       },
       {
         "f1": "Magomed Tuchalov",
@@ -2868,7 +2878,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "magomed-tuchalov",
-        "f2Id": "ion-cutelaba"
+        "f2Id": "ion-cutelaba",
+        "f1StatsId": "bc5a51159ec2fdf2",
+        "f2StatsId": "cd13728ae1151f46"
       },
       {
         "f1": "Uran Satybaldiev",
@@ -2881,7 +2893,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "uran-satybaldiev",
-        "f2Id": "ivan-gnizditskiy"
+        "f2Id": "ivan-gnizditskiy",
+        "f1StatsId": "02f484417a6fa69d",
+        "f2StatsId": "057a241e4ba90c4d"
       },
       {
         "f1": "Abdul Hussein",
@@ -2894,7 +2908,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "abdul-hussein",
-        "f2Id": "hecher-sosa"
+        "f2Id": "hecher-sosa",
+        "f1StatsId": "0e6bc8d1d6c0ad90",
+        "f2StatsId": "ec3bd30378d63dd1"
       },
       {
         "f1": "Mateusz Rębecki",
@@ -2907,7 +2923,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "mateusz-rebecki",
-        "f2Id": "elves-brener"
+        "f2Id": "elves-brener",
+        "f1StatsId": "849c5d9979df5357",
+        "f2StatsId": "48a9a128784d53d1"
       },
       {
         "f1": "Modestino Rodrigues",
@@ -2920,7 +2938,8 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "modestino-rodrigues",
-        "f2Id": "matthieu-letho-duclos"
+        "f2Id": "matthieu-letho-duclos",
+        "f1StatsId": "48e43b65f7838878"
       },
       {
         "f1": "Bruno Silva",
@@ -2933,7 +2952,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "bruno-silva",
-        "f2Id": "jafel-filho"
+        "f2Id": "jafel-filho",
+        "f1StatsId": "294aa73dbf37d281",
+        "f2StatsId": "65adf3856c4d9256"
       },
       {
         "f1": "Pavel Andrusca",
@@ -2946,7 +2967,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "pavel-andrusca",
-        "f2Id": "mehemmedeli-osmanli"
+        "f2Id": "mehemmedeli-osmanli",
+        "f1StatsId": "93f9c19ae41d2a97",
+        "f2StatsId": "2bbdbc925f4323ac"
       },
       {
         "f1": "JunYong Park",
@@ -2959,7 +2982,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "junyong-park",
-        "f2Id": "marco-tulio"
+        "f2Id": "marco-tulio",
+        "f1StatsId": "285ae0b4a68221f4",
+        "f2StatsId": "9384e71bca6c409d"
       },
       {
         "f1": "Anvarbek Daniyalbekov",
@@ -2972,7 +2997,9 @@
         "sourceStatus": "STATUS_FINAL",
         "segmentInferred": true,
         "f1Id": "anvarbek-daniyalbekov",
-        "f2Id": "robert-bryczek"
+        "f2Id": "robert-bryczek",
+        "f1StatsId": "859e0dafd04fe1ca",
+        "f2StatsId": "f96856f9d69fd7e4"
       }
     ],
     "cardFetchError": null,
@@ -3254,7 +3281,7 @@
         "f1": "Chris Ewert",
         "f2": "Damian Pinas",
         "sourceFightId": "401938150",
-        "weightClass": "Middleweight",
+        "weightClass": "Light Heavyweight",
         "bout": "maincard",
         "order": 3,
         "sourceStartUTC": "2026-12-13T02:00Z",
@@ -3268,7 +3295,7 @@
         "weightClass": "Bantamweight",
         "bout": "maincard",
         "order": 4,
-        "sourceStartUTC": "2026-12-13T02:00Z",
+        "sourceStartUTC": "2026-12-12T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "kyler-phillips",
@@ -3281,7 +3308,7 @@
         "weightClass": "Lightweight",
         "bout": "maincard",
         "order": 5,
-        "sourceStartUTC": "2026-12-13T00:00Z",
+        "sourceStartUTC": "2026-12-12T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "chris-padilla",
@@ -3294,7 +3321,7 @@
         "weightClass": "Bantamweight",
         "bout": "maincard",
         "order": 6,
-        "sourceStartUTC": "2026-12-13T00:00Z",
+        "sourceStartUTC": "2026-12-12T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "chris-gutierrez",
@@ -3305,9 +3332,9 @@
         "f2": "Junior Tafa",
         "sourceFightId": "401930356",
         "weightClass": "Light Heavyweight",
-        "bout": "prelim",
+        "bout": "maincard",
         "order": 7,
-        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStartUTC": "2026-12-12T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "quentin-pasley",
@@ -3320,7 +3347,7 @@
         "weightClass": "W Bantamweight",
         "bout": "prelim",
         "order": 8,
-        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStartUTC": "2026-12-12T21:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "jacqueline-cavalcanti",
@@ -3333,7 +3360,7 @@
         "weightClass": "Flyweight",
         "bout": "prelim",
         "order": 9,
-        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStartUTC": "2026-12-12T21:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true
       }
@@ -3531,10 +3558,22 @@
           "Damian Pinas vs. Christopher Ewert",
           "Roque Conceição Jr. vs. Nilson Rojas"
         ]
+      },
+      {
+        "checkedAt": "2026-12-06T19:59:08.643Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
+        "added": [
+          "Chris Ewert vs. Damian Pinas",
+          "Roque Conceição vs. Nilson Rojas"
+        ],
+        "removed": [
+          "Damian Pinas vs. Christopher Ewert",
+          "Roque Conceição Jr. vs. Nilson Rojas"
+        ]
       }
     ],
     "espnEventId": "600061401",
-    "cardCheckedAt": "2026-12-05T19:59:33.984Z",
+    "cardCheckedAt": "2026-12-06T19:59:08.643Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
     "cardSource": "ESPN",
     "cardFetchError": null,
@@ -3543,7 +3582,7 @@
     "country": "USA",
     "programmingStartUTC": "2026-12-12T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-    "scheduleCheckedAt": "2026-12-05T19:59:33.984Z",
+    "scheduleCheckedAt": "2026-12-06T19:59:08.643Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
     "cardSupplement": null
   },
@@ -3741,7 +3780,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-05T19:59:34.111Z",
+    "cardCheckedAt": "2026-12-06T19:59:08.751Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -3915,6 +3954,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-06T19:59:08.751Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -3926,7 +3975,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-05T19:59:34.111Z",
+    "scheduleCheckedAt": "2026-12-06T19:59:08.751Z",
     "cardSupplement": null
   },
   {
@@ -4099,7 +4148,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-05T19:59:34.167Z",
+    "cardCheckedAt": "2026-12-06T19:59:08.855Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4128,7 +4177,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-05T19:59:34.167Z",
+    "scheduleCheckedAt": "2026-12-06T19:59:08.855Z",
     "cardSupplement": null
   },
   {
@@ -4262,7 +4311,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-05T19:59:34.249Z",
+    "cardCheckedAt": "2026-12-06T19:59:08.939Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4286,7 +4335,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T23:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-05T19:59:34.249Z"
+    "scheduleCheckedAt": "2026-12-06T19:59:08.939Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
