@@ -3367,12 +3367,25 @@
         "f2Id": "michelle-montague"
       },
       {
+        "f1": "Malcolm Wellmaker",
+        "f2": "John Yannis",
+        "sourceFightId": "401938970",
+        "weightClass": "Featherweight",
+        "bout": "prelim",
+        "order": 10,
+        "sourceStartUTC": "2026-12-12T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "malcolm-wellmaker",
+        "f2Id": "john-yannis"
+      },
+      {
         "f1": "Angela Hill",
         "f2": "Shanelle Dyer",
         "sourceFightId": "401938971",
         "weightClass": "W Strawweight",
         "bout": "prelim",
-        "order": 10,
+        "order": 11,
         "sourceStartUTC": "2026-12-12T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
@@ -3385,21 +3398,13 @@
         "sourceFightId": "401936140",
         "weightClass": "Flyweight",
         "bout": "prelim",
-        "order": 11,
+        "order": 12,
         "sourceStartUTC": "2026-12-12T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true
       }
     ],
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-16T21:55:34.848Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-        "added": [
-          "Maycee Barber vs. Carli Judice"
-        ],
-        "removed": []
-      },
       {
         "checkedAt": "2026-11-17T20:34:14.881Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
@@ -3597,10 +3602,22 @@
           "Malcolm Wellmaker vs. John Yannis",
           "Roque Conceição Jr. vs. Nilson Rojas"
         ]
+      },
+      {
+        "checkedAt": "2026-12-08T23:14:34.414Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
+        "added": [
+          "Chris Ewert vs. Damian Pinas",
+          "Roque Conceição vs. Nilson Rojas"
+        ],
+        "removed": [
+          "Damian Pinas vs. Christopher Ewert",
+          "Roque Conceição Jr. vs. Nilson Rojas"
+        ]
       }
     ],
     "espnEventId": "600061401",
-    "cardCheckedAt": "2026-12-08T01:27:32.125Z",
+    "cardCheckedAt": "2026-12-08T23:14:34.414Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
     "cardSource": "ESPN",
     "cardFetchError": null,
@@ -3609,7 +3626,7 @@
     "country": "USA",
     "programmingStartUTC": "2026-12-12T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212",
-    "scheduleCheckedAt": "2026-12-08T01:27:32.125Z",
+    "scheduleCheckedAt": "2026-12-08T23:14:34.414Z",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
     "cardSupplement": null
   },
@@ -3807,17 +3824,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-08T01:27:32.304Z",
+    "cardCheckedAt": "2026-12-08T23:14:34.524Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-17T11:41:59.795Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "TBA vs. Opponent TBA"
-        ],
-        "removed": []
-      },
       {
         "checkedAt": "2026-11-17T20:34:15.010Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4001,6 +4010,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-08T23:14:34.524Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4012,7 +4031,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-08T01:27:32.304Z",
+    "scheduleCheckedAt": "2026-12-08T23:14:34.524Z",
     "cardSupplement": null
   },
   {
@@ -4185,7 +4204,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-08T01:27:32.401Z",
+    "cardCheckedAt": "2026-12-08T23:14:34.628Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4214,7 +4233,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-08T01:27:32.401Z",
+    "scheduleCheckedAt": "2026-12-08T23:14:34.628Z",
     "cardSupplement": null
   },
   {
@@ -4348,7 +4367,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-08T01:27:32.498Z",
+    "cardCheckedAt": "2026-12-08T23:14:34.690Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4372,7 +4391,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T23:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-08T01:27:32.498Z"
+    "scheduleCheckedAt": "2026-12-08T23:14:34.690Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",

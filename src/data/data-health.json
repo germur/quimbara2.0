@@ -1,75 +1,75 @@
 {
   "event-details": {
-    "lastAttempt": "2026-12-08T01:27:32.499Z",
+    "lastAttempt": "2026-12-08T23:14:34.691Z",
     "ok": true,
     "detail": {
       "updated": 4,
       "failed": 0,
       "partial": []
     },
-    "lastSuccessfulFetch": "2026-12-08T01:27:32.499Z"
+    "lastSuccessfulFetch": "2026-12-08T23:14:34.691Z"
   },
   "Events": {
-    "lastAttempt": "2026-12-08T01:25:35.711Z",
+    "lastAttempt": "2026-12-08T23:12:38.836Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-08T01:25:35.711Z"
+      "completedAt": "2026-12-08T23:12:38.836Z"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:35.711Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:38.836Z"
   },
   "Fight Cards": {
-    "lastAttempt": "2026-12-08T01:25:41.348Z",
+    "lastAttempt": "2026-12-08T23:12:45.687Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-08T01:25:41.348Z"
+      "completedAt": "2026-12-08T23:12:45.687Z"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:41.348Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:45.687Z"
   },
   "Fighters": {
-    "lastAttempt": "2026-12-08T01:25:41.960Z",
+    "lastAttempt": "2026-12-08T23:12:46.340Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-08T01:25:41.960Z"
+      "completedAt": "2026-12-08T23:12:46.339Z"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:41.960Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:46.340Z"
   },
   "Results": {
-    "lastAttempt": "2026-12-08T01:25:42.531Z",
+    "lastAttempt": "2026-12-08T23:12:46.813Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-08T01:25:42.531Z"
+      "completedAt": "2026-12-08T23:12:46.813Z"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:42.531Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:46.813Z"
   },
   "Event Photos": {
-    "lastAttempt": "2026-12-08T01:25:42.661Z",
+    "lastAttempt": "2026-12-08T23:12:46.961Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-08T01:25:42.661Z"
+      "completedAt": "2026-12-08T23:12:46.961Z"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:42.661Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:46.961Z"
   },
   "rankings": {
-    "lastAttempt": "2026-12-08T01:25:43.133Z",
+    "lastAttempt": "2026-12-08T23:12:47.428Z",
     "ok": true,
     "detail": {
       "sourceEntries": 176,
       "assigned": 176,
       "divisions": 11
     },
-    "lastSuccessfulFetch": "2026-12-08T01:25:43.133Z"
+    "lastSuccessfulFetch": "2026-12-08T23:12:47.428Z"
   },
   "fight-history": {
-    "lastAttempt": "2026-12-08T01:28:32.844Z",
+    "lastAttempt": "2026-12-08T23:15:36.347Z",
     "ok": true,
     "detail": {
-      "updated": 93,
+      "updated": 65,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-08T01:28:32.844Z"
+    "lastSuccessfulFetch": "2026-12-08T23:15:36.347Z"
   },
   "images": {
-    "lastAttempt": "2026-12-08T01:28:33.996Z",
+    "lastAttempt": "2026-12-08T23:15:37.660Z",
     "ok": true,
     "detail": {
       "attempted": 0,
@@ -80,27 +80,27 @@
       "directoryProfiles": 3238,
       "remaining": 2088
     },
-    "lastSuccessfulFetch": "2026-12-08T01:28:33.996Z"
+    "lastSuccessfulFetch": "2026-12-08T23:15:37.660Z"
   },
   "records": {
-    "lastAttempt": "2026-12-08T01:27:31.634Z",
+    "lastAttempt": "2026-12-08T23:14:34.015Z",
     "ok": true,
     "detail": {
       "attempted": 100,
-      "updated": 98,
-      "unavailable": 2,
+      "updated": 100,
+      "unavailable": 0,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-08T01:27:31.634Z"
+    "lastSuccessfulFetch": "2026-12-08T23:14:34.015Z"
   },
   "event-programs": {
-    "lastAttempt": "2026-12-08T01:27:32.728Z",
+    "lastAttempt": "2026-12-08T23:14:34.854Z",
     "ok": true,
     "detail": {
-      "checkedAt": "2026-12-08T01:27:32.726Z",
+      "checkedAt": "2026-12-08T23:14:34.852Z",
       "matched": 5,
       "sourceUrl": "https://www.ufc.com/events"
     },
-    "lastSuccessfulFetch": "2026-12-08T01:27:32.728Z"
+    "lastSuccessfulFetch": "2026-12-08T23:14:34.854Z"
   }
 }
