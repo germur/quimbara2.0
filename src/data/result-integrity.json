@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T20:00:08.913Z",
+  "checkedAt": "2026-12-08T01:28:50.666Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -7,14 +7,21 @@
       "record": "22-2-1",
       "historyRecord": "21-2-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/magomed-ankalaev",
-      "historyCheckedAt": "2026-12-06T19:59:35.308Z"
+      "historyCheckedAt": "2026-12-08T01:28:29.209Z"
+    },
+    {
+      "slug": "tom-aspinall",
+      "record": "15-3-1",
+      "historyRecord": "15-3",
+      "recordSourceUrl": "https://www.ufc.com/athlete/tom-aspinall",
+      "historyCheckedAt": "2026-12-08T01:28:26.721Z"
     },
     {
       "slug": "steven-asplund",
       "record": "8-2-0",
       "historyRecord": "15-2",
       "recordSourceUrl": "https://www.ufc.com/athlete/steven-asplund",
-      "historyCheckedAt": "2026-12-06T19:59:21.050Z"
+      "historyCheckedAt": "2026-12-08T01:27:58.310Z"
     },
     {
       "slug": "maycee-barber",
@@ -27,7 +34,7 @@
       "slug": "edgar-chairez",
       "record": "14-6-0",
       "historyRecord": "14-7",
-      "historyCheckedAt": "2026-12-06T19:59:33.946Z"
+      "historyCheckedAt": "2026-12-08T01:28:27.825Z"
     },
     {
       "slug": "chelsea-chandler",
@@ -48,55 +55,55 @@
       "record": "16-4-0",
       "historyRecord": "15-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/paulo-costa",
-      "historyCheckedAt": "2026-12-06T19:59:36.708Z"
+      "historyCheckedAt": "2026-12-08T01:28:30.672Z"
     },
     {
       "slug": "tim-elliott",
       "record": "23-14-1",
       "historyRecord": "22-14-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/tim-elliott",
-      "historyCheckedAt": "2026-12-06T19:59:37.614Z"
+      "historyCheckedAt": "2026-12-08T01:28:31.642Z"
     },
     {
       "slug": "steve-erceg",
       "record": "14-5-0",
       "historyRecord": "14-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/steve-erceg",
-      "historyCheckedAt": "2026-12-06T19:59:37.899Z"
+      "historyCheckedAt": "2026-12-08T01:28:31.945Z"
     },
     {
       "slug": "rafa-garcia",
       "record": "19-5-0",
       "historyRecord": "18-5",
-      "historyCheckedAt": "2026-12-06T19:59:35.011Z"
+      "historyCheckedAt": "2026-12-08T01:28:28.903Z"
     },
     {
       "slug": "chris-gutierrez",
       "record": "22-6-2",
       "historyRecord": "22-7-2",
       "recordSourceUrl": "https://www.ufc.com/athlete/chris-gutierrez",
-      "historyCheckedAt": "2026-12-06T19:59:25.642Z"
+      "historyCheckedAt": "2026-12-08T01:28:02.962Z"
     },
     {
       "slug": "max-holloway",
       "record": "27-9-0",
       "historyRecord": "28-9",
       "recordSourceUrl": "https://www.ufc.com/athlete/max-holloway",
-      "historyCheckedAt": "2026-12-06T19:59:37.020Z"
+      "historyCheckedAt": "2026-12-08T01:28:30.988Z"
     },
     {
       "slug": "miranda-maverick",
       "record": "17-6-0",
       "historyRecord": "15-6",
       "recordSourceUrl": "https://www.ufc.com/athlete/miranda-maverick",
-      "historyCheckedAt": "2026-12-06T19:59:38.203Z"
+      "historyCheckedAt": "2026-12-08T01:28:32.258Z"
     },
     {
       "slug": "alonzo-menifield",
       "record": "19-6-1",
       "historyRecord": "18-6-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/alonzo-menifield",
-      "historyCheckedAt": "2026-12-06T19:59:38.521Z"
+      "historyCheckedAt": "2026-12-08T01:28:32.575Z"
     },
     {
       "slug": "bryce-mitchell",
@@ -123,7 +130,7 @@
       "record": "26-12-0",
       "historyRecord": "25-12",
       "recordSourceUrl": "https://www.ufc.com/athlete/bruno-korea-0",
-      "historyCheckedAt": "2026-12-06T19:59:14.645Z"
+      "historyCheckedAt": "2026-12-08T01:27:51.333Z"
     },
     {
       "slug": "amanda-nunes",
@@ -137,21 +144,21 @@
       "record": "37-11-0",
       "historyRecord": "36-11",
       "recordSourceUrl": "https://www.ufc.com/athlete/charles-oliveira",
-      "historyCheckedAt": "2026-12-06T19:59:28.893Z"
+      "historyCheckedAt": "2026-12-08T01:28:06.247Z"
     },
     {
       "slug": "junyong-park",
       "record": "19-7-0",
       "historyRecord": "20-7",
       "recordSourceUrl": "https://www.ufc.com/athlete/jun-yong-park",
-      "historyCheckedAt": "2026-12-06T19:59:12.256Z"
+      "historyCheckedAt": "2026-12-08T01:27:48.997Z"
     },
     {
       "slug": "quentin-pasley",
       "record": "1-0-0",
       "historyRecord": "7-6",
       "recordSourceUrl": "https://www.ufc.com/athlete/quentin-pasley",
-      "historyCheckedAt": "2026-12-06T19:59:27.623Z"
+      "historyCheckedAt": "2026-12-08T01:28:04.981Z"
     },
     {
       "slug": "julianna-pena",
@@ -179,7 +186,7 @@
       "record": "21-5-0",
       "historyRecord": "20-5",
       "recordSourceUrl": "https://www.ufc.com/athlete/yair-rodriguez",
-      "historyCheckedAt": "2026-12-06T19:59:31.703Z"
+      "historyCheckedAt": "2026-12-08T01:28:09.167Z"
     },
     {
       "slug": "tatiana-suarez",
@@ -200,7 +207,7 @@
       "record": "24-12-1",
       "historyRecord": "23-12-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/marlon-vera",
-      "historyCheckedAt": "2026-12-06T19:59:37.319Z"
+      "historyCheckedAt": "2026-12-08T01:28:31.328Z"
     },
     {
       "slug": "marvin-vettori",
@@ -213,14 +220,14 @@
       "record": "28-9-0",
       "historyRecord": "26-9",
       "recordSourceUrl": "https://www.ufc.com/athlete/robert-whittaker",
-      "historyCheckedAt": "2026-12-06T19:59:36.414Z"
+      "historyCheckedAt": "2026-12-08T01:28:30.362Z"
     },
     {
       "slug": "roberto-soldic",
       "record": "22-4-0",
       "historyRecord": "21-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/roberto-soldic",
-      "historyCheckedAt": "2026-12-06T19:59:19.625Z"
+      "historyCheckedAt": "2026-12-08T01:27:56.439Z"
     }
   ],
   "errors": []
