@@ -27,7 +27,7 @@ const cfgEventos = (CONFIG as any).eventos as Record<
   string,
   {
     cierre?: string;
-    peleas?: Record<string, { underdog?: Esquina | null }>;
+    peleas?: Record<string, { underdog?: Esquina | null; segmento?: Segmento; roundsProgramados?: 3 | 5 }>;
     picksQuimbara?: PicksEvento;
   }
 >;
@@ -104,6 +104,7 @@ export function getEventoQuiniela(slug: string): EventoQuiniela | null {
     .sort((a: any, b: any) => (a.order ?? 0) - (b.order ?? 0))
     .map((b: any): PeleaQuiniela => {
       const id = idPelea(b.f1, b.f2);
+      const ajuste = cfg.peleas?.[id];
       return {
         id,
         orden: b.order ?? 0,
@@ -112,10 +113,11 @@ export function getEventoQuiniela(slug: string): EventoQuiniela | null {
         f1Slug: slugPorNombre.get(slugificar(b.f1)) ?? null,
         f2Slug: slugPorNombre.get(slugificar(b.f2)) ?? null,
         division: b.weightClass ?? '',
-        boutLabel: b.bout ?? '',
-        segmento: normalizarSegmento(b.bout),
+        boutLabel: ajuste?.segmento === 'preliminar' ? 'Preliminar' : (b.bout ?? ''),
+        segmento: ajuste?.segmento ?? normalizarSegmento(b.bout),
         esMainEvent: esMainEvent(b.bout),
-        underdog: cfg.peleas?.[id]?.underdog ?? null,
+        roundsProgramados: ajuste?.roundsProgramados,
+        underdog: ajuste?.underdog ?? null,
       };
     });
 

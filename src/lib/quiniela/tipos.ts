@@ -40,6 +40,7 @@ export interface PeleaQuiniela {
   boutLabel: string;
   segmento: Segmento;
   esMainEvent: boolean;
+  roundsProgramados?: 3 | 5;
   /**
    * Esquina marcada como underdog según las odds de apertura.
    * Viene de quiniela-eventos.json, NO se calcula — el brief es explícito.

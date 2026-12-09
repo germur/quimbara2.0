@@ -11,8 +11,9 @@
  * Cada regla del brief tiene su caso.
  */
 
-import { calcularPuntaje, puntajeMaximo, calcularRacha, PUNTOS } from '../src/lib/quiniela/puntaje.ts';
+import { calcularPuntaje, puntajeMaximo, calcularRacha, roundsValidos, PUNTOS } from '../src/lib/quiniela/puntaje.ts';
 import type { PeleaQuiniela, PicksEvento, ResultadosEvento } from '../src/lib/quiniela/tipos.ts';
+import { getEventoQuiniela, estaCerradoPorFecha } from '../src/lib/quiniela/cartelera.ts';
 
 let ok = 0;
 const fallos: string[] = [];
@@ -173,6 +174,25 @@ chequear('racha cuenta consecutivos con puntaje > 0',
 
 chequear('racha 0 si el ultimo evento no puntuo',
   calcularRacha([{ total: 0 }, { total: 12 }]), 0);
+
+const ufc335 = getEventoQuiniela('ufc-335-2026-12-12');
+if (!ufc335) throw new Error('Falta la quiniela de UFC 335');
+const estelares335 = ufc335.peleas.filter(p => p.segmento === 'estelar');
+chequear('UFC 335: cinco estelares y ocho preliminares',
+  [estelares335.length, ufc335.peleas.length - estelares335.length], [5, 8]);
+const comain335 = ufc335.peleas.find(p => p.id === 'alex-pereira-vs-sergei-pavlovich');
+chequear('UFC 335: la coestelar permite R4 y R5 con las esquinas intactas',
+  comain335 && [comain335.f1, comain335.f2, roundsValidos(comain335.esMainEvent, comain335.roundsProgramados)],
+  ['Sergei Pavlovich', 'Alex Pereira', [1, 2, 3, 4, 5]]);
+chequear('UFC 335: cinco ganadores correctos bastan para el bono',
+  calcularPuntaje(ufc335.slug, ufc335.peleas,
+    Object.fromEntries(estelares335.map(p => [p.id, { ganador: 'f1', metodo: null, round: null }])),
+    Object.fromEntries(ufc335.peleas.map(p => [p.id, { ganador: 'f1', metodo: 'dec', round: null }])),
+  ).bonoEstelar, 10);
+chequear('UFC 335: cierra a las 22:00 UTC, no un instante antes',
+  [estaCerradoPorFecha(ufc335.cierre, new Date('2026-12-12T21:59:59.999Z')),
+   estaCerradoPorFecha(ufc335.cierre, new Date('2026-12-12T22:00:00.000Z'))],
+  [false, true]);
 
 // ─── Resumen ─────────────────────────────────────────────────────────
 console.log(`\n${'─'.repeat(55)}`);

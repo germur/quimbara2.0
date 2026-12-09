@@ -58,8 +58,9 @@ export const PUNTOS = {
 export const MIN_ESTELARES_PARA_BONO = 3;
 
 /** Rounds válidos para un pick, según el segmento de la pelea. */
-export function roundsValidos(esMainEvent: boolean): number[] {
-  return esMainEvent ? [1, 2, 3, 4, 5] : [1, 2, 3];
+export function roundsValidos(esMainEvent: boolean, roundsProgramados?: 3 | 5): number[] {
+  const total = roundsProgramados ?? (esMainEvent ? 5 : 3);
+  return total === 5 ? [1, 2, 3, 4, 5] : [1, 2, 3];
 }
 
 /** Un pick está completo si al menos tiene ganador. Método y round son opcionales. */

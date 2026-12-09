@@ -195,7 +195,7 @@ const payload = {
                 <div class="q-round-wrap flex items-center gap-1.5 opacity-40 pointer-events-none transition-opacity">
                   <span class="text-[9px] uppercase tracking-[0.2em] text-gray-500"
                         style="font-family:var(--font-mono);">Round</span>
-                  {roundsValidos(p.esMainEvent).map(r => (
+                  {roundsValidos(p.esMainEvent, p.roundsProgramados).map(r => (
                     <button type="button" class="q-round w-7 h-7 text-[10px] font-bold rounded-sm border transition-colors"
                             data-round={r}
                             style="font-family:var(--font-mono); border-color:#E2DDD0; background:#fff; color:#3A3A3D;">
@@ -241,6 +241,7 @@ const payload = {
 
       let picks: PicksEvento = {};
       let cerrado = false;
+      let listo = false;
 
       const cerradoPorFecha = () =>
         !!P.cierre && Date.now() >= new Date(P.cierre).getTime();
@@ -417,7 +418,33 @@ const payload = {
         }
       };
 
+      const bloquearControles = () => {
+        document.querySelectorAll<HTMLButtonElement>('.q-ganador, .q-metodo, .q-round')
+          .forEach(b => { b.disabled = true; b.style.cursor = 'default'; });
+      };
+
+      const cerrarAlVencer = () => {
+        if (cerrado || !cerradoPorFecha()) return;
+        cerrado = true;
+        bloquearControles();
+        void store.cerrarPicks(P.eventoSlug);
+        pintarTodo();
+      };
+
+      const programarCierre = () => {
+        if (cerrado || !P.cierre) return;
+        const restante = new Date(P.cierre).getTime() - Date.now();
+        if (!Number.isFinite(restante)) return;
+        if (restante <= 0) {
+          cerrarAlVencer();
+          return;
+        }
+        window.setTimeout(programarCierre, Math.min(restante, 2_147_483_647));
+      };
+
       const setPick = (id: string, cambio: Partial<Pick>) => {
+        if (!listo) return;
+        cerrarAlVencer();
         if (cerrado) return;
         const actual = picks[id] ?? { ganador: null as any, metodo: null, round: null };
         const nuevo: Pick = { ...actual, ...cambio };
@@ -457,12 +484,12 @@ const payload = {
           await store.cerrarPicks(P.eventoSlug);
         }
 
-        if (cerrado) {
-          document.querySelectorAll<HTMLButtonElement>('.q-ganador, .q-metodo, .q-round')
-            .forEach(b => { b.disabled = true; b.style.cursor = 'default'; });
-        }
+        if (cerrado) bloquearControles();
 
+        listo = true;
         pintarTodo();
+        programarCierre();
+        document.addEventListener('visibilitychange', cerrarAlVencer);
         pintarHistorial();
       })();
     }

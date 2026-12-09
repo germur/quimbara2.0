@@ -11,7 +11,8 @@
     "id_de_pelea": "Los dos peleadores slugificados en orden ALFABETICO, unidos por -vs-. Ej: 'khalil-rountree-jr-vs-magomed-ankalaev'. Es estable si UFC reordena la cartelera. Si cambian a un peleador, el id cambia y el pick queda invalidado — que es lo correcto.",
     "esquinas": "f1 y f2 corresponden a los campos del fightCard, en ese orden. f1 es el que UFC lista primero.",
     "underdog": "Esquina marcada como no-favorita. Acertarla multiplica x1.5 el subtotal de esa pelea. NO se calcula desde datos: sale de las odds, que las pones a mano.",
-    "picksQuimbara": "Tus predicciones. Mismo formato que los del usuario: { ganador, metodo, round }. metodo: 'ko' | 'sub' | 'dec'. round: null si metodo es 'dec'. Podes dejar metodo/round en null si solo queres picar ganador."
+    "picksQuimbara": "Tus predicciones. Mismo formato que los del usuario: { ganador, metodo, round }. metodo: 'ko' | 'sub' | 'dec'. round: null si metodo es 'dec'. Podes dejar metodo/round en null si solo queres picar ganador.",
+    "ajustes_de_pelea": "Si la fuente no refleja el programa oficial, peleas permite corregir segmento y roundsProgramados sin cambiar el id ni las esquinas."
   },
 
   "_ejemplo_no_borrar": {
@@ -34,6 +35,27 @@
     "ufc-fight-night-2026-08-01": {
       "cierre": "2026-08-02T01:00:00.000Z",
       "peleas": {},
+      "picksQuimbara": {}
+    },
+    "ufc-335-2026-12-12": {
+      "cierre": "2026-12-12T22:00:00.000Z",
+      "peleas": {
+        "alex-pereira-vs-sergei-pavlovich": {
+          "roundsProgramados": 5
+        },
+        "ethyn-ewing-vs-kyler-phillips": {
+          "segmento": "preliminar"
+        },
+        "chase-hooper-vs-chris-padilla": {
+          "segmento": "preliminar"
+        },
+        "chris-gutierrez-vs-cody-haddon": {
+          "segmento": "preliminar"
+        },
+        "junior-tafa-vs-quentin-pasley": {
+          "segmento": "preliminar"
+        }
+      },
       "picksQuimbara": {}
     }
   }
