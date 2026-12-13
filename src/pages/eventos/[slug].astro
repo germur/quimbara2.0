@@ -7,7 +7,7 @@ import EVENT_PROGRAMS from '../../data/event-programs.json';
 import { programForEvent, programLabels } from '../../lib/event-programs.mjs';
 import {resultsForEvent} from '../../lib/search-intent.mjs';
 import {resultPresentation} from '../../../scripts/lib/recent-results.mjs';
-import {schemaStatus,eventStatus} from "../../lib/event-data.mjs";
+import {schemaStatus,eventStatus,mainEventNames} from "../../lib/event-data.mjs";
 import { eventIdentity, eventPath, eventSlug, canonicalEvents } from "../../lib/event-routing.mjs";
 import {bogotaDate, calendarUpcomingEvents} from '../../lib/upcoming-fights.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -55,8 +55,9 @@ const horaET = datosHora?.horaET ?? null;
 const horarios = datosHora?.horarios ?? [];
 const startDateISO = program?.segments[0]?.startUTC ?? datosHora?.startDateISO ?? null;
 
-const f1 = event.f1 ?? (event.main !== 'TBD' ? event.main.split(' vs. ')[0]?.trim() : 'TBD');
-const f2 = event.f2 ?? (event.main !== 'TBD' ? event.main.split(' vs. ')[1]?.trim() : 'TBD');
+const announced = mainEventNames(event.main);
+const f1 = event.f1 ?? announced.f1;
+const f2 = event.f2 ?? announced.f2;
 const hasFight = event.main !== 'TBD';
 
 const initials = (name: string) => name.split(' ').slice(0, 2).map(n => n[0]).join('');
@@ -146,8 +147,8 @@ const eventSchemaStr = `[${[eventSchema].filter(Boolean).map(s => JSON.stringify
 // Meta optimizado — diferenciado para eventos pasados vs futuros
 // Estrategia SEO: priorizar CTR con título descriptivo + KWs comerciales
 const metaTitle = isCompleted
-  ? `${event.name}${hasFight ? `: ${f1} vs. ${f2}` : ''} · Cartelera e información · ${event.dateLabel}`
-  : `${event.name}${hasFight ? `: ${f1} vs. ${f2}` : ''} · Cartelera y horarios · ${event.dateLabel}`;
+  ? `${eventTitle} · Cartelera e información · ${event.dateLabel}`
+  : `${eventTitle} · Cartelera y horarios · ${event.dateLabel}`;
 
 const metaDescription = isCompleted
   ? `Información de ${event.name}, ${event.main}, del ${event.dateLabel} en ${place}. Consulta la cartelera anunciada y sus fuentes.`

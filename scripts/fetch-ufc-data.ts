@@ -5,7 +5,7 @@ import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/ev
 import {safeWriteJson} from "./lib/datasets.mjs";
 import {recordHealth} from "./lib/health.mjs";
 import {createFighterMedia,resolveBoutPerson,resolveEventPerson} from "../src/lib/fighter-media.mjs";
-import {expandAnnouncedNames,fightKey,preserveFightCorners} from "../src/lib/event-data.mjs";
+import {expandAnnouncedNames,fightKey,mainEventNames,preserveFightCorners} from "../src/lib/event-data.mjs";
 import {namedBouts,sameBout} from './lib/card-coverage.mjs';
 /**
  * Pipeline de datos UFC para Quimbara — SIN APIs de pago.
@@ -406,7 +406,7 @@ async function fetchEvents() {
     const { date, dateLabel } = parseDate(dateRaw);
     const name = namePart.trim();
     const main = rest.join(':').trim() || 'TBD';
-    const [f1, f2] = main !== 'TBD' ? main.split(' vs. ').map(s => s.trim()) : ['TBD', 'TBD'];
+    const {f1, f2} = mainEventNames(main);
     parsed.push({
       slug: makeEventSlug(name, date), name, main, loc: locCell,
       date, dateLabel,
