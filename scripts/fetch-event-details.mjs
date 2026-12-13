@@ -1,7 +1,7 @@
 // ESPN is a supplementary, attributed source. Match the announced main fight;
 // never replace an event just because it shares a calendar date.
 import {readFileSync,writeFileSync} from 'node:fs';
-import {normalizeName,fightKey,cardChanges,validDate,matchesProviderFight,preserveFightCorners,expandAnnouncedNames,sameFighterName} from '../src/lib/event-data.mjs';
+import {normalizeName,fightKey,cardChanges,validDate,matchesProviderFight,preserveFightCorners,expandAnnouncedNames,mainEventNames,sameFighterName} from '../src/lib/event-data.mjs';
 import {canonicalEvents} from '../src/lib/event-routing.mjs';
 import {fetchBounded} from './lib/fetch.mjs';
 import {recordHealth} from './lib/health.mjs';
@@ -18,7 +18,8 @@ const partial=[];
 const deferred=[];
 for(const event of canonicalEvents(events).filter(e=>validDate(e.date)&&e.date>=today&&Date.parse(e.date)-Date.now()<60*86400000&&e.main!=='TBD')) {
   Object.assign(event,expandAnnouncedNames(event));
-  event.f1=fullName(event.f1);event.f2=fullName(event.f2);event.main=event.f1+' vs. '+event.f2;
+  const {suffix}=mainEventNames(event.main);
+  event.f1=fullName(event.f1);event.f2=fullName(event.f2);event.main=event.f1+' vs. '+event.f2+suffix;
   for(const corner of ['f1','f2']){
     const matches=fighters.filter(f=>sameFighterName(f.name,event[corner]));
     event[corner+'img']=matches.length===1?matches[0].img:'';
