@@ -1,7 +1,7 @@
 import {joinFighterSources} from "./lib/fighter-identity.mjs";
 import {preserveRecordScope} from "./lib/record-sanity.mjs";
-import {parseSherdogResults} from './lib/recent-results.mjs';
-import {archiveEventResults} from './lib/event-results.mjs';
+import {parseSherdogResults,isLiveResult} from './lib/recent-results.mjs';
+import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/event-results.mjs';
 import {safeWriteJson} from "./lib/datasets.mjs";
 import {recordHealth} from "./lib/health.mjs";
 import {createFighterMedia,resolveBoutPerson,resolveEventPerson} from "../src/lib/fighter-media.mjs";
@@ -205,6 +205,7 @@ function formatDivision(wc: string): string {
 function parseWinType(method: string): string {
   if (!method) return 'UD';
   const m = method.toLowerCase();
+  if (m.includes('no contest') || m === 'nc') return 'NC';
   if (m.includes('ko/tko') || m.includes('tko') || m.includes('ko')) return 'TKO';
   if (m.includes('submission')) return 'SUB';
   if (m.includes('split')) return 'SD';
@@ -295,7 +296,9 @@ async function loadCsvData():Promise<CsvData>{
   const staleDays = newestEvent
     ? Math.floor((Date.now() - new Date(newestEvent).getTime()) / 86_400_000)
     : Infinity;
-  if (staleDays > 21) {
+  const today=new Date().toISOString().slice(0,10);
+  const calendar=readJson('events-all.json'), archive=readJson('event-results.json');
+  if (staleDays > 21 && !calendarBreak(newestEvent,calendar,archive,today)) {
     const msg = `CSVs de Greco1899 posiblemente CONGELADOS: el evento más reciente es de ${newestEvent || 'fecha desconocida'} (hace ${staleDays === Infinity ? '∞' : staleDays} días).`;
     if (process.env.ALLOW_STALE === '1') {
       console.warn(`⚠ ${msg} Continuando por ALLOW_STALE=1.`);
@@ -310,6 +313,8 @@ async function loadCsvData():Promise<CsvData>{
  const identityPath=join(DATA_DIR,'fighter-identities.json');
  const registry=existsSync(identityPath)?JSON.parse(readFileSync(identityPath,'utf8')):{profiles:{},fights:{}};
  const joined=joinFighterSources(tott,details,fights,eventDates,registry);
+ const supplemented=supplementRecentFights(joined.history,joined.profiles,calendar,archive,newestEvent,today);
+ console.log(`Verified bouts since last UFCStats export: ${supplemented}`);
  csvCache={profiles:joined.profiles,tottByName:new Map(joined.profiles.map(p=>[p.id,p.tott])),detailsByName:new Map(joined.profiles.filter(p=>p.detail).map(p=>[p.id,p.detail])),fightsByFighter:joined.history,unresolved:joined.unresolved};
  return csvCache;
 }
@@ -327,7 +332,7 @@ export function buildFighter(profile:any,csv:CsvData,fallback:Map<string,Fighter
  const recScope=binding?.record||oldProfessional?'pro':partial?'unknown':'ufc';
  const pounds=parseFloat(tott.WEIGHT);
  const weightDiv=({125:'Flyweight',135:'Bantamweight',145:'Featherweight',155:'Lightweight',170:'Welterweight',185:'Middleweight',205:'Light Heavyweight',265:'Heavyweight'} as Record<number,string>)[pounds]??'';
- const div=prev?.rank?prev.div:allFights.length?formatDivision(allFights[0].weightClass):weightDiv||prev?.div||'';
+ const div=prev?.rank?prev.div:allFights[0]?.weightClass?formatDivision(allFights[0].weightClass):weightDiv||prev?.div||'';
  const photoSafe=!profile.ambiguous||prev?.ufcStatsId===id&&prev?.photoSource?.profileUrl===binding?.ufcProfileUrl||Boolean(binding?.ufcProfileUrl&&(prev?.photoSource?.profileUrl===binding.ufcProfileUrl||!prev?.photoSource&&binding.ufcProfileUrl.split('/').at(-1)===slug));
  let img=photoSafe?prev?.img??'':'';
  if(photoSafe)for(const ext of ['webp','png','jpg'])if(existsSync(join(IMG_DIR,slug+'.'+ext))){img='/fighters/'+slug+'.'+ext;break;}
@@ -554,17 +559,24 @@ export async function fetchResults() {
 
   const $ev = await fetchHtml(`https://www.sherdog.com${eventPath}`, UA);
 
-  const results = parseSherdogResults($ev.html(),{event:eventName,sourceUrl:`https://www.sherdog.com${eventPath}`});
+  const date = $ev('[itemprop="startDate"]').first().attr('content')?.slice(0, 10);
+  let results;
+  try {
+    results = parseSherdogResults($ev.html(),{event:eventName,sourceUrl:`https://www.sherdog.com${eventPath}`});
+  } catch (error) {
+    if (!isLiveResult(error,date,readJson('event-programs.json')) || !readJson('results.json').length) throw error;
+    console.warn(`::warning::${eventName} sigue sin resultado final. Se mantienen los últimos resultados verificados.`);
+    return {pending:true,event:eventName,date};
+  }
 
   if (!results.length) throw new Error('Results: 0 peleas parseadas de Sherdog');
-  const date = $ev('[itemprop="startDate"]').first().attr('content')?.slice(0, 10);
   const archive = archiveEventResults(readJson('event-results.json'), readJson('events-all.json'), date, results);
   if (archive) writeJson('event-results.json', archive);
   else console.warn(`::warning::No se pudo asociar el resultado de "${eventName}" a un evento por fecha y pelea principal.`);
   writeJson('results.json', results.slice(0, 4));
-  recordHealth('Results',true,{completedAt:new Date().toISOString(),count:Math.min(results.length,4),sourceUrl:`https://www.sherdog.com${eventPath}`});
   console.log(`✓ results.json (${Math.min(results.length, 4)} resultados de "${eventName}")`);
   results.slice(0, 4).forEach(r => console.log(`   · ${r.w} / ${r.l} · ${r.outcome} · ${r.method} R${r.round}`));
+  return {completedAt:new Date().toISOString(),count:Math.min(results.length,4),sourceUrl:`https://www.sherdog.com${eventPath}`};
 }
 
 // ─── EVENT PHOTOS (match fighters to events) ───────────────────────────────
@@ -634,8 +646,8 @@ async function main() {
   const tasks = [
     { name: 'Events',       fn: fetchEvents      },
     { name: 'Fight Cards',  fn: fetchFightCards   },
-    { name: 'Fighters',     fn: fetchFighters     },
     { name: 'Results',      fn: fetchResults      },
+    { name: 'Fighters',     fn: fetchFighters     },
     { name: 'Event Photos', fn: async () => assignEventPhotos() },
   ];
 
@@ -643,8 +655,9 @@ async function main() {
   for (const { name, fn } of tasks) {
     try {
       console.log(`\n── ${name} ──`);
-      await fn();
-      recordHealth(name,true, { completedAt:new Date().toISOString() });
+      const detail = await fn();
+      if (name === 'Results' && detail) recordHealth(name,!('pending' in detail && detail.pending),detail);
+      else recordHealth(name,true, { completedAt:new Date().toISOString() });
     } catch (err) {
       console.error(`✗ ${name} falló:`, (err as Error).message);
       failed++;

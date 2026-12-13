@@ -1,5 +1,20 @@
 import {load} from 'cheerio';
+import {sameBout} from './card-coverage.mjs';
+import {validDate} from '../../src/lib/event-data.mjs';
 const clean=s=>String(s??'').replace(/\s+/g,' ').trim();
+export class PendingResult extends Error {}
+
+// A scheduled fetch can land during the main card. Keep the prior snapshot
+// only for that specific event and time window, never for contradictory results.
+export function isLiveResult(error, date, programs, now=Date.now()) {
+  return error instanceof PendingResult && validDate(date) && programs.some(program => {
+    const start = Date.parse(program.segments[0]?.startUTC);
+    const main = Date.parse(program.segments.find(s => s.kind === 'main')?.startUTC);
+    const dayUS = Number.isFinite(main) && new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date(main));
+    return (date === program.date || date === dayUS) && sameBout(error.bout, program) &&
+      now >= start && now < main + 6 * 3600000;
+  });
+}
 export function parseSherdogResults(html,{event,sourceUrl,checkedAt=new Date().toISOString()}) {
   const $=load(html), results=[];
   const name=el=>clean($(el).find('[itemprop="name"]').first().html()?.replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,''));
@@ -11,7 +26,11 @@ export function parseSherdogResults(html,{event,sourceUrl,checkedAt=new Date().t
     else if(sa==='loss'&&sb==='win'){outcome='win';first=b;second=a;}
     else if(sa==='draw'&&sb==='draw')outcome='draw';
     else if(['nc','no contest'].includes(sa)&&['nc','no contest'].includes(sb))outcome='nc';
-    else throw new Error('Results: ambiguous or unfinished result; previous data retained');
+    else if (!results.length && a && b && !sa && !sb) {
+      const error = new PendingResult('Results: unfinished main event; previous data retained');
+      error.bout = {f1:a,f2:b};
+      throw error;
+    } else throw new Error('Results: ambiguous or unfinished result; previous data retained');
     if(!a||!b||a===b||!method||!Number.isInteger(round)||round<1||!/^[0-5]:[0-5]\d$/.test(time))throw new Error('Results: invalid completed bout');
     if(/draw/i.test(method)!==(outcome==='draw')||(/no contest|^nc\b/i.test(method))!==(outcome==='nc'))throw new Error('Results: method contradicts result');
     results.push({w:first,l:second,outcome,method,round,time,event,sourceUrl,checkedAt});

@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parseSherdogResults,resultPresentation} from './lib/recent-results.mjs';
-import {archiveEventResults} from './lib/event-results.mjs';
+import {parseSherdogResults,resultPresentation,isLiveResult} from './lib/recent-results.mjs';
+import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/event-results.mjs';
 import {historyMatchesRecord} from '../src/lib/history-sanity.mjs';
 import {historyRefreshDue,activeFighterSlugs,selectHistoryRefreshTargets} from './lib/history-refresh.mjs';
 import {preserveRecordScope} from './lib/record-sanity.mjs';
@@ -9,6 +9,48 @@ import {preserveRecordScope} from './lib/record-sanity.mjs';
 const fighter=(name,status,cls='')=>`<div class="fighter ${cls}"><span itemprop="name">${name}</span><span class="final_result ${status}">${status}</span></div>`;
 const fixture=(a='win',b='loss',method='Decision (Unanimous)')=>`<div class="fight_card">${fighter('Left Athlete',a,'left_side')}${fighter('Right Athlete',b,'right_side')}</div><table class="fight_card_resume"><tr><td><em>Method</em>${method}</td><td><em>Round</em>3</td><td><em>Time</em>5:00</td></tr></table><table class="new_table result"><tr>${'<td>Heading</td>'.repeat(7)}</tr><tr><td>1</td><td itemprop="performer">${fighter('Uros<br>Medic','draw')}</td><td>VS</td><td itemprop="performer">${fighter('Kevin Holland','draw')}</td><td><b>Draw (Majority)</b></td><td>3</td><td>5:00</td></tr></table>`;
 const parse=html=>parseSherdogResults(html,{event:'Verified event',sourceUrl:'https://www.sherdog.com/events/test'});
+test('a verified end-of-year break does not hide a missed card or a newer result',()=>{
+ const newest='2026-12-12',today='2027-01-08';
+ const archive=[{date:newest,results:parse(fixture())}];
+ const next={slug:'next',date:'2027-01-16',main:'Right Athlete vs. Left Athlete',espnEventId:'42'};
+ assert.ok(calendarBreak(newest,[next],archive,today));
+ assert.ok(!calendarBreak(newest,[],archive,today));
+ assert.ok(!calendarBreak(newest,[next],[] ,today));
+ assert.ok(!calendarBreak(newest,[next],archive,'2027-01-19'));
+ assert.ok(!calendarBreak(newest,[next],[...archive,{date:'2026-12-31'}],today));
+});
+test('only a matched bout after the last export extends form, once and in the right corner',()=>{
+ const day='2026-12-12',previous='2026-12-05';
+ const cards=[{slug:'novel',date:day,fightCard:[{f1Id:'a',f2Id:'b'}]}];
+ const profiles=[{slug:'a',name:'Left Athlete',id:1},{slug:'b',name:'Right Athlete',id:2}];
+ const archive=[{eventId:'novel',date:day,results:parse(fixture('loss','win'))}];
+ const history=new Map([[1,[]],[2,[]]]);
+ history.get(1).push({date:'',opponent:'Right Athlete'});
+ assert.equal(supplementRecentFights(history,profiles,cards,archive,previous,day),0);
+ history.get(1)[0].opponent='Unrelated Athlete';
+ assert.equal(supplementRecentFights(history,profiles,cards,archive,day,day),0);
+ assert.equal(supplementRecentFights(history,profiles,cards,archive,previous,previous),0);
+ assert.equal(supplementRecentFights(history,profiles.slice(0,1),cards,archive,previous,day),0);
+ assert.equal(supplementRecentFights(history,profiles,cards,archive,previous,day),1);
+ assert.equal(history.get(1)[0].result,'L');
+ assert.equal(history.get(2)[0].result,'W');
+ assert.equal(supplementRecentFights(history,profiles,cards,archive,previous,day),0);
+ const nc=new Map([[1,[]],[2,[]]]);
+ supplementRecentFights(nc,profiles,cards,[{...archive[0],results:parse(fixture('nc','nc','No Contest'))}],previous,day);
+ assert.equal(nc.get(1)[0].result,'NC');
+ assert.equal(nc.get(2)[0].result,'NC');
+});
+test('only a known live main event can defer empty results, never a conflicting winner',()=>{
+ const when=Date.parse('2026-12-13T03:55:00Z'), date='2026-12-12';
+ const programs=[{date,f1:'Right Athlete',f2:'Left Athlete',segments:[{kind:'main',startUTC:'2026-12-13T02:00:00Z'}]}];
+ assert.throws(()=>parse(fixture('','')),error=>{
+   assert.equal(isLiveResult(error,date,programs,when),true);
+   assert.equal(isLiveResult(error,date,programs,when+86400000),false);
+   assert.equal(isLiveResult(error,date,[{...programs[0],f1:'Other Fighter'}],when),false);
+   return true;
+ });
+ assert.throws(()=>parse(fixture('win','win')),error=>!isLiveResult(error,date,programs,when));
+});
 test('main event is included, table headers ignored, and draws never have a winner',()=>{
  const results=parse(fixture());
  assert.equal(results.length,2);

@@ -2,6 +2,8 @@ name: Update UFC data
 on:
   schedule:
     - cron: '0 12 * * *'
+    # Second Sunday pass in case the first fetch coincides with a live card.
+    - cron: '17 18 * * 0'
   workflow_dispatch:
 permissions:
   contents: write

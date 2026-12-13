@@ -3,7 +3,8 @@ export const fightKey = f => [normalizeName(f.f1),normalizeName(f.f2)].sort().jo
 export function expandAnnouncedNames(event) {
   const own=[event.f1,event.f2];
   const compatible=(short,full)=>normalizeName(short)===normalizeName(full)||
-    (String(short).trim().split(/\s+/).length===1&&normalizeName(full).endsWith(normalizeName(short))&&normalizeName(short).length>=4);
+    (normalizeName(short).length>=4 && String(full).trim().split(/\s+/).slice(1).some((_,i,parts)=>
+      normalizeName(parts.slice(i).join(' '))===normalizeName(short)));
   const pairs=(event.fightCard??[]).flatMap(f=>[[f.f1,f.f2],[f.f2,f.f1]])
     .filter(pair=>pair.every((name,i)=>compatible(own[i],name)));
   if(pairs.length!==1)return {f1:event.f1,f2:event.f2};

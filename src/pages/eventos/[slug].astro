@@ -37,6 +37,7 @@ const today = bogotaDate(Date.now());
 const isPPV = /UFC \d/.test(event.name);
 const eventState=eventStatus(event, today);
 const isCompleted = eventState === 'past';
+const place = event.loc.replace(/U\.S\.$/, "EE. UU").replace(/\.$/,"");
 const eventTitle = `${event.name}${event.main !== 'TBD' ? ': ' + event.main : ''}`;
 const eventNum = event.name.replace('UFC ', '').replace('Fight Night', 'FN');
 
@@ -121,7 +122,7 @@ const eventSchema = {
     { "@type": "Person", "name": f1 },
     { "@type": "Person", "name": f2 }
   ] : [{ "@type": "Organization", "name": "UFC", "url": "https://www.ufc.com" }],
-  "description": `${event.name} — ${hasFight ? `Pelea principal: ${f1} vs. ${f2}.` : 'Cartel por confirmar.'} ${event.dateLabel} en ${event.loc}.`,
+  "description": `${event.name} — ${hasFight ? `Pelea principal: ${f1} vs. ${f2}.` : 'Cartel por confirmar.'} ${event.dateLabel} en ${place}.`,
   "eventStatus": schemaStatus(event),
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
 };
@@ -149,8 +150,8 @@ const metaTitle = isCompleted
   : `${event.name}${hasFight ? `: ${f1} vs. ${f2}` : ''} · Cartelera y horarios · ${event.dateLabel}`;
 
 const metaDescription = isCompleted
-  ? `Información de ${event.name}, ${event.main}, del ${event.dateLabel} en ${event.loc}. Consulta la cartelera anunciada y sus fuentes.`
-  : `Cartelera anunciada de ${event.name}: ${event.main}. Fecha ${event.dateLabel}, ${event.loc}. Consulta fuentes y horarios disponibles.`;
+  ? `Información de ${event.name}, ${event.main}, del ${event.dateLabel} en ${place}. Consulta la cartelera anunciada y sus fuentes.`
+  : `Cartelera anunciada de ${event.name}: ${event.main}. Fecha ${event.dateLabel}, ${place}. Consulta fuentes y horarios disponibles.`;
 const archived = event.date <= today && ['past', 'upcoming'].includes(eventState)
   ? RESULT_HISTORY.find(entry => entry.eventId === identity && entry.date === event.date)
   : undefined;
@@ -160,7 +161,7 @@ const sourceLabel = (url: string) => url.startsWith('https://www.ufc.com/') ? 'U
 const colombia=horarios.find(h=>h.pais==='Colombia');
 const colombiaProgram = program?.segments.map(segment => {
   const local = horariosPorInstante(new Date(segment.startUTC), event.date).find(hour => hour.pais === 'Colombia');
-  return `${programLabels[segment.kind as keyof typeof programLabels]} a las ${local.hora}${local.diaSiguiente ? ` (${local.dia})` : ''}`;
+  return `${programLabels[segment.kind as keyof typeof programLabels]} a las ${local.hora}${local.diaSiguiente || local.diaAnterior ? ` (${local.dia})` : ''}`;
 }).join(', ');
 const broadcast = program?.broadcast ?? [];
 const upcomingLatinAmerica = eventState === 'upcoming' && Boolean(program) &&
@@ -170,13 +171,13 @@ const guideUrl = program?.sourceUrl ?? 'https://www.ufc.com/events';
 const resultLead=availableResults[0];
 const directAnswer=eventState==='cancelled'?`${eventTitle} figura como cancelado. La fecha registrada era ${event.dateLabel}.`
   :eventState==='postponed'?`${eventTitle} figura como aplazado. Consulta las fuentes de la ficha para conocer los cambios de fecha.`
-  :resultLead?`${resultLead.outcome==='win'?`${resultLead.w} venció a ${resultLead.l} por ${resultLead.method}`:resultLead.outcome==='draw'?`${resultLead.w} y ${resultLead.l} empataron`:`${resultLead.w} vs. ${resultLead.l} terminó sin resultado`}. ${event.name} se celebró el ${event.dateLabel} en ${event.loc}. Aquí están los ${availableResults.length} resultados disponibles de la fuente.`
-  :`${eventTitle} ${isCompleted?'se celebró':'está previsto para'} el ${event.dateLabel} en ${event.loc}.${!isCompleted&&colombiaProgram?` En Colombia: ${colombiaProgram}.`:!isCompleted&&colombia?` La programación comienza a las ${colombia.hora} en Colombia, según la fuente de la ficha.`:!isCompleted?' El horario de emisión está pendiente de verificación.':' Esta ficha conserva la cartelera anunciada.'}`;
+  :resultLead?`${resultLead.outcome==='win'?`${resultLead.w} venció a ${resultLead.l} por ${resultLead.method}`:resultLead.outcome==='draw'?`${resultLead.w} y ${resultLead.l} empataron`:`${resultLead.w} vs. ${resultLead.l} terminó sin resultado`}. ${event.name} se celebró el ${event.dateLabel} en ${place}. Aquí están los ${availableResults.length} resultados disponibles de la fuente.`
+  :`${eventTitle} ${isCompleted?'se celebró':'está previsto para'} el ${event.dateLabel} en ${place}.${!isCompleted&&colombiaProgram?` En Colombia: ${colombiaProgram}.`:!isCompleted&&colombia?` La programación comienza a las ${colombia.hora} en Colombia, según la fuente de la ficha.`:!isCompleted?' El horario de emisión está pendiente de verificación.':' Esta ficha conserva la cartelera anunciada.'}`;
 const answerLinks=[...(availableResults.length?[{href:'#resultados',label:'Resultados disponibles'}]:[]),...(program||eventState==='upcoming'?[{href:'#horarios',label:'Horarios por país'}]:[]),...(event.fightCard?.length?[{href:'#cartelera',label:'Cartelera'}]:[]),{href:'#como-ver',label:isCompleted?'Emisión':'Cómo ver'}];
 ---
 
 <BaseLayout
-  title={availableResults.length?`${event.name}: resultados disponibles y cartelera · ${event.dateLabel}`:metaTitle}
+  title={availableResults.length?`Resultados de ${eventTitle} · ${event.dateLabel}`:metaTitle}
   description={availableResults.length?directAnswer:metaDescription}
   canonicalUrl={canonicalUrl}
   ogImage={event.f1img || '/default-og.jpg'}
