@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T23:16:02.615Z",
+  "checkedAt": "2026-12-13T12:38:37.323Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -21,7 +21,7 @@
       "record": "8-2-0",
       "historyRecord": "15-2",
       "recordSourceUrl": "https://www.ufc.com/athlete/steven-asplund",
-      "historyCheckedAt": "2026-12-08T23:14:59.216Z"
+      "historyCheckedAt": "2026-12-13T12:26:41.843Z"
     },
     {
       "slug": "maycee-barber",
@@ -79,7 +79,7 @@
     },
     {
       "slug": "chris-gutierrez",
-      "record": "22-6-2",
+      "record": "22-8-2",
       "historyRecord": "22-7-2",
       "recordSourceUrl": "https://www.ufc.com/athlete/chris-gutierrez",
       "historyCheckedAt": "2026-12-08T23:15:05.559Z"
@@ -90,6 +90,13 @@
       "historyRecord": "28-9",
       "recordSourceUrl": "https://www.ufc.com/athlete/max-holloway",
       "historyCheckedAt": "2026-12-08T23:15:33.881Z"
+    },
+    {
+      "slug": "neil-magny",
+      "record": "32-15-0",
+      "historyRecord": "31-14",
+      "recordSourceUrl": "https://www.ufc.com/athlete/neil-magny",
+      "historyCheckedAt": "2026-12-13T12:25:50.627Z"
     },
     {
       "slug": "miranda-maverick",
@@ -130,7 +137,7 @@
       "record": "26-12-0",
       "historyRecord": "25-12",
       "recordSourceUrl": "https://www.ufc.com/athlete/bruno-korea-0",
-      "historyCheckedAt": "2026-12-08T23:14:47.952Z"
+      "historyCheckedAt": "2026-12-13T12:26:33.658Z"
     },
     {
       "slug": "amanda-nunes",
@@ -140,22 +147,15 @@
       "historyCheckedAt": "2026-12-08T23:15:22.682Z"
     },
     {
-      "slug": "charles-oliveira",
-      "record": "37-11-0",
-      "historyRecord": "36-11",
-      "recordSourceUrl": "https://www.ufc.com/athlete/charles-oliveira",
-      "historyCheckedAt": "2026-12-08T23:15:10.318Z"
-    },
-    {
       "slug": "junyong-park",
       "record": "19-7-0",
       "historyRecord": "20-7",
       "recordSourceUrl": "https://www.ufc.com/athlete/jun-yong-park",
-      "historyCheckedAt": "2026-12-08T23:14:44.897Z"
+      "historyCheckedAt": "2026-12-13T12:26:30.426Z"
     },
     {
       "slug": "quentin-pasley",
-      "record": "4-0-0",
+      "record": "4-1-0",
       "historyRecord": "7-6",
       "recordSourceUrl": "https://www.ufc.com/athlete/quentin-pasley",
       "historyCheckedAt": "2026-12-08T23:15:08.175Z"
@@ -173,6 +173,20 @@
       "historyRecord": "16-9",
       "recordSourceUrl": "https://www.ufc.com/athlete/raquel-pennington",
       "historyCheckedAt": "2026-12-08T23:15:21.775Z"
+    },
+    {
+      "slug": "kyler-phillips",
+      "record": "12-6-0",
+      "historyRecord": "12-5",
+      "recordSourceUrl": "https://www.ufc.com/athlete/kyler-phillips",
+      "historyCheckedAt": "2026-12-08T23:15:06.412Z"
+    },
+    {
+      "slug": "damian-pinas",
+      "record": "12-1-0",
+      "historyRecord": "11-1",
+      "recordSourceUrl": "https://www.ufc.com/athlete/damian-pinas",
+      "historyCheckedAt": "2026-12-08T23:15:01.502Z"
     },
     {
       "slug": "carlos-prates",
@@ -194,6 +208,13 @@
       "historyRecord": "13-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/tatiana-suarez",
       "historyCheckedAt": "2026-12-08T23:15:23.629Z"
+    },
+    {
+      "slug": "junior-tafa",
+      "record": "8-6-0",
+      "historyRecord": "7-6",
+      "recordSourceUrl": "https://www.ufc.com/athlete/shiyunia-tafua",
+      "historyCheckedAt": "2026-12-08T23:15:08.620Z"
     },
     {
       "slug": "tallison-teixeira",
@@ -223,11 +244,18 @@
       "historyCheckedAt": "2026-12-08T23:15:32.845Z"
     },
     {
+      "slug": "smilla-sundell",
+      "record": "1-0-0",
+      "historyRecord": "3-0",
+      "recordSourceUrl": "https://www.ufc.com/athlete/smilla-sundell",
+      "historyCheckedAt": "2026-12-13T12:26:11.677Z"
+    },
+    {
       "slug": "roberto-soldic",
       "record": "22-4-0",
       "historyRecord": "21-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/roberto-soldic",
-      "historyCheckedAt": "2026-12-08T23:14:55.838Z"
+      "historyCheckedAt": "2026-12-13T12:26:40.111Z"
     }
   ],
   "errors": []

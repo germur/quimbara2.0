@@ -1,46 +1,46 @@
 [
   {
-    "w": "Roman Kopylov",
-    "l": "Israel Adesanya",
+    "w": "Diego Lopes",
+    "l": "Charles Oliveira",
     "outcome": "win",
-    "method": "Decision (Unanimous)",
-    "round": 5,
-    "time": "5:00",
-    "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
-    "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
-    "checkedAt": "2026-12-08T23:12:46.792Z"
+    "method": "KO (Punches)",
+    "round": 1,
+    "time": "0:58",
+    "event": "UFC 335 - Oliveira vs. Lopes",
+    "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+    "checkedAt": "2026-12-13T12:38:04.171Z"
   },
   {
-    "w": "Ian Garry",
-    "l": "Yaroslav Amosov",
+    "w": "Alex Pereira",
+    "l": "Sergei Pavlovich",
     "outcome": "win",
-    "method": "TKO (Front Kick to the Body and Punches)",
-    "round": 4,
-    "time": "3:48",
-    "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
-    "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
-    "checkedAt": "2026-12-08T23:12:46.792Z"
+    "method": "KO (Punches)",
+    "round": 2,
+    "time": "2:28",
+    "event": "UFC 335 - Oliveira vs. Lopes",
+    "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+    "checkedAt": "2026-12-13T12:38:04.171Z"
   },
   {
-    "w": "Luke Riley",
-    "l": "Gabriel Santos",
+    "w": "Brandon Moreno",
+    "l": "Charles Johnson",
     "outcome": "win",
     "method": "Decision (Unanimous)",
     "round": 3,
     "time": "5:00",
-    "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
-    "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
-    "checkedAt": "2026-12-08T23:12:46.792Z"
+    "event": "UFC 335 - Oliveira vs. Lopes",
+    "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+    "checkedAt": "2026-12-13T12:38:04.171Z"
   },
   {
-    "w": "Levan Chokheli",
-    "l": "Islam Dulatov",
+    "w": "Jared Gordon",
+    "l": "King Green",
     "outcome": "win",
-    "method": "Decision (Split)",
+    "method": "Decision (Unanimous)",
     "round": 3,
     "time": "5:00",
-    "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
-    "sourceUrl": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
-    "checkedAt": "2026-12-08T23:12:46.792Z"
+    "event": "UFC 335 - Oliveira vs. Lopes",
+    "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+    "checkedAt": "2026-12-13T12:38:04.171Z"
   }
 ]

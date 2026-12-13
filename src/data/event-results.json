@@ -445,5 +445,154 @@
         "checkedAt": "2026-12-08T23:12:46.792Z"
       }
     ]
+  },
+  {
+    "eventId": "ufc-335-2026-12-12",
+    "date": "2026-12-12",
+    "results": [
+      {
+        "w": "Diego Lopes",
+        "l": "Charles Oliveira",
+        "outcome": "win",
+        "method": "KO (Punches)",
+        "round": 1,
+        "time": "0:58",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Alex Pereira",
+        "l": "Sergei Pavlovich",
+        "outcome": "win",
+        "method": "KO (Punches)",
+        "round": 2,
+        "time": "2:28",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Brandon Moreno",
+        "l": "Charles Johnson",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Jared Gordon",
+        "l": "King Green",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Damian Pinas",
+        "l": "Christopher Ewert",
+        "outcome": "win",
+        "method": "TKO (Punches)",
+        "round": 1,
+        "time": "2:31",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Ethyn Ewing",
+        "l": "Kyler Phillips",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Chase Hooper",
+        "l": "Chris Padilla",
+        "outcome": "nc",
+        "method": "No Contest (Accidental Knee to Groin)",
+        "round": 2,
+        "time": "1:28",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Cody Haddon",
+        "l": "Chris Gutierrez",
+        "outcome": "win",
+        "method": "Submission (Rear-Naked Choke)",
+        "round": 2,
+        "time": "1:36",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Junior Tafa",
+        "l": "Quentin Pasley",
+        "outcome": "win",
+        "method": "TKO (Punches)",
+        "round": 1,
+        "time": "3:54",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Michelle Montague",
+        "l": "Jacqueline Cavalcanti",
+        "outcome": "win",
+        "method": "Technical Submission (Kimura)",
+        "round": 2,
+        "time": "2:20",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "John Yannis",
+        "l": "Malcolm Wellmaker",
+        "outcome": "win",
+        "method": "Decision (Split)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Angela Hill",
+        "l": "Shanelle Dyer",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      },
+      {
+        "w": "Roque Conceicao Moreira Junior",
+        "l": "Nilson Rojas",
+        "outcome": "win",
+        "method": "Decision (Unanimous)",
+        "round": 3,
+        "time": "5:00",
+        "event": "UFC 335 - Oliveira vs. Lopes",
+        "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294",
+        "checkedAt": "2026-12-13T12:38:04.171Z"
+      }
+    ]
   }
 ]
