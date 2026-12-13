@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T12:38:37.323Z",
+  "checkedAt": "2026-12-13T12:59:43.897Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -8,13 +8,6 @@
       "historyRecord": "21-2-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/magomed-ankalaev",
       "historyCheckedAt": "2026-12-08T23:15:31.428Z"
-    },
-    {
-      "slug": "tom-aspinall",
-      "record": "15-3-1",
-      "historyRecord": "15-3",
-      "recordSourceUrl": "https://www.ufc.com/athlete/tom-aspinall",
-      "historyCheckedAt": "2026-12-08T23:15:27.079Z"
     },
     {
       "slug": "steven-asplund",

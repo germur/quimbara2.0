@@ -182,7 +182,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:38:07.225Z",
+    "cardCheckedAt": "2026-12-13T12:58:52.802Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -391,7 +391,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-13T12:38:07.225Z",
+    "scheduleCheckedAt": "2026-12-13T12:58:52.802Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -553,7 +553,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:38:07.328Z",
+    "cardCheckedAt": "2026-12-13T12:58:52.910Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -590,7 +590,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-13T12:38:07.328Z",
+    "scheduleCheckedAt": "2026-12-13T12:58:52.910Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -726,7 +726,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:38:07.441Z",
+    "cardCheckedAt": "2026-12-13T12:58:53.049Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -750,7 +750,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-13T12:38:07.441Z",
+    "scheduleCheckedAt": "2026-12-13T12:58:53.049Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }

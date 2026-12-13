@@ -1,5 +1,5 @@
 import {joinFighterSources} from "./lib/fighter-identity.mjs";
-import {preserveRecordScope} from "./lib/record-sanity.mjs";
+import {applyFighterEditorialFields,preserveRecordScope} from "./lib/record-sanity.mjs";
 import {parseSherdogResults,isLiveResult} from './lib/recent-results.mjs';
 import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/event-results.mjs';
 import {safeWriteJson} from "./lib/datasets.mjs";
@@ -361,7 +361,7 @@ async function fetchFighters(){
  const all=csv.profiles.map(profile=>{
   const fighter=buildFighter(profile,csv,fallback);
   const ov=overrides[fighter.slug]??(!profile.ambiguous||fighter.slug===slugify(profile.name)?overrides[fighter.name]:undefined);
-  if(ov)Object.assign(fighter,ov);
+  if(ov)applyFighterEditorialFields(fighter,ov);
   preserveRecordScope(fighter);
   return fighter;
  });

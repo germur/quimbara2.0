@@ -1,12 +1,10 @@
 {
-  "_readme": "Overrides manuales para fighters.json. Claves: nombre exacto O slug del peleador. Se aplican DESPUÉS del CSV y fallback, así que siempre ganan.",
+  "_readme": "Campos editoriales por nombre o slug. Los récords se obtienen de las fuentes verificadas y del historial de combates.",
   "Ilia Topuria": {
-    "rec": "17-0-0",
     "from": "Georgia",
     "team": "Climent Club"
   },
   "Tom Aspinall": {
-    "rec": "15-3-1",
     "from": "England",
     "team": "Kaobon",
     "style": {

@@ -1,6 +1,24 @@
 export const sourceId=url=>String(url??'').match(/fighter-details\/([a-f0-9]{16})/i)?.[1]??null;
 export const identityName=name=>String(name??'').toLowerCase().replace(/ł/g,'l').replace(/ø/g,'o').replace(/đ/g,'d').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
 export const identitySlug=name=>String(name??'').toLowerCase().replace(/ł/g,'l').replace(/ø/g,'o').replace(/đ/g,'d').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+// A renamed card can appear twice in the CSV. Its bout ID remains stable.
+export function uniqueFights(fights,eventDates){
+ const byId=new Map(),rows=[];
+ for(const fight of fights){
+  const id=String(fight.URL??'').match(/fight-details\/([a-f0-9]{16})(?:[/?#]|$)/i)?.[1]?.toLowerCase();
+  if(!id){rows.push(fight);continue;}
+  const index=byId.get(id);
+  if(index===undefined){byId.set(id,rows.length);rows.push(fight);continue;}
+  const previous=rows[index];
+  const date=eventDates.get(fight.EVENT?.trim()), prior=eventDates.get(previous.EVENT?.trim());
+  if((date&&prior&&date!==prior)||['BOUT','OUTCOME','METHOD','WEIGHTCLASS','ROUND','TIME'].some(k=>
+    String(fight[k]??'').trim()!==String(previous[k]??'').trim())){
+    throw new Error('Conflicting UFCStats rows for bout '+id);
+  }
+  if(date&&!prior)rows[index]=fight;
+ }
+ return rows;
+}
 export function joinFighterSources(tott,details,fights,eventDates,registry){
  const counts=new Map();for(const p of tott)counts.set(p.FIGHTER.trim(),(counts.get(p.FIGHTER.trim())??0)+1);
  const detailById=new Map(details.map(p=>[sourceId(p.URL),p]));
@@ -12,7 +30,7 @@ export function joinFighterSources(tott,details,fights,eventDates,registry){
  });
  const byName=new Map();for(const p of profiles){const list=byName.get(p.name)??[];list.push(p);byName.set(p.name,list);}
  const history=new Map(profiles.map(p=>[p.id,[]])),unresolved=new Map();
- for(const fight of fights){
+ for(const fight of uniqueFights(fights,eventDates)){
   const names=fight.BOUT?.split(/\s+vs\.?\s+/).map(n=>n.trim());if(names?.length!==2)continue;
   const outcome=(fight.OUTCOME??'').split('/');
   for(let i=0;i<2;i++){

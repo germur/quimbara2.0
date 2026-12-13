@@ -4,7 +4,7 @@ import {joinFighterSources} from './lib/fighter-identity.mjs';
 import {buildFighter} from './fetch-ufc-data.ts';
 import {parseOfficialRankings} from './fetch-rankings.mjs';
 import {failedIngestions} from './verify-ingestion.mjs';
-import {preserveRecordScope} from './lib/record-sanity.mjs';
+import {applyFighterEditorialFields,preserveRecordScope} from './lib/record-sanity.mjs';
 import {getPeleador} from '../src/lib/peleadores.ts';
 import {generarTextoComparativo} from '../src/lib/comparar.ts';
 const a='1111111111111111',b='2222222222222222';
@@ -34,6 +34,20 @@ test('ranking importer reads only the visible current block and refuses missing 
  assert.equal(parseOfficialRankings(html.replace('/athlete/champ-0','/index.php/athlete/champ-0'))[0].ufcProfileUrl,'https://www.ufc.com/athlete/champ-0');
  assert.throws(()=>parseOfficialRankings(html.replace('/athlete/champ-0','https://example.com/athlete/champ-0')),/Invalid official athlete URL/);
  assert.throws(()=>parseOfficialRankings(html.replace('view-display-id-block_1','other')),/block not found/);
+});
+test('renamed events count once per bout ID, preserve rematches and reject conflicts',()=>{
+ const match={EVENT:'Noche UFC',BOUT:'Bruno Silva vs. Rival',OUTCOME:'D/D',URL:'http://ufcstats.com/fight-details/1234567890abcdef'};
+ const alias={...match,EVENT:'Fight Night',URL:match.URL.replace('http:','https:')+'/'};
+ const rematch={...match,EVENT:'Next fight',OUTCOME:'W/L',URL:match.URL.replace('1234','ffff')};
+ const dates=new Map([['Fight Night','2025-09-13'],['Next fight','2026-02-01']]);
+ const join=(bouts:typeof match[])=>joinFighterSources([rows[0]],[],bouts,dates,{profiles:{},fights:{}}).history.get(a);
+ assert.deepEqual(join([match,alias,rematch]).map((r:any)=>[r.date,r.result]),[['2026-02-01','W'],['2025-09-13','D']]);
+ assert.throws(()=>join([match,{...alias,OUTCOME:'L/W'}]),/Conflicting UFCStats/);
+});
+test('editorial fields cannot overwrite official totals or the verified UFC subset',()=>{
+ const athlete={slug:'athlete',rec:'9-1-0',recScope:'ufc',ufcRec:'9-1-0'};
+ const merged=applyFighterEditorialFields({...athlete},{rec:'17-0-0',recScope:'pro',ufcRec:'0-0-0',slug:'wrong',team:'Lima'});
+ assert.deepEqual(merged,{...athlete,team:'Lima'});
 });
 test('contradictory professional totals retain the verified UFC scope',()=>{
  const f=preserveRecordScope({rec:'17-0-0',recScope:'pro',ufcRec:'9-1-0',recordSourceUrl:'source',ufcStatsUrl:'stats'});
