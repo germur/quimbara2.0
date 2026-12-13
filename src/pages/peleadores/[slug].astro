@@ -6,7 +6,9 @@ import RoundProgress from '../../components/RoundProgress.astro';
 import DataSources from '../../components/DataSources.astro';
 import ComparadorEmbebido from '../../components/ComparadorEmbebido.astro';
 import CaminoDelPeleador from '../../components/CaminoDelPeleador.astro';
-import { getPeleador } from '../../lib/peleadores';
+import { getPeleador, parseAltura, parseAlcance } from '../../lib/peleadores';
+import { divisionMeasurements } from '../../lib/search-intent.mjs';
+import { divSlugs } from '../../data/divisions';
 import FIGHTERS from '../../data/fighters.json';
 import EVENTS from '../../data/events-all.json';
 import AnswerFirst from '../../components/AnswerFirst.astro';
@@ -40,10 +42,14 @@ type FighterEnriched = {
 
 export function getStaticPaths() {
   const eventLinks = indexFighterEvents(EVENTS, FIGHTERS);
-  return FIGHTERS.map(f => ({ params: { slug: f.slug }, props: { fighter: f, eventLinks: eventLinks.get(f.slug) ?? [] } }));
+  const measures = divisionMeasurements(FIGHTERS.filter(f=>f.rank).map(f=>({
+    slug:f.slug,div:f.div,rank:f.rank,height:parseAltura(f.height),reach:parseAlcance(f.reach),
+  })));
+  return FIGHTERS.map(f => ({ params: { slug: f.slug }, props: { fighter: f, eventLinks: eventLinks.get(f.slug) ?? [], measures:measures.get(f.slug) ?? [] } }));
 }
 
-const { fighter: f, eventLinks } = Astro.props as {
+const { fighter: f, eventLinks, measures } = Astro.props as {
+  measures: {label:string,value:number,median:number,count:number,below:number,equal:number,above:number}[];
   fighter: typeof FIGHTERS[0] & FighterEnriched;
   eventLinks: {date: string; dateLabel: string; name: string; opponent: string; href: string}[];
 };
@@ -67,23 +73,13 @@ const ogCarta = tieneCarta
 const PX = 'clamp(16px,4vw,60px)';
 
 // ─── Helpers de conversión (imperial → métrico) para long-tail físico ───
-function heightToCm(h: string): number | null {
-  const m = h?.match(/(\d+)'\s*(\d+)/);
-  if (!m) return null;
-  return Math.round((+m[1]) * 30.48 + (+m[2]) * 2.54);
-}
-function inchesToCm(r: string): number | null {
-  const m = r?.match(/(\d+)/);
-  if (!m) return null;
-  return Math.round((+m[1]) * 2.54);
-}
 function lbsToKg(w: string): number | null {
   const m = w?.match(/(\d+)/);
   if (!m) return null;
   return Math.round((+m[1]) * 0.4536);
 }
-const heightCm  = f.height ? heightToCm(f.height) : null;
-const reachCm   = f.reach  ? inchesToCm(f.reach)  : null;
+const heightCm = parseAltura(f.height);
+const reachCm = parseAlcance(f.reach);
 const weightKg  = f.weight ? lbsToKg(f.weight)    : null;
 
 // ─── Estado: campeón / ranqueado / no ranqueado ───
@@ -422,6 +418,33 @@ const metaDescription = f.metaDescription
           </div>
         ))}
       </div>
+      {measures.length > 0 && divSlugs[f.div] && (
+        <div data-division-measures class="mt-6 rounded-xl border border-gray-200 p-5 md:p-7">
+          <h3 class="text-xl font-bold mb-2" style="font-family:var(--font-display);">
+            ¿Cómo se compara {f.name} con el resto de la división?
+          </h3>
+          <p class="text-sm text-gray-600 mb-5">
+            Cálculo de Quimbara con las medidas de UFCStats y la
+            {' '}<a class="underline" href={`/peleadores/${divSlugs[f.div]}/`}>clasificación de {divEs}</a>.
+            {' '}Incluimos a quien tiene el título y al top 15 con datos disponibles.
+          </p>
+          <div class="grid gap-5 md:grid-cols-2">
+            {measures.map(row => (
+              <div>
+                <p class="font-bold">{row.label} · {row.value} cm</p>
+                <p class="text-sm mt-1">Mediana de {row.count} fichas · {row.median.toLocaleString('es-CO')} cm</p>
+                <div class="flex h-2 rounded-full overflow-hidden my-3" aria-hidden="true">
+                  <span class="bg-[#111]" style={`width:${row.below/(row.count-1)*100}%`}></span>
+                  <span class="bg-[#F2D928]" style={`width:${row.equal/(row.count-1)*100}%`}></span>
+                  <span class="bg-gray-300" style={`width:${row.above/(row.count-1)*100}%`}></span>
+                </div>
+                <p class="text-sm">Por debajo de {row.value} cm · {row.below} &nbsp; Iguales · {row.equal} &nbsp; Por encima · {row.above}</p>
+              </div>
+            ))}
+          </div>
+          <p class="mt-4 text-xs text-gray-600">La mediana incluye a {f.name}. Las barras comparan al resto del grupo con su medida, en centímetros redondeados.</p>
+        </div>
+      )}
     </section>
   )}
 

@@ -6,12 +6,52 @@
   },
   "ezra-elliott": {
     "error": "Profile identity not verified",
-    "lastAttempt": "2026-12-04T20:27:12.897Z",
-    "retryAfter": "2026-12-11T20:27:12.897Z"
+    "lastAttempt": "2026-12-13T12:29:18.493Z",
+    "retryAfter": "2026-12-20T12:29:18.493Z"
   },
   "anvarbek-daniyalbekov": {
     "error": "Publisher silhouette is not an athlete photograph",
     "lastAttempt": "2026-12-01T01:19:22.511Z",
     "retryAfter": "2026-12-08T01:19:22.511Z"
+  },
+  "bo-meng": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:14.601Z",
+    "retryAfter": "2026-12-20T12:29:14.601Z"
+  },
+  "george-mangos": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:14.777Z",
+    "retryAfter": "2026-12-20T12:29:14.777Z"
+  },
+  "jiniushiyue": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:14.843Z",
+    "retryAfter": "2026-12-20T12:29:14.843Z"
+  },
+  "dagiisuren-chagnaadorj": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:16.187Z",
+    "retryAfter": "2026-12-20T12:29:16.187Z"
+  },
+  "rabindra-dhant": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:16.513Z",
+    "retryAfter": "2026-12-20T12:29:16.513Z"
+  },
+  "bo-hyun-park": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:16.701Z",
+    "retryAfter": "2026-12-20T12:29:16.701Z"
+  },
+  "takaya-suzuki": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:17.956Z",
+    "retryAfter": "2026-12-20T12:29:17.956Z"
+  },
+  "ryo-tajima": {
+    "error": "Profile identity not verified",
+    "lastAttempt": "2026-12-13T12:29:18.583Z",
+    "retryAfter": "2026-12-20T12:29:18.583Z"
   }
 }

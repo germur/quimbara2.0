@@ -1,4 +1,11 @@
 import {test} from 'node:test';
+import {divisionMeasurements} from '../src/lib/search-intent.mjs';
+test('ranked division benchmarks exclude incomplete measurements, other divisions, self and unranked profiles',()=>{
+ const rows=[160,168,170,170,171,175,178,180].map((height,i)=>({slug:'p'+i,div:'X',rank:i||'C',height,reach:i?170:null}));
+ const metrics=divisionMeasurements([...rows,rows[1],{...rows[1],div:'Z',slug:'elsewhere'},{...rows[1],rank:null,slug:'inactive'}]);
+ assert.equal(metrics.size,8);
+ assert.deepEqual(metrics.get('p2'),[{label:'Estatura',value:170,median:170.5,count:8,below:2,equal:1,above:4}]);
+});
 import assert from 'node:assert/strict';
 import {fighterAnswer,comparisonAnswer,nextFightLookup,resultsForEvent} from '../src/lib/search-intent.mjs';
 const now=Date.parse('2026-11-17T12:00:00Z');

@@ -1,6 +1,7 @@
 import { load } from 'cheerio';
 import { expandAnnouncedNames, normalizeName } from '../../src/lib/event-data.mjs';
 import { canonicalEvents, eventIdentity } from '../../src/lib/event-routing.mjs';
+import { listingDates, localEventDay } from './event-dates.mjs';
 
 const labels = new Map([
   ['earlyprelims', 'early'], ['preliminaresiniciales', 'early'],
@@ -54,7 +55,9 @@ export function refreshOfficialPrograms(events, previous, official, checkedAt) {
     const names = expandAnnouncedNames(event);
     const eventId = eventIdentity(event.slug);
     const number = event.name.match(/^UFC\s+(\d+)$/i)?.[1];
-    const matches = official.filter(({ path, dates, fighters: [first, second] }) => dates.includes(event.date) &&
+    const matches = official.filter(({ path, dates, segments, fighters: [first, second] }) =>
+      (dates.includes(event.date) || (listingDates(event).some(day => dates.includes(day)) &&
+        localEventDay(event, segments.find(segment => segment.kind === 'main')?.startUTC))) &&
       (!number || path.replace(/\/$/, '') === '/event/ufc-' + number) &&
       ((lastNameMatches(names.f1, first) && lastNameMatches(names.f2, second)) ||
        (lastNameMatches(names.f2, first) && lastNameMatches(names.f1, second))));

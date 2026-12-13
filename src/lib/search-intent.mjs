@@ -3,6 +3,34 @@ import {expandAnnouncedNames,normalizeName,sameFighterName,validDate} from './ev
 import {resolveBoutPerson} from './fighter-media.mjs';
 import {bogotaDate,CARD_MAX_AGE} from './upcoming-fights.mjs';
 
+// Compare only current members of the same published ranking. Each metric
+// has its own sample because a fighter may be missing a reach measurement.
+export function divisionMeasurements(rows) {
+ const divisions=new Map(), output=new Map();
+ for(const row of rows) {
+  if(!row.div || !row.slug || !/^(C|[1-9]|1[0-5])$/.test(String(row.rank)))continue;
+  if(!divisions.has(row.div))divisions.set(row.div,new Map());
+  divisions.get(row.div).set(row.slug,row);
+ }
+ for(const roster of divisions.values()){
+  for(const [field,label] of [['height','Estatura'],['reach','Alcance']]){
+   const valid=[...roster.values()].filter(r=>Number.isFinite(r[field])&&r[field]>0);
+   if(valid.length<8)continue;
+   const sorted=valid.map(r=>r[field]).sort((a,b)=>a-b);
+   const mid=Math.floor(sorted.length/2);
+   const median=(sorted[mid]+sorted[sorted.length-1-mid])/2;
+   for(const athlete of valid){
+    const value=athlete[field];
+    if(!output.has(athlete.slug))output.set(athlete.slug,[]);
+    output.get(athlete.slug).push({label,value,median,count:valid.length,
+      below:sorted.filter(n=>n<value).length,equal:sorted.filter(n=>n===value).length-1,
+      above:sorted.filter(n=>n>value).length});
+   }
+  }
+ }
+ return output;
+}
+
 export function fighterAnswer(f,{heightCm,reachCm,division=''}) {
  const clauses=[];
  if(Number.isFinite(heightCm)&&heightCm>0)clauses.push(`${f.name} mide ${heightCm} cm${Number.isFinite(reachCm)&&reachCm>0?` y tiene ${reachCm} cm de alcance`:''}.`);

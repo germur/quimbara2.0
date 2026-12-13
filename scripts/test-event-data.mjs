@@ -3,6 +3,38 @@ import assert from 'node:assert/strict';
 import { parseOfficialPrograms, refreshOfficialPrograms } from './lib/ufc-schedule.mjs';
 import { programForEvent } from '../src/lib/event-programs.mjs';
 import { horariosPorInstante } from '../src/lib/horarios.mjs';
+import {findScoreboard, canDeferScoreboard, MissingScoreboard} from './lib/event-dates.mjs';
+
+test('Sydney uses the North American listing only after checking the venue day and both names', async () => {
+  const event = {slug:'sydney', date:'2027-02-07', loc:'Sydney, Australia', name:'UFC Fight Night',
+    f1:'Quillan Salkilld', f2:'Benoît Saint Denis', main:'Salkilld vs. Saint Denis'};
+  const fight = {competitors:[event.f2,event.f1].map(displayName=>({athlete:{displayName}})),
+    venue:{address:{city:'Sydney'}}};
+  const card = {id:'600062420',date:'2027-02-06T19:00Z',competitions:[fight]};
+  const read = (...events) => async url => ({events:url.endsWith('20270206')?events:[]});
+  const found = await findScoreboard(event,read(card));
+  assert.equal(found.match.id,card.id);
+  assert.match(found.url,/20270206$/);
+  assert.deepEqual(expandAnnouncedNames({...event,f1:'Salkilld',f2:'Saint Denis',fightCard:[event]}),
+    {f1:event.f1,f2:event.f2});
+  await assert.rejects(findScoreboard({...event,espnEventId:'999'},read(card)),MissingScoreboard);
+  await assert.rejects(findScoreboard({...event,f2:'Other Athlete'},read(card)),MissingScoreboard);
+  await assert.rejects(findScoreboard(event,read({...card,date:'2027-02-06T04:00Z'})),MissingScoreboard);
+  await assert.rejects(findScoreboard(event,read({...card,competitions:[{...fight,venue:{address:{city:'Paris'}}}]})),MissingScoreboard);
+  await assert.rejects(findScoreboard(event,read(card,card)),/Ambiguous/);
+  const official = [{path:'/event/sydney',dates:['2027-02-06'],fighters:['Saint Denis','Salkilld'],
+    segments:[{kind:'main',startUTC:'2027-02-07T01:00:00Z'}]}];
+  const {programs}=refreshOfficialPrograms([event],[],official,'2026-12-13T12:00:00Z');
+  assert.equal(programForEvent(event,programs).date,'2027-02-07');
+  const bogota=horariosPorInstante(new Date(official[0].segments[0].startUTC),event.date).find(h=>h.pais==='Colombia');
+  assert.equal(bogota.hora,'20:00');
+  assert.equal(bogota.diaAnterior,true);
+  const missing=new MissingScoreboard(), future={...event,fightCard:[event]};
+  assert.ok(canDeferScoreboard(missing,future,Date.parse('2026-12-13')));
+  assert.ok(!canDeferScoreboard(missing,future,Date.parse('2027-02-02')));
+  assert.ok(!canDeferScoreboard(missing,{...future,espnEventId:card.id},Date.parse('2026-12-13')));
+  assert.ok(!canDeferScoreboard(new Error('Invalid'),future,Date.parse('2026-12-13')));
+});
 
 test('official blocks are matched to the event and use the local day across midnight', () => {
  const start = Date.parse('2026-12-13T02:00:00Z') / 1000;

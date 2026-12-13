@@ -7,6 +7,7 @@ import {fetchBounded} from './lib/fetch.mjs';
 import {recordHealth} from './lib/health.mjs';
 import {cardCoverage,namedBouts} from './lib/card-coverage.mjs';
 import {parseOfficialPrograms,refreshOfficialPrograms} from './lib/ufc-schedule.mjs';
+import {findScoreboard,canDeferScoreboard} from './lib/event-dates.mjs';
 
 const events=JSON.parse(readFileSync('src/data/events-all.json','utf8'));
 const fighters=JSON.parse(readFileSync('src/data/fighters.json','utf8'));
@@ -14,6 +15,7 @@ const fullName=name=>{const exact=fighters.find(f=>normalizeName(f.name)===norma
 const today=new Date().toISOString().slice(0,10);
 let failed=0,updated=0;
 const partial=[];
+const deferred=[];
 for(const event of canonicalEvents(events).filter(e=>validDate(e.date)&&e.date>=today&&Date.parse(e.date)-Date.now()<60*86400000&&e.main!=='TBD')) {
   Object.assign(event,expandAnnouncedNames(event));
   event.f1=fullName(event.f1);event.f2=fullName(event.f2);event.main=event.f1+' vs. '+event.f2;
@@ -21,11 +23,8 @@ for(const event of canonicalEvents(events).filter(e=>validDate(e.date)&&e.date>=
     const matches=fighters.filter(f=>sameFighterName(f.name,event[corner]));
     event[corner+'img']=matches.length===1?matches[0].img:'';
   }
-  const url='https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates='+event.date.replaceAll('-','');
   try {
-    const data=await(await fetchBounded(url)).json();
-    const match=(data.events??[]).find(e=>(!event.espnEventId||String(e.id)===String(event.espnEventId))&&e.competitions?.some(c=>matchesProviderFight(c,event)));
-    if(!match)throw new Error('No matching main fight; previous card retained');
+    const {match,url}=await findScoreboard(event,async url=>(await fetchBounded(url)).json());
     const raw=match.competitions;
     if(!Array.isArray(raw)||!raw.length)throw new Error('Empty competition list');
     const starts=raw.map(c=>c.date).filter(Boolean).sort();
@@ -68,11 +67,16 @@ for(const event of canonicalEvents(events).filter(e=>validDate(e.date)&&e.date>=
   } catch(error) {
     event.cardFetchError=String(error.message);
     const primary=events.find(e=>e.slug===event.slug);primary.cardFetchError=event.cardFetchError;
+    if (canDeferScoreboard(error,event)) {
+      deferred.push(event.slug);
+      console.warn(`::warning::${event.slug}: ESPN verification pending. No replacement made.`);
+      continue;
+    }
     failed++;console.error(event.slug,error.message);
   }
 }
 writeFileSync('src/data/events-all.json',JSON.stringify(events,null,2)+'\n');
-recordHealth('event-details',failed===0,{updated,failed,partial});
+recordHealth('event-details',failed===0&&!deferred.length,{updated,failed,partial,deferred});
 try {
   const source = 'https://www.ufc.com/events';
   const programs = parseOfficialPrograms(await (await fetchBounded(source, {

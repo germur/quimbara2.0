@@ -16,8 +16,9 @@ const recordDate = recordCheckedAt && Number.isFinite(Date.parse(recordCheckedAt
     {kind === 'fighter' ? (
       <p>
         La base de estadísticas y medidas utiliza los <a href="https://github.com/Greco1899/scrape_ufc_stats">datos públicos de Greco1899 sobre UFCStats</a>.
+        {' '}Las peleas recientes pueden incluir resultados de <a href="/eventos/">las carteleras de Quimbara</a> mientras se actualiza UFCStats.
         {' '}{professionalRecord
-          ? 'El récord profesional está identificado como tal porque se obtuvo de UFC.com mediante una consulta automática; no implica revisión manual ni actualización en tiempo real.'
+          ? 'El récord profesional se consulta en UFC.com y se contrasta con el historial disponible cuando hay discrepancias. Las fuentes pueden actualizarse en momentos diferentes.'
           : 'El récord etiquetado como UFC corresponde a combates de esa organización y no debe interpretarse como el récord profesional completo.'}
         {' '}Los rankings se consultan en <a href="https://www.ufc.com/rankings">UFC.com</a>; las fichas también pueden incluir aportes editoriales.
       </p>
@@ -32,7 +33,7 @@ const recordDate = recordCheckedAt && Number.isFinite(Date.parse(recordCheckedAt
         {' '}Comprueba los anuncios del organizador en <a href="https://www.ufc.com/events">UFC.com</a>: las peleas, sedes y horarios pueden cambiar. El inicio de una cartelera no fija la hora exacta de cada combate.
       </p>
     )}
-    {kind === 'fighter' && recordSourceUrl && <p>Fuente del récord: <a href={recordSourceUrl} target="_blank" rel="noopener noreferrer">{professionalRecord ? 'UFC' : 'UFCStats'}</a>{recordDate && ` · Consultado el ${recordDate}`}. Esta fecha corresponde al récord, no a todos los datos de la ficha.</p>}
+    {kind === 'fighter' && recordSourceUrl && <p>Fuente del récord · <a href={recordSourceUrl} target="_blank" rel="noopener noreferrer">{recordSourceUrl.startsWith('https://www.sherdog.com/') ? 'Sherdog' : professionalRecord ? 'UFC' : 'UFCStats'}</a>{recordDate && ` · Consultado el ${recordDate}`}. La fecha corresponde al récord.</p>}
     <p>
       No hay una fecha de comprobación individual registrada para todos los datos de esta página.
       {' '}Una actualización automática no equivale a verificación humana.

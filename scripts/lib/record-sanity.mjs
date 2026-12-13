@@ -1,4 +1,11 @@
 import verifications from '../../src/data/record-verifications.json' with {type:'json'};
+// Authored text can supplement a profile, but cannot set its identity or scores.
+export function applyFighterEditorialFields(fighter,fields){
+ for(const key of ['from','team','nick','weight','bio','style','trayectoria','faq','metaTitle','metaDescription','arma','styleMeta']){
+  if(Object.hasOwn(fields,key))fighter[key]=fields[key];
+ }
+ return fighter;
+}
 export function preserveRecordScope(fighter){
  const stale=verifications.find(v=>v.slug===fighter.slug&&v.ufcStatsId===fighter.ufcStatsId&&v.reportedRecord===fighter.rec);
  if(fighter.recScope==='pro'&&stale&&fighter.ufcRec&&fighter.ufcRec!==stale.ufcRecAtVerification){

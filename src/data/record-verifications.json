@@ -1,5 +1,16 @@
 [
   {
+    "slug": "alex-pereira",
+    "ufcStatsId": "e5549c82bfb5582d",
+    "reportedRecord": "13-4-0",
+    "verifiedRecord": "14-4-0",
+    "ufcRecAtVerification": "11-3-0",
+    "throughDate": "2026-12-12",
+    "sourceUrl": "https://www.sherdog.com/fighter/Alex-Pereira-224511",
+    "checkedAt": "2026-12-13",
+    "reason": "La ficha de UFC mantenía el récord anterior pese a la victoria frente a Pavlovich en UFC 335. El historial de Sherdog registra 14 victorias y 4 derrotas."
+  },
+  {
     "slug": "kevin-vallejos",
     "ufcStatsId": "239d8e5359022f3b",
     "reportedRecord": "17-1-0",

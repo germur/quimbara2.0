@@ -12,6 +12,9 @@ import {calendarUpcomingEvents} from '../lib/upcoming-fights.mjs';
 import VIDEOS from '../data/videos.json';
 import FIGHTERS from '../data/fighters.json';
 import RESULTS from '../data/results.json';
+import ARCHIVE from '../data/event-results.json';
+import ALL_EVENTS from '../data/events-all.json';
+import {eventIdentity} from '../lib/event-routing.mjs';
 import {resultPresentation} from '../../scripts/lib/recent-results.mjs';
 // @ts-ignore — identidad de entidad compartida (Organization, autor, refs)
 import { organizacion, refOrganizacion, ID } from '../lib/entidades.mjs';
@@ -40,6 +43,9 @@ const categoriesSet = new Set(allPosts.map(p => p.data.category));
 const EVENTS = calendarUpcomingEvents(EVENT_DATA);
 const nextEvent = EVENTS[0];
 const nextEventLabel = nextEvent?.dateLabel ?? '—';
+const recent = ARCHIVE.find(entry => entry.results.some(result => result.sourceUrl === RESULTS[0]?.sourceUrl));
+const resultEvent = recent && canonicalEvents(ALL_EVENTS).find(event =>
+  event.date === recent.date && eventIdentity(event.slug) === recent.eventId);
 
 const siteUrl = 'https://quimbara.org';
 
@@ -92,6 +98,15 @@ const homeSchema = `[${JSON.stringify(websiteSchema)}, ${JSON.stringify(organiza
   </div>
 
   <UpcomingFighters />
+  {resultEvent && recent && (
+    <div style={`max-width:1400px;margin:24px auto;padding:0 ${PX};`}>
+      <a href={eventPath(resultEvent.slug)+'#resultados'} class="block rounded-xl bg-[#111] text-white px-6 py-5 hover:underline">
+        <span class="block uppercase text-xs font-bold tracking-widest text-[#F2D928] mb-1">Resultados · {resultEvent.dateLabel}</span>
+        <span class="text-xl font-bold">{resultEvent.name} · {resultEvent.main}</span>
+        <span class="block mt-1 text-sm">Ver los {recent.results.length} resultados de la cartelera →</span>
+      </a>
+    </div>
+  )}
 
   <!-- ── Hero grid 3-up ── -->
   <section style={`max-width:1400px; margin: 40px auto 0; padding: 0 ${PX};`}>
@@ -119,7 +134,7 @@ const homeSchema = `[${JSON.stringify(websiteSchema)}, ${JSON.stringify(organiza
     stats={[
       { k: 'Próximos eventos', v: String(EVENTS.length) },
       { k: 'Siguiente', v: nextEventLabel },
-      { k: 'Cobertura', v: 'Live + Análisis' },
+      { k: 'Cobertura', v: 'Horarios y resultados' },
     ]}
   />
 

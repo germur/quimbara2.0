@@ -112,7 +112,7 @@ export function horariosPorInstante(instante, fechaISO) {
     // Un PPV a las 22:00 ET del sábado se ve de madrugada del domingo en España:
     // avisarlo evita que alguien se lo pierda por un día entero.
     const diaLocal = new Intl.DateTimeFormat('en-CA', { timeZone: zona }).format(instante);
-    return { pais, bandera, hora, dia, diaSiguiente: diaLocal > fechaISO };
+    return { pais, bandera, hora, dia, diaSiguiente: diaLocal > fechaISO, diaAnterior: diaLocal < fechaISO };
   });
 }
 

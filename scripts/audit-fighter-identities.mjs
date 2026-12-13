@@ -13,6 +13,7 @@ for(const f of fighters){
  const h=histories[f.slug];
  if(h?.ufcStatsId&&f.ufcStatsId&&h.ufcStatsId!==f.ufcStatsId||h?.bio?.nacimiento&&f.birthDate&&h.bio.nacimiento!==f.birthDate)errors.push('Conflicting cached biography: '+f.slug);
  if(f.recScope==='pro'&&f.ufcRec&&f.rec.split('-').some((n,i)=>Number(n)<Number(f.ufcRec.split('-')[i])))errors.push('Professional record below UFC subset: '+f.slug);
+ if(f.recScope==='ufc'&&(!f.ufcRec||f.rec!==f.ufcRec))errors.push('Displayed UFC record differs from bout history: '+f.slug);
 }
 for(const entry of snapshot.entries){
  const f=fighters.find(f=>f.slug===entry.slug);
