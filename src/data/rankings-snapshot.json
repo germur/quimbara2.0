@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T12:58:47.163Z",
+  "checkedAt": "2026-12-13T20:09:52.739Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -99,20 +99,20 @@
       "slug": "tim-elliott"
     },
     {
-      "name": "Sumudaerji",
-      "rank": "12",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/sumudaerji",
-      "sourceSlug": "sumudaerji",
-      "slug": "sumudaerji"
-    },
-    {
       "name": "Steve Erceg",
       "rank": "12",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/steve-erceg",
       "sourceSlug": "steve-erceg",
       "slug": "steve-erceg"
+    },
+    {
+      "name": "Sumudaerji",
+      "rank": "12",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/su-mudaerji",
+      "sourceSlug": "su-mudaerji",
+      "slug": "sumudaerji"
     },
     {
       "name": "Charles Johnson",
@@ -227,20 +227,20 @@
       "slug": "marlon-vera"
     },
     {
-      "name": "Deiveson Figueiredo",
-      "rank": "12",
-      "div": "Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
-      "sourceSlug": "deiveson-figueiredo",
-      "slug": "deiveson-figueiredo"
-    },
-    {
       "name": "Marcus McGhee",
       "rank": "12",
       "div": "Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
       "sourceSlug": "marcus-mcghee",
       "slug": "marcus-mcghee"
+    },
+    {
+      "name": "Deiveson Figueiredo",
+      "rank": "12",
+      "div": "Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
+      "sourceSlug": "deiveson-figueiredo",
+      "slug": "deiveson-figueiredo"
     },
     {
       "name": "Raoni Barcelos",
@@ -1299,20 +1299,20 @@
       "slug": "amanda-nunes"
     },
     {
-      "name": "Joselyne Edwards",
-      "rank": "2",
-      "div": "Women's Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/joselyne-edwards",
-      "sourceSlug": "joselyne-edwards",
-      "slug": "joselyne-edwards"
-    },
-    {
       "name": "Julianna Peña",
       "rank": "2",
       "div": "Women's Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/julianna-pena",
       "sourceSlug": "julianna-pena",
       "slug": "julianna-pena"
+    },
+    {
+      "name": "Joselyne Edwards",
+      "rank": "2",
+      "div": "Women's Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/joselyne-edwards",
+      "sourceSlug": "joselyne-edwards",
+      "slug": "joselyne-edwards"
     },
     {
       "name": "Ailin Perez",

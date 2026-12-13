@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T12:59:43.897Z",
+  "checkedAt": "2026-12-13T20:13:10.464Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -69,13 +69,6 @@
       "record": "19-5-0",
       "historyRecord": "18-5",
       "historyCheckedAt": "2026-12-08T23:15:29.765Z"
-    },
-    {
-      "slug": "chris-gutierrez",
-      "record": "22-8-2",
-      "historyRecord": "22-7-2",
-      "recordSourceUrl": "https://www.ufc.com/athlete/chris-gutierrez",
-      "historyCheckedAt": "2026-12-08T23:15:05.559Z"
     },
     {
       "slug": "max-holloway",
@@ -149,9 +142,9 @@
     {
       "slug": "quentin-pasley",
       "record": "4-1-0",
-      "historyRecord": "7-6",
+      "historyRecord": "8-6",
       "recordSourceUrl": "https://www.ufc.com/athlete/quentin-pasley",
-      "historyCheckedAt": "2026-12-08T23:15:08.175Z"
+      "historyCheckedAt": "2026-12-13T20:11:45.130Z"
     },
     {
       "slug": "julianna-pena",
@@ -168,20 +161,6 @@
       "historyCheckedAt": "2026-12-08T23:15:21.775Z"
     },
     {
-      "slug": "kyler-phillips",
-      "record": "12-6-0",
-      "historyRecord": "12-5",
-      "recordSourceUrl": "https://www.ufc.com/athlete/kyler-phillips",
-      "historyCheckedAt": "2026-12-08T23:15:06.412Z"
-    },
-    {
-      "slug": "damian-pinas",
-      "record": "12-1-0",
-      "historyRecord": "11-1",
-      "recordSourceUrl": "https://www.ufc.com/athlete/damian-pinas",
-      "historyCheckedAt": "2026-12-08T23:15:01.502Z"
-    },
-    {
       "slug": "carlos-prates",
       "record": "24-7-0",
       "historyRecord": "23-7",
@@ -193,7 +172,7 @@
       "record": "21-5-0",
       "historyRecord": "20-5",
       "recordSourceUrl": "https://www.ufc.com/athlete/yair-rodriguez",
-      "historyCheckedAt": "2026-12-08T23:15:13.946Z"
+      "historyCheckedAt": "2026-12-13T20:11:46.011Z"
     },
     {
       "slug": "tatiana-suarez",
@@ -201,13 +180,6 @@
       "historyRecord": "13-1",
       "recordSourceUrl": "https://www.ufc.com/athlete/tatiana-suarez",
       "historyCheckedAt": "2026-12-08T23:15:23.629Z"
-    },
-    {
-      "slug": "junior-tafa",
-      "record": "8-6-0",
-      "historyRecord": "7-6",
-      "recordSourceUrl": "https://www.ufc.com/athlete/shiyunia-tafua",
-      "historyCheckedAt": "2026-12-08T23:15:08.620Z"
     },
     {
       "slug": "tallison-teixeira",

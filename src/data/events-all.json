@@ -3799,9 +3799,7 @@
         "order": 8,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "diego-ferreira",
-        "f2Id": "marquel-mederos"
+        "segmentInferred": true
       },
       {
         "f1": "Magomed Zaynukov",
@@ -3856,17 +3854,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:58:52.802Z",
+    "cardCheckedAt": "2026-12-13T20:11:38.150Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-18T20:06:14.012Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "TBA vs. Opponent TBA"
-        ],
-        "removed": []
-      },
       {
         "checkedAt": "2026-11-19T20:04:26.625Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4054,6 +4044,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-13T20:11:38.150Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4065,7 +4065,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-13T12:58:52.802Z",
+    "scheduleCheckedAt": "2026-12-13T20:11:38.150Z",
     "cardSupplement": null
   },
   {
@@ -4220,9 +4220,7 @@
         "order": 9,
         "sourceStartUTC": "2027-01-23T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "ty-miller",
-        "f2Id": "christopher-alvidrez"
+        "segmentInferred": true
       },
       {
         "f1": "Smilla Sundell",
@@ -4238,7 +4236,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:58:52.910Z",
+    "cardCheckedAt": "2026-12-13T20:11:38.248Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4264,6 +4262,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-13T20:11:38.248Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4275,7 +4281,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-13T12:58:52.910Z",
+    "scheduleCheckedAt": "2026-12-13T20:11:38.248Z",
     "cardSupplement": null
   },
   {
@@ -4409,7 +4415,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:58:53.049Z",
+    "cardCheckedAt": "2026-12-13T20:11:38.339Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4433,7 +4439,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-13T12:58:53.049Z"
+    "scheduleCheckedAt": "2026-12-13T20:11:38.339Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4644,7 +4650,7 @@
         "f2Id": "jimmy-crute"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:58:53.270Z",
+    "cardCheckedAt": "2026-12-13T20:11:38.496Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4674,7 +4680,7 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-13T12:58:53.270Z"
+    "scheduleCheckedAt": "2026-12-13T20:11:38.496Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
@@ -4776,13 +4782,13 @@
   {
     "slug": "ufc-337-2027-02-20",
     "name": "UFC 337",
-    "main": "TBD",
+    "main": "Strickland vs. Imavov 2",
     "loc": "Orlando, Florida, U.S.",
     "date": "2027-02-20",
     "dateLabel": "20 feb 2027",
-    "f1": "TBD",
-    "f1img": "",
-    "f2": "TBD",
+    "f1": "Strickland",
+    "f1img": "/fighters/sean-strickland.png",
+    "f2": "Imavov 2",
     "f2img": "",
     "status": "upcoming"
   },
@@ -4819,6 +4825,19 @@
     "loc": "Las Vegas, Nevada, U.S.",
     "date": "2027-03-06",
     "dateLabel": "6 mar 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "upcoming"
+  },
+  {
+    "slug": "ufc-fight-night-302-2027-03-27",
+    "name": "UFC Fight Night 302",
+    "main": "TBD",
+    "loc": "Nagoya, Japan",
+    "date": "2027-03-27",
+    "dateLabel": "27 mar 2027",
     "f1": "TBD",
     "f1img": "",
     "f2": "TBD",
