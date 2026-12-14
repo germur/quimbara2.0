@@ -3854,17 +3854,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-13T20:11:38.150Z",
+    "cardCheckedAt": "2026-12-14T03:25:37.037Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-19T20:04:26.625Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "TBA vs. Opponent TBA"
-        ],
-        "removed": []
-      },
       {
         "checkedAt": "2026-11-20T19:42:26.700Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4054,6 +4046,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-14T03:25:37.037Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4065,7 +4067,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-13T20:11:38.150Z",
+    "scheduleCheckedAt": "2026-12-14T03:25:37.037Z",
     "cardSupplement": null
   },
   {
@@ -4236,7 +4238,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-13T20:11:38.248Z",
+    "cardCheckedAt": "2026-12-14T03:25:37.133Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4270,6 +4272,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-14T03:25:37.133Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4281,7 +4291,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-13T20:11:38.248Z",
+    "scheduleCheckedAt": "2026-12-14T03:25:37.133Z",
     "cardSupplement": null
   },
   {
@@ -4415,7 +4425,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-13T20:11:38.339Z",
+    "cardCheckedAt": "2026-12-14T03:25:37.214Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4439,7 +4449,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-13T20:11:38.339Z"
+    "scheduleCheckedAt": "2026-12-14T03:25:37.214Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4650,7 +4660,7 @@
         "f2Id": "jimmy-crute"
       }
     ],
-    "cardCheckedAt": "2026-12-13T20:11:38.496Z",
+    "cardCheckedAt": "2026-12-14T03:25:37.418Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4680,7 +4690,7 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-13T20:11:38.496Z"
+    "scheduleCheckedAt": "2026-12-14T03:25:37.418Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
@@ -4838,6 +4848,19 @@
     "loc": "Nagoya, Japan",
     "date": "2027-03-27",
     "dateLabel": "27 mar 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "unconfirmed"
+  },
+  {
+    "slug": "ufc-fight-night-302-2027-03-28",
+    "name": "UFC Fight Night 302",
+    "main": "TBD",
+    "loc": "Nagoya, Japan",
+    "date": "2027-03-28",
+    "dateLabel": "28 mar 2027",
     "f1": "TBD",
     "f1img": "",
     "f2": "TBD",
