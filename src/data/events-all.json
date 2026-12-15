@@ -3661,6 +3661,19 @@
     "cardSupplement": null
   },
   {
+    "slug": "ufc-fight-night-2027-01-01",
+    "name": "UFC Fight Night",
+    "main": "TBD",
+    "loc": "Almaty, Kazakhstan",
+    "date": "2027-01-01",
+    "dateLabel": "1 ene 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "upcoming"
+  },
+  {
     "slug": "ufc-fight-night-296-2027-01-16",
     "name": "UFC Fight Night 296",
     "main": "TBD",
@@ -3854,19 +3867,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-14T03:25:37.037Z",
+    "cardCheckedAt": "2026-12-15T09:37:44.563Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-20T19:42:26.700Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-21T18:48:15.539Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4056,6 +4059,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-15T09:37:44.563Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4067,7 +4080,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-14T03:25:37.037Z",
+    "scheduleCheckedAt": "2026-12-15T09:37:44.563Z",
     "cardSupplement": null
   },
   {
@@ -4238,7 +4251,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-14T03:25:37.133Z",
+    "cardCheckedAt": "2026-12-15T09:37:44.684Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4280,6 +4293,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-15T09:37:44.684Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4291,7 +4312,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-14T03:25:37.133Z",
+    "scheduleCheckedAt": "2026-12-15T09:37:44.684Z",
     "cardSupplement": null
   },
   {
@@ -4425,7 +4446,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-14T03:25:37.214Z",
+    "cardCheckedAt": "2026-12-15T09:37:44.755Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4449,7 +4470,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-14T03:25:37.214Z"
+    "scheduleCheckedAt": "2026-12-15T09:37:44.755Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4660,7 +4681,7 @@
         "f2Id": "jimmy-crute"
       }
     ],
-    "cardCheckedAt": "2026-12-14T03:25:37.418Z",
+    "cardCheckedAt": "2026-12-15T09:37:44.952Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4690,104 +4711,126 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-14T03:25:37.418Z"
+    "scheduleCheckedAt": "2026-12-15T09:37:44.952Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
     "name": "UFC Fight Night",
-    "main": "Pyfer vs. Nickal",
+    "main": "Joe Pyfer vs. Bo Nickal",
     "loc": "Cleveland, Ohio, U.S.",
     "date": "2027-02-13",
     "dateLabel": "13 feb 2027",
-    "f1": "Pyfer",
+    "f1": "Joe Pyfer",
     "f1img": "/fighters/joe-pyfer.png",
-    "f2": "Nickal",
+    "f2": "Bo Nickal",
     "f2img": "/fighters/bo-nickal.png",
     "status": "upcoming",
     "fightCard": [
       {
         "f1": "Joe Pyfer",
-        "f1Id": "joe-pyfer",
         "f2": "Bo Nickal",
-        "f2Id": "bo-nickal",
+        "sourceFightId": "401934439",
         "weightClass": "Middleweight",
         "bout": "Main Event",
         "order": 0,
-        "f1StatsId": "c1085e1701b13eca",
-        "f2StatsId": "35673bf5204524ee"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "joe-pyfer",
+        "f2Id": "bo-nickal"
       },
       {
         "f1": "Cody Garbrandt",
-        "f1Id": "cody-garbrandt",
         "f2": "Carlos Vera",
-        "f2Id": "carlos-vera",
+        "sourceFightId": "401940407",
         "weightClass": "Bantamweight",
-        "bout": "Co-Main Event",
+        "bout": "maincard",
         "order": 1,
-        "f1StatsId": "d8c7c61b176e3994",
-        "f2StatsId": "07f959e6596307bb"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "cody-garbrandt",
+        "f2Id": "carlos-vera"
       },
       {
         "f1": "Jovan Leka",
-        "f1Id": "jovan-leka",
         "f2": "Thomas Petersen",
-        "f2Id": "thomas-petersen",
+        "sourceFightId": "401940408",
         "weightClass": "Heavyweight",
         "bout": "maincard",
         "order": 2,
-        "f1StatsId": "182a73d5b4e57871",
-        "f2StatsId": "764d39074a352e33"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "jovan-leka",
+        "f2Id": "thomas-petersen"
       },
       {
         "f1": "Taner Trembley",
-        "f1Id": "taner-trembley",
         "f2": "Manolo Zecchini",
-        "f2Id": "manolo-zecchini",
+        "sourceFightId": "401940409",
         "weightClass": "Featherweight",
         "bout": "maincard",
         "order": 3,
-        "f1StatsId": "00b8dd0fbe2fbfd9",
-        "f2StatsId": "fd7ab338e4953644"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "taner-trembley",
+        "f2Id": "manolo-zecchini"
       },
       {
         "f1": "Mitch Raposo",
-        "f1Id": "mitch-raposo",
         "f2": "Alex Perez",
-        "f2Id": "alex-perez",
+        "sourceFightId": "401940410",
         "weightClass": "Flyweight",
         "bout": "maincard",
         "order": 4,
-        "f1StatsId": "0be6776db31d98ec",
-        "f2StatsId": "ab2b4ff41d6ebe0f"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "mitch-raposo",
+        "f2Id": "alex-perez"
       },
       {
         "f1": "Sean King III",
-        "f1Id": "sean-king",
         "f2": "Ollie Schmid",
-        "f2Id": "ollie-schmid",
+        "sourceFightId": "401940411",
         "weightClass": "Featherweight",
         "bout": "maincard",
         "order": 5,
-        "f1StatsId": "41523699f37d400c",
-        "f2StatsId": "b701f095e6ccb149"
+        "sourceStartUTC": "2027-02-14T01:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "sean-king",
+        "f2Id": "ollie-schmid"
       },
       {
         "f1": "Cezary Oleksiejczuk",
-        "f1Id": "cezary-oleksiejczuk",
         "f2": "Ryan Loder",
-        "f2Id": "ryan-loder",
+        "sourceFightId": "401934440",
         "weightClass": "Middleweight",
-        "bout": "maincard",
+        "bout": "prelim",
         "order": 6,
-        "f1StatsId": "084532da3d25f3b8",
-        "f2StatsId": "d5bab53a1a603aac"
+        "sourceStartUTC": "2027-02-13T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "cezary-oleksiejczuk",
+        "f2Id": "ryan-loder"
       }
     ],
-    "cardCheckedAt": "2026-12-13T12:36:25.781Z",
-    "cardSource": "Wikipedia",
-    "cardSourceUrl": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal",
-    "cardSourcePage": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal",
-    "cardFetchError": null
+    "cardCheckedAt": "2026-12-15T09:37:45.023Z",
+    "cardSource": "ESPN",
+    "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
+    "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
+    "cardFetchError": null,
+    "cardSupplement": null,
+    "espnEventId": "600062901",
+    "venue": "Rocket Arena",
+    "city": "Cleveland",
+    "country": "USA",
+    "programmingStartUTC": "2027-02-13T22:00Z",
+    "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
+    "scheduleCheckedAt": "2026-12-15T09:37:45.023Z"
   },
   {
     "slug": "ufc-337-2027-02-20",

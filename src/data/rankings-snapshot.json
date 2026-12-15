@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T03:23:34.478Z",
+  "checkedAt": "2026-12-15T09:35:59.509Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -11,20 +11,20 @@
       "slug": "joshua-van"
     },
     {
-      "name": "Alexandre Pantoja",
-      "rank": "1",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/alexandre-pantoja",
-      "sourceSlug": "alexandre-pantoja",
-      "slug": "alexandre-pantoja"
-    },
-    {
       "name": "Manel Kape",
       "rank": "1",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/manel-kape",
       "sourceSlug": "manel-kape",
       "slug": "manel-kape"
+    },
+    {
+      "name": "Alexandre Pantoja",
+      "rank": "1",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/alexandre-pantoja",
+      "sourceSlug": "alexandre-pantoja",
+      "slug": "alexandre-pantoja"
     },
     {
       "name": "Brandon Royval",
@@ -1299,20 +1299,20 @@
       "slug": "amanda-nunes"
     },
     {
-      "name": "Julianna Peña",
-      "rank": "2",
-      "div": "Women's Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/julianna-pena",
-      "sourceSlug": "julianna-pena",
-      "slug": "julianna-pena"
-    },
-    {
       "name": "Joselyne Edwards",
       "rank": "2",
       "div": "Women's Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/joselyne-edwards",
       "sourceSlug": "joselyne-edwards",
       "slug": "joselyne-edwards"
+    },
+    {
+      "name": "Julianna Peña",
+      "rank": "2",
+      "div": "Women's Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/julianna-pena",
+      "sourceSlug": "julianna-pena",
+      "slug": "julianna-pena"
     },
     {
       "name": "Ailin Perez",

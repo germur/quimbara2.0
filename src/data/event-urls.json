@@ -306,7 +306,8 @@
       "aliases": [
         "ufc-fight-night-2027-02-13"
       ],
-      "id": "ufc-fight-night-2027-02-13"
+      "id": "ufc-fight-night-2027-02-13",
+      "sourceEventId": "600062901"
     },
     {
       "primarySlug": "ufc-332-2026-10-10",
@@ -370,6 +371,14 @@
       "slug": "ufc-fight-night-302-2027-03-28",
       "aliases": [
         "ufc-fight-night-302-2027-03-28"
+      ]
+    },
+    {
+      "id": "ufc-fight-night-2027-01-01",
+      "primarySlug": "ufc-fight-night-2027-01-01",
+      "slug": "ufc-fight-night-2027-01-01",
+      "aliases": [
+        "ufc-fight-night-2027-01-01"
       ]
     }
   ]
