@@ -3867,19 +3867,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-15T09:37:44.563Z",
+    "cardCheckedAt": "2026-12-16T05:40:29.004Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-21T18:48:15.539Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-22T19:09:59.167Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4069,6 +4059,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-16T05:40:29.004Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4080,7 +4080,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-15T09:37:44.563Z",
+    "scheduleCheckedAt": "2026-12-16T05:40:29.004Z",
     "cardSupplement": null
   },
   {
@@ -4251,7 +4251,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-15T09:37:44.684Z",
+    "cardCheckedAt": "2026-12-16T05:40:29.156Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4301,6 +4301,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-16T05:40:29.156Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4312,7 +4320,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-15T09:37:44.684Z",
+    "scheduleCheckedAt": "2026-12-16T05:40:29.156Z",
     "cardSupplement": null
   },
   {
@@ -4446,7 +4454,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-15T09:37:44.755Z",
+    "cardCheckedAt": "2026-12-16T05:40:29.275Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4470,7 +4478,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-15T09:37:44.755Z"
+    "scheduleCheckedAt": "2026-12-16T05:40:29.275Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4681,7 +4689,7 @@
         "f2Id": "jimmy-crute"
       }
     ],
-    "cardCheckedAt": "2026-12-15T09:37:44.952Z",
+    "cardCheckedAt": "2026-12-16T05:40:29.521Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4711,7 +4719,7 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-15T09:37:44.952Z"
+    "scheduleCheckedAt": "2026-12-16T05:40:29.521Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
@@ -4766,17 +4774,15 @@
         "f2Id": "thomas-petersen"
       },
       {
-        "f1": "Taner Trembley",
-        "f2": "Manolo Zecchini",
-        "sourceFightId": "401940409",
-        "weightClass": "Featherweight",
+        "f1": "Wang Cong",
+        "f2": "Manon Fiorot",
+        "sourceFightId": "401944368",
+        "weightClass": "W Flyweight",
         "bout": "maincard",
         "order": 3,
         "sourceStartUTC": "2027-02-14T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "taner-trembley",
-        "f2Id": "manolo-zecchini"
+        "segmentInferred": true
       },
       {
         "f1": "Mitch Raposo",
@@ -4816,9 +4822,22 @@
         "segmentInferred": true,
         "f1Id": "cezary-oleksiejczuk",
         "f2Id": "ryan-loder"
+      },
+      {
+        "f1": "Taner Trembley",
+        "f2": "Manolo Zecchini",
+        "sourceFightId": "401940409",
+        "weightClass": "Featherweight",
+        "bout": "prelim",
+        "order": 7,
+        "sourceStartUTC": "2027-02-13T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "taner-trembley",
+        "f2Id": "manolo-zecchini"
       }
     ],
-    "cardCheckedAt": "2026-12-15T09:37:45.023Z",
+    "cardCheckedAt": "2026-12-16T05:40:29.639Z",
     "cardSource": "ESPN",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
@@ -4830,7 +4849,17 @@
     "country": "USA",
     "programmingStartUTC": "2027-02-13T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
-    "scheduleCheckedAt": "2026-12-15T09:37:45.023Z"
+    "scheduleCheckedAt": "2026-12-16T05:40:29.639Z",
+    "cardHistory": [
+      {
+        "checkedAt": "2026-12-16T05:40:29.639Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
+        "added": [
+          "Wang Cong vs. Manon Fiorot"
+        ],
+        "removed": []
+      }
+    ]
   },
   {
     "slug": "ufc-337-2027-02-20",
