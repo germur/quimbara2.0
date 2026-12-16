@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-16T16:44:00.004Z",
+  "checkedAt": "2026-12-16T20:58:43.401Z",
   "complete": true,
-  "pages": 295,
+  "pages": 296,
   "athletes": [
     {
       "name": "Danny Abbadi",
@@ -47,8 +47,8 @@
       "slug": "akbar-abdullaev",
       "profileUrl": "https://www.ufc.com/athlete/akbar-abdullaev",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ABDULLAEV_AKBAR_R_09-15.png?itok=fpJyCKCG",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/ABDULLAEV_AKBAR_09-15.png?h=a30e7339&itok=7UImBdCp"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ABDULLAEV_AKBAR_R_12-05.png?itok=fkzpDFOK",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/ABDULLAEV_AKBAR_12-05.png?h=a30e7339&itok=jPmI_LXw"
       ]
     },
     {
@@ -56,7 +56,7 @@
       "slug": "tahir-abdullayev",
       "profileUrl": "https://www.ufc.com/athlete/tahir-abdullayev",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/ABDULLAYEV_TAHIR_L_06-27.png?itok=pP3Pz-tL",
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/ABDULLAYEV_TAHIR_R_11-21.png?itok=NxINPxMn",
         "https://ufc.com/images/styles/teaser/s3/2026-06/ABDULLAYEV_TAHIR_06-27.png?h=a30e7339&itok=GCRj3zxX"
       ]
     },
@@ -151,7 +151,7 @@
       "profileUrl": "https://www.ufc.com/athlete/israel-adesanya",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ADESANYA_ISRAEL_R_08-17.png?itok=BK78DT3x",
-        "https://ufc.com/images/styles/teaser/s3/2026-03/ADESANYA_ISRAEL_03-28.png?h=a30e7339&itok=c2kdcmdZ"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/ADESANYA_ISRAEL_12-05.png?h=a30e7339&itok=7O1Gc4cS"
       ]
     },
     {
@@ -330,7 +330,7 @@
       "profileUrl": "https://www.ufc.com/athlete/amir-albazi",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ALBAZI_AMIR_R_11-02.png?itok=MXjfhIor",
-        "https://ufc.com/images/styles/teaser/s3/2026-02/ALBAZI_AMIR_02-07.png?h=a30e7339&itok=xmgfk-3m"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/ALBAZI_AMIR_11-21.png?h=a30e7339&itok=8iP08DWw"
       ]
     },
     {
@@ -415,8 +415,8 @@
     },
     {
       "name": "Jose Alday",
-      "slug": "dzhonatan-martinez-0",
-      "profileUrl": "https://www.ufc.com/athlete/dzhonatan-martinez-0",
+      "slug": "jose-alday",
+      "profileUrl": "https://www.ufc.com/athlete/jose-alday",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/68357%252Fprofile-galery%252Ffullbodyright-picture%252FALDAY_JOSE_R.png?itok=JdUt-PF1",
         "https://ufc.com/images/styles/teaser/s3/2021-09/68357%252Fprofile-galery%252Fprofile-picture%252FALDAY_JOSE.png?h=a30e7339&itok=3ioF4fsy"
@@ -558,8 +558,8 @@
       "slug": "ikram-aliskerov",
       "profileUrl": "https://www.ufc.com/athlete/ikram-aliskerov",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-06/ALISKEROV_IKRAM_R_06-22.png?itok=BA8p0tjX",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/ALISKEROV_IKRAM_06-27.png?h=a30e7339&itok=HHvFACbx"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/ALISKEROV_IKRAM_R_11-21.png?itok=Pl2XpAtH",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/ALISKEROV_IKRAM_11-21.png?h=a30e7339&itok=u5EmMwlc"
       ]
     },
     {
@@ -575,6 +575,7 @@
       "slug": "michael-aljarouj",
       "profileUrl": "https://www.ufc.com/athlete/michael-aljarouj",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ALJAROUJ_MICHAEL_L_09-05.png?itok=6eoA2RZH",
         "https://ufc.com/images/styles/teaser/s3/2026-09/ALJAROUJ_MICHAEL_09-05.png?h=a30e7339&itok=1sGStHp-"
       ]
     },
@@ -588,21 +589,21 @@
       ]
     },
     {
-      "name": "Brendan Allen",
-      "slug": "brendan-allen",
-      "profileUrl": "https://www.ufc.com/athlete/brendan-allen",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/ALLEN_BRENDAN_R_10-18.png?itok=SEDKsAWZ",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/ALLEN_BRENDAN_10-10.png?h=a30e7339&itok=2DYUFmiU"
-      ]
-    },
-    {
       "name": "Arnold Allen",
       "slug": "arnold-allen",
       "profileUrl": "https://www.ufc.com/athlete/arnold-allen",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ALLEN_ARNOLD_R_07-27.png?itok=_h-hD2mA",
         "https://ufc.com/images/styles/teaser/s3/2026-05/ALLEN_ARNOLD_05-16.png?h=a30e7339&itok=EmLL1Bs4"
+      ]
+    },
+    {
+      "name": "Brendan Allen",
+      "slug": "brendan-allen",
+      "profileUrl": "https://www.ufc.com/athlete/brendan-allen",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/ALLEN_BRENDAN_R_10-18.png?itok=SEDKsAWZ",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/ALLEN_BRENDAN_10-10.png?h=a30e7339&itok=2DYUFmiU"
       ]
     },
     {
@@ -619,8 +620,8 @@
       "slug": "asu-almabayev",
       "profileUrl": "https://www.ufc.com/athlete/asu-almabayev",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/ALMABAYEV_ASU_R_11-22.png?itok=PvfpY_3W",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/ALMABAYEV_ASU_06-27.png?h=a30e7339&itok=fL29Feas"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/ALMABAYEV_ASU_R_11-21.png?itok=ACpcD7iX",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/ALMABAYEV_ASU_11-21.png?h=a30e7339&itok=icrPtr3T"
       ]
     },
     {
@@ -675,8 +676,8 @@
     },
     {
       "name": "Lucas Almeida",
-      "slug": "kori-makkenna-11",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-11",
+      "slug": "lucas-almeida",
+      "profileUrl": "https://www.ufc.com/athlete/lucas-almeida",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/ALMEIDA_LUCAS_R_03-01.png?itok=omPqmpZ9",
         "https://ufc.com/images/styles/teaser/s3/2025-10/ALMEIDA_LUCAS_10-11.png?h=a30e7339&itok=j1EMrgLP"
@@ -702,8 +703,8 @@
     },
     {
       "name": "Victor Altamirano",
-      "slug": "kori-makkenna-4",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-4",
+      "slug": "victor-altamirano",
+      "profileUrl": "https://www.ufc.com/athlete/victor-altamirano",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-09/ALTAMIRANO_VICTOR_R_09-28.png?itok=-YaA3H4u",
         "https://ufc.com/images/styles/teaser/s3/2024-09/ALTAMIRANO_VICTOR_09-28.png?h=a30e7339&itok=vkOI4DaX"
@@ -859,8 +860,8 @@
       "slug": "yaroslav-amosov",
       "profileUrl": "https://www.ufc.com/athlete/yaroslav-amosov",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/AMOSOV_YAROSLAV_R_12-13.png?itok=D_Y7w3-g",
-        "https://ufc.com/images/styles/teaser/s3/2025-12/AMOSOV_YAROSLAV_12-13.png?h=a30e7339&itok=O3Nvy_st"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/AMOSOV_YAROSLAV_R_12-05.png?itok=UDldYkvz",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/AMOSOV_YAROSLAV_12-05.png?h=a30e7339&itok=1HxUz5Wd"
       ]
     },
     {
@@ -977,7 +978,7 @@
       "profileUrl": "https://www.ufc.com/athlete/pavel-andrusca",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ANDRUSCA_PAVEL_R_09-05.png?itok=SB8FngIq",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/ANDRUSCA_PAVEL_09-05.png?h=a30e7339&itok=ArsByGHW"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/ANDRUSCA_PAVEL_12-05.png?h=a30e7339&itok=hSyxRWhF"
       ]
     },
     {
@@ -1005,8 +1006,8 @@
     },
     {
       "name": "Chad Anheliger",
-      "slug": "meyson-dzhons-0",
-      "profileUrl": "https://www.ufc.com/athlete/meyson-dzhons-0",
+      "slug": "chad-anheliger",
+      "profileUrl": "https://www.ufc.com/athlete/chad-anheliger",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-03/ANHELIGER_CHAD_R_03-16.png?itok=R6sAEHGY",
         "https://ufc.com/images/styles/teaser/s3/2026-10/ANHELIGER_CHAD_10-17.png?h=a30e7339&itok=-zukSJVb"
@@ -1179,8 +1180,8 @@
     },
     {
       "name": "Hashem Arkhagha",
-      "slug": "manon-firot-1",
-      "profileUrl": "https://www.ufc.com/athlete/manon-firot-1",
+      "slug": "hashem-arkhagha",
+      "profileUrl": "https://www.ufc.com/athlete/hashem-arkhagha",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-09/71768%252Fprofile-galery%252Fprofile-picture%252FARKHAGHA_HASHEM.png?h=a30e7339&itok=_rO_LZpX"
       ]
@@ -1746,8 +1747,8 @@
     },
     {
       "name": "Daniel Barez",
-      "slug": "lyudovit-klayn-1",
-      "profileUrl": "https://www.ufc.com/athlete/lyudovit-klayn-1",
+      "slug": "daniel-barez",
+      "profileUrl": "https://www.ufc.com/athlete/daniel-barez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-07/BAREZ_DANIEL_R_07-22.png?itok=nw5153Yk",
         "https://ufc.com/images/styles/teaser/s3/2026-05/BAREZ_DANIEL_05-16.png?h=a30e7339&itok=av1uHJTY"
@@ -1782,8 +1783,8 @@
     },
     {
       "name": "Shonte Barnes",
-      "slug": "lyudovit-klayn-5",
-      "profileUrl": "https://www.ufc.com/athlete/lyudovit-klayn-5",
+      "slug": "shonte-barnes",
+      "profileUrl": "https://www.ufc.com/athlete/shonte-barnes",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/71818%252Fprofile-galery%252Fprofile-picture%252FBARNES_SHONTE.png?h=a30e7339&itok=n6x0CMVY"
       ]
@@ -1897,8 +1898,8 @@
     },
     {
       "name": "Javid Basharat",
-      "slug": "trevin-dzhayls-4",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-4",
+      "slug": "javid-basharat",
+      "profileUrl": "https://www.ufc.com/athlete/javid-basharat",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/BASHARAT_JAVID_R_02-07.png?itok=oFQQgpxg",
         "https://ufc.com/images/styles/teaser/s3/2026-02/BASHARAT_JAVID_02-07.png?h=a30e7339&itok=UmNKzY0T"
@@ -1959,8 +1960,8 @@
     },
     {
       "name": "Bryan Battle",
-      "slug": "shavkat-rakhmonov-0",
-      "profileUrl": "https://www.ufc.com/athlete/shavkat-rakhmonov-0",
+      "slug": "bryan-battle",
+      "profileUrl": "https://www.ufc.com/athlete/bryan-battle",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-12/BATTLE_BRYAN_R_12-07.png?itok=a6aynAPK",
         "https://ufc.com/images/styles/teaser/s3/2025-08/BATTLE_BRYAN_08-16.png?h=a30e7339&itok=WwOZrrP6"
@@ -2353,16 +2354,16 @@
     },
     {
       "name": "Jonas Bilharinho",
-      "slug": "glover-teysheyra",
-      "profileUrl": "https://www.ufc.com/athlete/glover-teysheyra",
+      "slug": "jonas-bilharinho",
+      "profileUrl": "https://www.ufc.com/athlete/jonas-bilharinho",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-11/68323%252Fprofile-galery%252Fprofile-picture%252FBILHARINHO_JONAS.png?h=a30e7339&itok=6lhPOkx9"
       ]
     },
     {
       "name": "Xie Bin",
-      "slug": "guram-kutateladze-2",
-      "profileUrl": "https://www.ufc.com/athlete/guram-kutateladze-2",
+      "slug": "xie-bin",
+      "profileUrl": "https://www.ufc.com/athlete/xie-bin",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-09/BIN_XIE_R.png?itok=X9_TSoxt",
         "https://ufc.com/images/styles/teaser/s3/2024-09/BIN_XIE_05-18.png?h=a30e7339&itok=3r_OH7Pr"
@@ -2379,8 +2380,8 @@
     },
     {
       "name": "Chris Birchler",
-      "slug": "shon-bredi-0",
-      "profileUrl": "https://www.ufc.com/athlete/shon-bredi-0",
+      "slug": "chris-birchler",
+      "profileUrl": "https://www.ufc.com/athlete/chris-birchler",
       "images": []
     },
     {
@@ -2400,8 +2401,8 @@
     },
     {
       "name": "Caio Bittencourt",
-      "slug": "kori-makkenna-9",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-9",
+      "slug": "caio-bittencourt",
+      "profileUrl": "https://www.ufc.com/athlete/caio-bittencourt",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/71765%252Fprofile-galery%252Ffullbodyright-picture%252FBITTENCOURT_CAIO_R.png?itok=rUFbihaK",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71765%252Fprofile-galery%252Fprofile-picture%252FBITTENCOURT_CAIO.png?h=a30e7339&itok=eWIU2w0N"
@@ -2580,8 +2581,8 @@
     },
     {
       "name": "Mandy Böhm",
-      "slug": "viktoriya-leonardo-0",
-      "profileUrl": "https://www.ufc.com/athlete/viktoriya-leonardo-0",
+      "slug": "mandy-bohm",
+      "profileUrl": "https://www.ufc.com/athlete/mandy-bohm",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-05/BOHM_MANDY_R_05-13.png?itok=OsINzASV",
         "https://ufc.com/images/styles/teaser/s3/2023-05/BOHM_MANDY_05-13.png?h=a30e7339&itok=lm0_wblk"
@@ -2606,21 +2607,21 @@
       ]
     },
     {
-      "name": "Gabriel Bonfim",
-      "slug": "gabriel-bonfim",
-      "profileUrl": "https://www.ufc.com/athlete/gabriel-bonfim",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/BONFIM_GABRIEL_R_06-06.png?itok=xe0dZNv6",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/BONFIM_GABRIEL_06-06.png?h=a30e7339&itok=g2qG413o"
-      ]
-    },
-    {
       "name": "Ismael Bonfim",
       "slug": "ismael-bonfim",
       "profileUrl": "https://www.ufc.com/athlete/ismael-bonfim",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/BONFIM_ISMAEL_R_10-10.png?itok=CK6pmt8t",
         "https://ufc.com/images/styles/teaser/s3/2026-10/BONFIM_ISMAEL_10-10.png?h=a30e7339&itok=aOnI32EK"
+      ]
+    },
+    {
+      "name": "Gabriel Bonfim",
+      "slug": "gabriel-bonfim",
+      "profileUrl": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/BONFIM_GABRIEL_R_06-06.png?itok=xe0dZNv6",
+        "https://ufc.com/images/styles/teaser/s3/2026-06/BONFIM_GABRIEL_06-06.png?h=a30e7339&itok=g2qG413o"
       ]
     },
     {
@@ -2836,8 +2837,8 @@
     },
     {
       "name": "David Branch",
-      "slug": "dave-branch",
-      "profileUrl": "https://www.ufc.com/athlete/dave-branch",
+      "slug": "david-branch",
+      "profileUrl": "https://www.ufc.com/athlete/david-branch",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/ufc-fighter-container/67777/profile-galery/fullbodyright-picture/Dave-Branch_1174_RightFullBodyImage.png?VersionId=h2SdsJyg6YVGu2vRwk0v0gi2gZlvbhQB&itok=x-DXWpL7",
         "https://ufc.com/images/styles/teaser/s3/image/ufc-fighter-container/67777/profile-galery/profile-picture/BRANCH_DAVID.png?VersionId=2zZyZGdXTukE.FhpKn0.NlCUYhtD8xPB&itok=idN7KHY2"
@@ -2872,8 +2873,8 @@
     },
     {
       "name": "Mike Breeden",
-      "slug": "aleks-oliveyra-0",
-      "profileUrl": "https://www.ufc.com/athlete/aleks-oliveyra-0",
+      "slug": "mike-breeden",
+      "profileUrl": "https://www.ufc.com/athlete/mike-breeden",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-08/BREEDEN_MIKE_R_08-12.png?itok=KSrvqQ0c",
         "https://ufc.com/images/styles/teaser/s3/2024-03/BREEDEN_MIKE_10-21.png?h=a30e7339&itok=akIriNKi"
@@ -2893,8 +2894,8 @@
       "slug": "elves-brener",
       "profileUrl": "https://www.ufc.com/athlete/elves-brener",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/BRENNER_ELVES_R_08-03.png?itok=nDoyeDiy",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/BRENER_ELVES_09-26.png?h=a30e7339&itok=x4wovzDJ"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/BRENER_ELVES_R_12-05.png?itok=e3LaoKul",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/BRENER_ELVES_12-05.png?h=a30e7339&itok=8FGg1PwG"
       ]
     },
     {
@@ -2972,8 +2973,8 @@
     },
     {
       "name": "Joanderson Brito",
-      "slug": "kori-makkenna-3",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-3",
+      "slug": "joanderson-brito",
+      "profileUrl": "https://www.ufc.com/athlete/joanderson-brito",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/BRITO_JOANDERSON_R_09-19.png?itok=npTfeyHc",
         "https://ufc.com/images/styles/teaser/s3/2026-09/BRITO_JOANDERSON_09-19.png?h=a30e7339&itok=Wud0_tzM"
@@ -3106,8 +3107,8 @@
     },
     {
       "name": "Cody Brundage",
-      "slug": "dzhonatan-pirs-1",
-      "profileUrl": "https://www.ufc.com/athlete/dzhonatan-pirs-1",
+      "slug": "cody-brundage",
+      "profileUrl": "https://www.ufc.com/athlete/cody-brundage",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/BRUNDAGE_CODY_R_03-07.png?itok=M6HmvqHz",
         "https://ufc.com/images/styles/teaser/s3/2026-05/BRUNDAGE_CODY_05-16.png?h=a30e7339&itok=QOjZN1_x"
@@ -3145,14 +3146,14 @@
       "slug": "robert-bryczek",
       "profileUrl": "https://www.ufc.com/athlete/robert-bryczek",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/BRYCZEK_ROBERT_R_09-26.png?itok=82Vjz925",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/BRYCZEK_ROBERT_09-26.png?h=a30e7339&itok=NPbE5_0p"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/BRYCZEK_ROBERT_R_12-05.png?itok=cOa_9hgd",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/BRYCZEK_ROBERT_12-05.png?h=a30e7339&itok=ZTP-nyYi"
       ]
     },
     {
       "name": "Lukasz Brzeski",
-      "slug": "lukash-brzheski",
-      "profileUrl": "https://www.ufc.com/athlete/lukash-brzheski",
+      "slug": "lukasz-brzeski",
+      "profileUrl": "https://www.ufc.com/athlete/lukasz-brzeski",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/BRZESKI_LUKASZ_R_07-19.png?itok=d5Sga-NF",
         "https://ufc.com/images/styles/teaser/s3/2025-07/BRZESKI_LUKASZ_07-19.png?h=a30e7339&itok=sTnj59CO"
@@ -3184,8 +3185,8 @@
     },
     {
       "name": "Martin Buday",
-      "slug": "mariya-agapova-2",
-      "profileUrl": "https://www.ufc.com/athlete/mariya-agapova-2",
+      "slug": "martin-buday",
+      "profileUrl": "https://www.ufc.com/athlete/martin-buday",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/BUDAY_MARTIN_R_04-05.png?itok=Fz6Es1ZE",
         "https://ufc.com/images/styles/teaser/s3/2025-07/BUDAY_MARTIN_07-26.png?h=a30e7339&itok=e7qSff4K"
@@ -3252,8 +3253,8 @@
     },
     {
       "name": "Joshua Burkman",
-      "slug": "josh-burkman",
-      "profileUrl": "https://www.ufc.com/athlete/josh-burkman",
+      "slug": "joshua-burkman",
+      "profileUrl": "https://www.ufc.com/athlete/joshua-burkman",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/5dd272c7-2424-4d17-8aa1-e7c7b848cd01%252FJosh-Burkman_713_RightFullBodyImage.png?itok=sIZN9iUX",
         "https://ufc.com/images/styles/teaser/s3/2022-03/42617952-287f-40cb-a308-c8dd2e930612%252FJoshBurkman_Headshot.png?h=a6dfc888&itok=N18CGHyZ"
@@ -3261,8 +3262,8 @@
     },
     {
       "name": "Justin Burlinson",
-      "slug": "dzhastin-byorlinson",
-      "profileUrl": "https://www.ufc.com/athlete/dzhastin-byorlinson",
+      "slug": "justin-burlinson",
+      "profileUrl": "https://www.ufc.com/athlete/justin-burlinson",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-11/71850%252Fprofile-galery%252Ffullbodyright-picture%252FBURLINSON_JUSTIN_R.png?itok=kRPtb9hs",
         "https://ufc.com/images/styles/teaser/s3/2021-11/71850%252Fprofile-galery%252Fprofile-picture%252FBURLINSON_JUSTIN.png?h=a30e7339&itok=z_mGiKA1"
@@ -3293,6 +3294,12 @@
       ]
     },
     {
+      "name": "Kevin Burns",
+      "slug": "kevin-burns",
+      "profileUrl": "https://www.ufc.com/athlete/kevin-burns",
+      "images": []
+    },
+    {
       "name": "Gilbert Burns",
       "slug": "gilbert-burns",
       "profileUrl": "https://www.ufc.com/athlete/gilbert-burns",
@@ -3300,12 +3307,6 @@
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/BURNS_GILBERT_R_09-07.png?itok=vAX4JQ3n",
         "https://ufc.com/images/styles/teaser/s3/2026-04/BURNS_GILBERT_04-18.png?h=a30e7339&itok=EeVXGKjd"
       ]
-    },
-    {
-      "name": "Kevin Burns",
-      "slug": "kevin-burns",
-      "profileUrl": "https://www.ufc.com/athlete/kevin-burns",
-      "images": []
     },
     {
       "name": "Nah-Shon Burrell",
@@ -3332,8 +3333,8 @@
     },
     {
       "name": "Dakota Bush",
-      "slug": "gustavo-lopez-1",
-      "profileUrl": "https://www.ufc.com/athlete/gustavo-lopez-1",
+      "slug": "dakota-bush",
+      "profileUrl": "https://www.ufc.com/athlete/dakota-bush",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-04/71756%252Fprofile-galery%252Ffullbodyright-picture%252FBUSH_DAKOTA_R_04-17.png?itok=kH8cpnPt",
         "https://ufc.com/images/styles/teaser/s3/2021-04/71756%252Fprofile-galery%252Fprofile-picture%252FBUSH_DAKOTA_04-17.png?h=a30e7339&itok=Nxrx5M1B"
@@ -3515,8 +3516,8 @@
     },
     {
       "name": "Ricky Camp",
-      "slug": "rikki-kamp",
-      "profileUrl": "https://www.ufc.com/athlete/rikki-kamp",
+      "slug": "ricky-camp",
+      "profileUrl": "https://www.ufc.com/athlete/ricky-camp",
       "images": []
     },
     {
@@ -3639,7 +3640,7 @@
       "profileUrl": "https://www.ufc.com/athlete/jared-cannonier",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/CANNONIER_JARED_R_06-17.png?itok=O3fjkuOC",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/CANNONIER_JARED_07-18.png?h=a30e7339&itok=YOHUf77-"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/CANNONIER_JARED_11-21.png?h=a30e7339&itok=O9g8deAB"
       ]
     },
     {
@@ -3926,7 +3927,7 @@
       "profileUrl": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/CAVALCANTI_JACQUELINE_R_05-16.png?itok=X6YMw5ew",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/CAVALCANTI_JACQUELINE_05-16.png?h=a30e7339&itok=lFWqYNcq"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/CAVALCANTI_JACQUELINE_12-12.png?h=a30e7339&itok=XDwy2h3l"
       ]
     },
     {
@@ -3986,13 +3987,14 @@
       "slug": "vlasto-cepo",
       "profileUrl": "https://www.ufc.com/athlete/vlasto-cepo",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/CEPO_VLASTO_L_08-01.png?itok=SVeLdmXO",
         "https://ufc.com/images/styles/teaser/s3/2026-07/CEPO_VLASTO_08-01.png?h=a30e7339&itok=1_CF_hQN"
       ]
     },
     {
       "name": "Katlyn Cerminara",
-      "slug": "katlyn-chookagian",
-      "profileUrl": "https://www.ufc.com/athlete/katlyn-chookagian",
+      "slug": "katlyn-cerminara",
+      "profileUrl": "https://www.ufc.com/athlete/katlyn-cerminara",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/CERMINARA_KATLYN_R_03-09.png?itok=MJNXKnqH",
         "https://ufc.com/images/styles/teaser/s3/2026-10/CERMINARA_KATLYN_10-17.png?h=a30e7339&itok=SVqR0M2Z"
@@ -4056,21 +4058,21 @@
       ]
     },
     {
-      "name": "Chelsea Chandler",
-      "slug": "chelsea-chandler",
-      "profileUrl": "https://www.ufc.com/athlete/chelsea-chandler",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CHANDLER_CHELSEA_R_10-17.png?itok=MIo3Pef9",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/CHANDLER_CHELSEA_10-17.png?h=a30e7339&itok=AS-HzOpv"
-      ]
-    },
-    {
       "name": "Michael Chandler",
       "slug": "michael-chandler",
       "profileUrl": "https://www.ufc.com/athlete/michael-chandler",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/CHANDLER_MICHAEL_R_06-14.png?itok=cRJpHm4x",
         "https://ufc.com/images/styles/teaser/s3/2026-06/CHANDLER_MICHAEL_06-14.png?h=a30e7339&itok=0mUHfC7V"
+      ]
+    },
+    {
+      "name": "Chelsea Chandler",
+      "slug": "chelsea-chandler",
+      "profileUrl": "https://www.ufc.com/athlete/chelsea-chandler",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CHANDLER_CHELSEA_R_10-17.png?itok=MIo3Pef9",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/CHANDLER_CHELSEA_10-17.png?h=a30e7339&itok=AS-HzOpv"
       ]
     },
     {
@@ -4159,8 +4161,8 @@
     },
     {
       "name": "Fabio Cherant",
-      "slug": "uillyam-nayt-0",
-      "profileUrl": "https://www.ufc.com/athlete/uillyam-nayt-0",
+      "slug": "fabio-cherant",
+      "profileUrl": "https://www.ufc.com/athlete/fabio-cherant",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-08/71484%252Fprofile-galery%252Ffullbodyright-picture%252FCHERANT_FABIO_R_08-21.png?itok=jLBD1SQO",
         "https://ufc.com/images/styles/teaser/s3/2021-08/71484%252Fprofile-galery%252Fprofile-picture%252FCHERANT_FABIO_08-21.png?h=a30e7339&itok=iyu8GJ4W"
@@ -4221,8 +4223,8 @@
     },
     {
       "name": "Seungwoo Choi",
-      "slug": "seung-woo-choi",
-      "profileUrl": "https://www.ufc.com/athlete/seung-woo-choi",
+      "slug": "seungwoo-choi",
+      "profileUrl": "https://www.ufc.com/athlete/seungwoo-choi",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-07/4572b956-dfb6-4259-9ba5-5cf45eb2f6fb%252FCHOI_SEUNGWOO_R_06-11.png?itok=nBpm3wtE",
         "https://ufc.com/images/styles/teaser/s3/2022-06/9eef8088-bab0-49c4-acca-3cc0c3dc968a%252FCHOI_SEUNGWOO_06-11.png?h=a30e7339&itok=ao-1l6qC"
@@ -4270,7 +4272,7 @@
       "profileUrl": "https://www.ufc.com/athlete/levan-chokheli",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/CHOKHELI_LEVAN_R_06-20.png?itok=ASP8_llp",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/CHOKHELI_LEVAN_06-20.png?h=a30e7339&itok=DtXgIg7T"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/CHOKHELI_LEVAN_12-05.png?h=a30e7339&itok=pim1y9dW"
       ]
     },
     {
@@ -4575,12 +4577,12 @@
       "images": []
     },
     {
-      "name": "Roque Conceicao",
+      "name": "Roque Conceição",
       "slug": "roque-conceicao",
       "profileUrl": "https://www.ufc.com/athlete/roque-conceicao",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CONCEICAO_ROQUE_R_10-07.png?itok=U8k0RKL5",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/CONCEICAO_ROQUE.png?h=a30e7339&itok=DH1C-zL7"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/CONCEICAO_ROQUE_12-12.png?h=a30e7339&itok=sNlVUfqp"
       ]
     },
     {
@@ -4750,21 +4752,21 @@
       ]
     },
     {
+      "name": "Reyes Cortez",
+      "slug": "reyes-cortez",
+      "profileUrl": "https://www.ufc.com/athlete/reyes-cortez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-08/CORTEZ_JR_REYES_R.png?itok=lqB8iSPw",
+        "https://ufc.com/images/styles/teaser/s3/2023-08/CORTEZ_JR_REYES.png?h=a30e7339&itok=khBw_g9R"
+      ]
+    },
+    {
       "name": "Tracy Cortez",
       "slug": "tracy-cortez",
       "profileUrl": "https://www.ufc.com/athlete/tracy-cortez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/CORTEZ_TRACY_R_11-15.png?itok=oazFZ7Ma",
         "https://ufc.com/images/styles/teaser/s3/2026-07/CORTEZ_TRACY_07-11.png?h=a30e7339&itok=7M8cPQHm"
-      ]
-    },
-    {
-      "name": "Reyes Cortez",
-      "slug": "mariya-agapova-4",
-      "profileUrl": "https://www.ufc.com/athlete/mariya-agapova-4",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-08/CORTEZ_JR_REYES_R.png?itok=lqB8iSPw",
-        "https://ufc.com/images/styles/teaser/s3/2023-08/CORTEZ_JR_REYES.png?h=a30e7339&itok=khBw_g9R"
       ]
     },
     {
@@ -4795,28 +4797,10 @@
       ]
     },
     {
-      "name": "Paulo Costa",
-      "slug": "paulo-costa",
-      "profileUrl": "https://www.ufc.com/athlete/paulo-costa",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/COSTA_PAULO_R_04-11.png?itok=kBhlfvTy",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/COSTA_PAULO_04-11.png?h=a30e7339&itok=T8qK9YzF"
-      ]
-    },
-    {
       "name": "Davi Costa",
       "slug": "davi-costa",
       "profileUrl": "https://www.ufc.com/athlete/davi-costa",
       "images": []
-    },
-    {
-      "name": "Alessandro Costa",
-      "slug": "alessandro-costa",
-      "profileUrl": "https://www.ufc.com/athlete/alessandro-costa",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/COSTA_ALESSANDRO_R_06-06.png?itok=QGdlFSjx",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/COSTA_ALESSANDRO_07-11.png?h=a30e7339&itok=3jW69nU3"
-      ]
     },
     {
       "name": "Melquizael Costa",
@@ -4825,6 +4809,24 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/COSTA_MELQUIZAEL_R_05-16.png?itok=UWwKtFt_",
         "https://ufc.com/images/styles/teaser/s3/2026-05/COSTA_MELQUIZAEL_05-16.png?h=a30e7339&itok=n7h1RsGN"
+      ]
+    },
+    {
+      "name": "Alessandro Costa",
+      "slug": "alessandro-costa",
+      "profileUrl": "https://www.ufc.com/athlete/alessandro-costa",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/COSTA_ALESSANDRO_R_11-21.png?itok=2ShTtdZj",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/COSTA_ALESSANDRO_11-21.png?h=a30e7339&itok=TEki6R2D"
+      ]
+    },
+    {
+      "name": "Paulo Costa",
+      "slug": "paulo-costa",
+      "profileUrl": "https://www.ufc.com/athlete/paulo-costa",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/COSTA_PAULO_R_04-11.png?itok=kBhlfvTy",
+        "https://ufc.com/images/styles/teaser/s3/2026-04/COSTA_PAULO_04-11.png?h=a30e7339&itok=T8qK9YzF"
       ]
     },
     {
@@ -5097,8 +5099,8 @@
     },
     {
       "name": "Josh Culibao",
-      "slug": "josh-culibao",
-      "profileUrl": "https://www.ufc.com/athlete/josh-culibao",
+      "slug": "joshua-culibao",
+      "profileUrl": "https://www.ufc.com/athlete/joshua-culibao",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/CULIBAO_JOSH_R.png?itok=K8yQKQJ7",
         "https://ufc.com/images/styles/teaser/s3/2024-08/CULIBAO_JOSH_08-17.png?h=a30e7339&itok=EpemdlUa"
@@ -5130,8 +5132,8 @@
     },
     {
       "name": "Hugo Cunha",
-      "slug": "lyudovit-klayn-3",
-      "profileUrl": "https://www.ufc.com/athlete/lyudovit-klayn-3",
+      "slug": "hugo-cunha",
+      "profileUrl": "https://www.ufc.com/athlete/hugo-cunha",
       "images": []
     },
     {
@@ -5154,8 +5156,8 @@
     },
     {
       "name": "Santo Curatolo",
-      "slug": "santo-kuratolo",
-      "profileUrl": "https://www.ufc.com/athlete/santo-kuratolo",
+      "slug": "santo-curatolo",
+      "profileUrl": "https://www.ufc.com/athlete/santo-curatolo",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/71863%252Fprofile-galery%252Ffullbodyright-picture%252FCURATOLO_SANTO_R.png?itok=9oAvYGjn",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71863%252Fprofile-galery%252Fprofile-picture%252FCURATOLO_SANTO.png?h=a30e7339&itok=ddbA3H6f"
@@ -5198,14 +5200,14 @@
       "slug": "ion-cutelaba",
       "profileUrl": "https://www.ufc.com/athlete/ion-cutelaba",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/CUTELABA_ION_R_05-10.png?itok=dpbaTwhv",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/CUTELABA_ION_06-20.png?h=a30e7339&itok=qj4oC2QC"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CUTELABA_ION_R_12-05.png?itok=1d295lcT",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/CUTELABA_ION_12-05.png?h=a30e7339&itok=bdoAd3mr"
       ]
     },
     {
       "name": "Gleidson Cutis",
-      "slug": "andre-evell-0",
-      "profileUrl": "https://www.ufc.com/athlete/andre-evell-0",
+      "slug": "gleidson-cutis",
+      "profileUrl": "https://www.ufc.com/athlete/gleidson-cutis",
       "images": []
     },
     {
@@ -5304,8 +5306,8 @@
     },
     {
       "name": "Leonardo Damiani",
-      "slug": "kori-makkenna-1",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-1",
+      "slug": "leonardo-damiani",
+      "profileUrl": "https://www.ufc.com/athlete/leonardo-damiani",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-08/71776%252Fprofile-galery%252Fprofile-picture%252FDAMIANI_LEONARDO.png?h=a30e7339&itok=t8B8zTCL"
       ]
@@ -5320,8 +5322,8 @@
     },
     {
       "name": "Batgerel Danaa",
-      "slug": "danaa-batgerel",
-      "profileUrl": "https://www.ufc.com/athlete/danaa-batgerel",
+      "slug": "batgerel-danaa",
+      "profileUrl": "https://www.ufc.com/athlete/batgerel-danaa",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-04/BATGERAL_DANAA_R_04-22.png?itok=PWCFox3y",
         "https://ufc.com/images/styles/teaser/s3/2023-04/BATGERAL_DANAA_04-22.png?h=a30e7339&itok=Ty9ZJ3QW"
@@ -5361,6 +5363,14 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/MEDINA_JOSE_R_02-28.png?itok=-_bOUrvI",
         "https://ufc.com/images/styles/teaser/s3/2026-02/MEDINA_JOSE_02-28.png?h=a30e7339&itok=pRM5Nxmt"
+      ]
+    },
+    {
+      "name": "Anvarbek Daniyalbekov",
+      "slug": "anvarbek-daniyalbekov",
+      "profileUrl": "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
+      "images": [
+        "https://ufc.com/images/styles/teaser/s3/2026-12/DANIYALBEKOV_ANVARBEK_12-05.png?h=a30e7339&itok=hMDdAoZw"
       ]
     },
     {
@@ -5440,8 +5450,8 @@
     },
     {
       "name": "Mike Davis",
-      "slug": "maiku-teihisu",
-      "profileUrl": "https://www.ufc.com/athlete/maiku-teihisu",
+      "slug": "mike-davis",
+      "profileUrl": "https://www.ufc.com/athlete/mike-davis",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/DAVIS_MIKE_R_07-25.png?itok=Dt5JpabV",
         "https://ufc.com/images/styles/teaser/s3/2026-07/DAVIS_MIKE_07-25.png?h=a30e7339&itok=W41_bXcT"
@@ -5790,8 +5800,8 @@
     },
     {
       "name": "Vanessa Demopoulos",
-      "slug": "vanessa-demopulos",
-      "profileUrl": "https://www.ufc.com/athlete/vanessa-demopulos",
+      "slug": "vanessa-demopoulos",
+      "profileUrl": "https://www.ufc.com/athlete/vanessa-demopoulos",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/DEMOPOULOS_VANESSA_R_06-14.png?itok=4_wAIhG5",
         "https://ufc.com/images/styles/teaser/s3/2026-09/DEMOPOULOS_VANESSA_09-26.png?h=a30e7339&itok=WDnr2ZeW"
@@ -5897,8 +5907,8 @@
     },
     {
       "name": "Blood Diamond",
-      "slug": "blud-daymond",
-      "profileUrl": "https://www.ufc.com/athlete/blud-daymond",
+      "slug": "mike-diamond",
+      "profileUrl": "https://www.ufc.com/athlete/mike-diamond",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-02/7920521f-35b6-402e-a50f-80bf84816e06%252FDIAMOND_BLOOD_R_02-12.png?itok=xdL2KQoE",
         "https://ufc.com/images/styles/teaser/s3/2022-02/58e3997e-de7f-4831-80b1-107d40a2cd7a%252FDIAMOND_BLOOD_02-12.png?h=a30e7339&itok=HZDnKnyM"
@@ -6045,8 +6055,8 @@
     },
     {
       "name": "AJ Dobson",
-      "slug": "manon-firot-2",
-      "profileUrl": "https://www.ufc.com/athlete/manon-firot-2",
+      "slug": "aj-dobson",
+      "profileUrl": "https://www.ufc.com/athlete/aj-dobson",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-05/30f94739-5850-462f-86ee-83b26074f12e%252FDOBSON_AJ_R_02-12.png?itok=9VkOCD9I",
         "https://ufc.com/images/styles/teaser/s3/2022-02/e0b1d118-e939-4824-b665-df31149b4f46%252FDOBSON_AJ_02-12.png?h=a30e7339&itok=4YYSGdrA"
@@ -6366,8 +6376,8 @@
       "slug": "islam-dulatov",
       "profileUrl": "https://www.ufc.com/athlete/islam-dulatov",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/DULATOV_ISLAM_R_07-19.png?itok=-KhE0UjR",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/DULATOV_ISLAM_07-25.png?h=a30e7339&itok=CG79nK-y"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DULATOV_ISLAM_R_12-05.png?itok=9pYo0XbQ",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/DULATOV_ISLAM_12-05.png?h=a30e7339&itok=BosHs4PS"
       ]
     },
     {
@@ -6404,21 +6414,21 @@
       ]
     },
     {
-      "name": "Christian Leroy Duncan",
-      "slug": "christian-leroy-duncan",
-      "profileUrl": "https://www.ufc.com/athlete/christian-leroy-duncan",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/DUNCAN_CHRISTIAN_LEROY_R_10-10.png?itok=UADdg6GJ",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/DUNCAN_CHRISTIAN_LEROY_10-10.png?h=a30e7339&itok=fFT4mjdB"
-      ]
-    },
-    {
       "name": "Chris Duncan",
       "slug": "chris-duncan",
       "profileUrl": "https://www.ufc.com/athlete/chris-duncan",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/DUNCAN_CHRIS_R_11-14.png?itok=xCifWYf-",
         "https://ufc.com/images/styles/teaser/s3/2026-11/DUNCAN_CHRIS_11-14.png?h=a30e7339&itok=uIj1-wct"
+      ]
+    },
+    {
+      "name": "Christian Leroy Duncan",
+      "slug": "christian-leroy-duncan",
+      "profileUrl": "https://www.ufc.com/athlete/christian-leroy-duncan",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/DUNCAN_CHRISTIAN_LEROY_R_10-10.png?itok=UADdg6GJ",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/DUNCAN_CHRISTIAN_LEROY_10-10.png?h=a30e7339&itok=fFT4mjdB"
       ]
     },
     {
@@ -6441,8 +6451,8 @@
     },
     {
       "name": "Albert Duraev",
-      "slug": "kori-makkenna-8",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-8",
+      "slug": "albert-duraev",
+      "profileUrl": "https://www.ufc.com/athlete/albert-duraev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-03/DURAEV_ALBERT_R_03-25.png?itok=9pDYI4a8",
         "https://ufc.com/images/styles/teaser/s3/2023-07/DURAEV_ALBERT_07-15.png?h=a30e7339&itok=bkri4Jka"
@@ -6524,7 +6534,8 @@
       "slug": "shanelle-dyer",
       "profileUrl": "https://www.ufc.com/athlete/shanelle-dyer",
       "images": [
-        "https://ufc.com/images/styles/teaser/s3/2026-08/DYER_SHANELLE_08-22.png?h=a30e7339&itok=NLWdWCnM"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DYER_SHANELLE_R_12-12.png?itok=tnvqX5Lc",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/DYER_SHANELLE_12-12.png?h=a30e7339&itok=zbb9uOx_"
       ]
     },
     {
@@ -6647,6 +6658,12 @@
       ]
     },
     {
+      "name": "Adli Edwards",
+      "slug": "adli-edwards",
+      "profileUrl": "https://www.ufc.com/athlete/adli-edwards",
+      "images": []
+    },
+    {
       "name": "Leon Edwards",
       "slug": "leon-edwards",
       "profileUrl": "https://www.ufc.com/athlete/leon-edwards",
@@ -6663,12 +6680,6 @@
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/EDWARDS_JOSELYNE_R_04-25.png?itok=KREfh8WK",
         "https://ufc.com/images/styles/teaser/s3/2026-04/EDWARDS_JOSELYNE_04-25.png?h=a30e7339&itok=CsWQyGcB"
       ]
-    },
-    {
-      "name": "Adli Edwards",
-      "slug": "adli-edwards",
-      "profileUrl": "https://www.ufc.com/athlete/adli-edwards",
-      "images": []
     },
     {
       "name": "Tom Egan",
@@ -6764,16 +6775,8 @@
       "slug": "ezra-elliot",
       "profileUrl": "https://www.ufc.com/athlete/ezra-elliot",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/ELLIOT_EZRA_L_07-18.png?itok=R0uEicnm",
         "https://ufc.com/images/styles/teaser/s3/2026-07/ELLIOT_EZRA_07-18.png?h=a30e7339&itok=jSvesMSc"
-      ]
-    },
-    {
-      "name": "Tim Elliott",
-      "slug": "tim-elliott",
-      "profileUrl": "https://www.ufc.com/athlete/tim-elliott",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ELLIOTT_TIM_R_06-03.png?itok=doMCgN2w",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/ELLIOTT_TIM_09-12.png?h=a30e7339&itok=KUPU4cve"
       ]
     },
     {
@@ -6783,6 +6786,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/ELLIOTT_OBAN_R_01-31.png?itok=FoQ2YAU2",
         "https://ufc.com/images/styles/teaser/s3/2026-07/ELLIOTT_OBAN_08-01.png?h=a30e7339&itok=SFHfvN9q"
+      ]
+    },
+    {
+      "name": "Tim Elliott",
+      "slug": "tim-elliott",
+      "profileUrl": "https://www.ufc.com/athlete/tim-elliott",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ELLIOTT_TIM_R_06-03.png?itok=doMCgN2w",
+        "https://ufc.com/images/styles/teaser/s3/2026-09/ELLIOTT_TIM_09-12.png?h=a30e7339&itok=KUPU4cve"
       ]
     },
     {
@@ -6870,8 +6882,8 @@
     },
     {
       "name": "Kolton Englund",
-      "slug": "trevin-dzhayls-7",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-7",
+      "slug": "kolton-englund",
+      "profileUrl": "https://www.ufc.com/athlete/kolton-englund",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/71853%252Fprofile-galery%252Fprofile-picture%252FENGLUND_KOLTON.png?h=a30e7339&itok=Zfb1mxFa"
       ]
@@ -7026,8 +7038,8 @@
     },
     {
       "name": "Achilles Estremadura",
-      "slug": "nassurdin-imavov-0",
-      "profileUrl": "https://www.ufc.com/athlete/nassurdin-imavov-0",
+      "slug": "achilles-estremadura",
+      "profileUrl": "https://www.ufc.com/athlete/achilles-estremadura",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-11/71845%252Fprofile-galery%252Ffullbodyright-picture%252FESTREMADURA_ACHILLES_R.png?itok=oeWNn0NQ",
         "https://ufc.com/images/styles/teaser/s3/2021-11/71845%252Fprofile-galery%252Fprofile-picture%252FESTREMADURA_ACHILLES.png?h=a30e7339&itok=cToSOx4J"
@@ -7134,7 +7146,8 @@
       "slug": "christopher-ewert",
       "profileUrl": "https://www.ufc.com/athlete/christopher-ewert",
       "images": [
-        "https://ufc.com/images/styles/teaser/s3/2025-06/EWERT_CHRIS_06-28.png?h=a30e7339&itok=ehZHQ0dT"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWERT_CHRIS_R_12-12.png?itok=X_J0R1Nn",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/EWERT_CHRIS_12-12.png?h=a30e7339&itok=YeXqyh1R"
       ]
     },
     {
@@ -7142,8 +7155,8 @@
       "slug": "ethyn-ewing",
       "profileUrl": "https://www.ufc.com/athlete/ethyn-ewing",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/EWING_ETHYN_04-04.png?h=a30e7339&itok=q2eUNy1Q"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWING_ETHYN_R_12-12.png?itok=7iZO8NRS",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/EWING_ETHYN_12-12.png?h=a30e7339&itok=X5D8x73E"
       ]
     },
     {
@@ -7228,8 +7241,8 @@
     },
     {
       "name": "Rinat Fakhretdinov",
-      "slug": "lyudovit-klayn-0",
-      "profileUrl": "https://www.ufc.com/athlete/lyudovit-klayn-0",
+      "slug": "rinat-fakhretdinov",
+      "profileUrl": "https://www.ufc.com/athlete/rinat-fakhretdinov",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-09/FAKHRETDINOV_RINAT_R_09-06.png?itok=ghJ34Gdw",
         "https://ufc.com/images/styles/teaser/s3/2025-09/FAKHRETDINOV_RINAT_09-06.png?h=a30e7339&itok=Lbq5tZQt"
@@ -7245,8 +7258,8 @@
     },
     {
       "name": "Pedro Falcao",
-      "slug": "norma-dyumont-viana-2",
-      "profileUrl": "https://www.ufc.com/athlete/norma-dyumont-viana-2",
+      "slug": "pedro-falcao",
+      "profileUrl": "https://www.ufc.com/athlete/pedro-falcao",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/FALCAO_PEDRO_R_04-05.png?itok=s-ofzoch",
         "https://ufc.com/images/styles/teaser/s3/2025-04/FALCAO_PEDRO_04-05.png?h=a30e7339&itok=vjZ5nx54"
@@ -7342,21 +7355,21 @@
       "images": []
     },
     {
-      "name": "Gabriella Fernandes",
-      "slug": "gabriella-fernandes",
-      "profileUrl": "https://www.ufc.com/athlete/gabriella-fernandes",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/FERNANDES_GABRIELLA_R_11-07.png?itok=SrJnjsbQ",
-        "https://ufc.com/images/styles/teaser/s3/2026-11/FERNANDES_GABRIELLA_11-07.png?h=a30e7339&itok=cnaccgMO"
-      ]
-    },
-    {
       "name": "Kauê Fernandes",
       "slug": "kaue-fernandes",
       "profileUrl": "https://www.ufc.com/athlete/kaue-fernandes",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/FERNANDES_KAUE_R_08-15.png?itok=E3A1dPrf",
         "https://ufc.com/images/styles/teaser/s3/2026-08/FERNANDES_KAUE_08-15.png?h=a30e7339&itok=TO3gxRli"
+      ]
+    },
+    {
+      "name": "Gabriella Fernandes",
+      "slug": "gabriella-fernandes",
+      "profileUrl": "https://www.ufc.com/athlete/gabriella-fernandes",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/FERNANDES_GABRIELLA_R_11-07.png?itok=SrJnjsbQ",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/FERNANDES_GABRIELLA_11-07.png?h=a30e7339&itok=cnaccgMO"
       ]
     },
     {
@@ -7386,15 +7399,6 @@
       ]
     },
     {
-      "name": "Diego Ferreira",
-      "slug": "diego-ferreira",
-      "profileUrl": "https://www.ufc.com/athlete/diego-ferreira",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-09/FERREIRA_DIEGO_R_09-13.png?itok=LqfxIOtm",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/FERREIRA_DIEGO_08-08.png?h=a30e7339&itok=rUWJOeg2"
-      ]
-    },
-    {
       "name": "Alexandre Ferreira",
       "slug": "alexandre-ferreira",
       "profileUrl": "https://www.ufc.com/athlete/alexandre-ferreira",
@@ -7413,11 +7417,20 @@
     },
     {
       "name": "Erisson Ferreira",
-      "slug": "filipe-lins-2",
-      "profileUrl": "https://www.ufc.com/athlete/filipe-lins-2",
+      "slug": "erisson-ferreira-da-silva",
+      "profileUrl": "https://www.ufc.com/athlete/erisson-ferreira-da-silva",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-11/71823%252Fprofile-galery%252Ffullbodyright-picture%252FFERREIRA_ERISSON_R.png?itok=7PDDDZCt",
         "https://ufc.com/images/styles/teaser/s3/2021-11/71823%252Fprofile-galery%252Fprofile-picture%252FFERREIRA_ERISSON.png?h=a30e7339&itok=tgRh-5Td"
+      ]
+    },
+    {
+      "name": "Diego Ferreira",
+      "slug": "diego-ferreira",
+      "profileUrl": "https://www.ufc.com/athlete/diego-ferreira",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-09/FERREIRA_DIEGO_R_09-13.png?itok=LqfxIOtm",
+        "https://ufc.com/images/styles/teaser/s3/2026-08/FERREIRA_DIEGO_08-08.png?h=a30e7339&itok=rUWJOeg2"
       ]
     },
     {
@@ -7428,8 +7441,8 @@
     },
     {
       "name": "Timo Feucht",
-      "slug": "shon-loffler-4",
-      "profileUrl": "https://www.ufc.com/athlete/shon-loffler-4",
+      "slug": "timo-feucht",
+      "profileUrl": "https://www.ufc.com/athlete/timo-feucht",
       "images": []
     },
     {
@@ -7455,8 +7468,8 @@
     },
     {
       "name": "Test Fighter2",
-      "slug": "shon-loffler-5",
-      "profileUrl": "https://www.ufc.com/athlete/shon-loffler-5",
+      "slug": "test-fighter2",
+      "profileUrl": "https://www.ufc.com/athlete/test-fighter2",
       "images": []
     },
     {
@@ -7469,21 +7482,21 @@
       ]
     },
     {
-      "name": "Deiveson Figueiredo",
-      "slug": "deiveson-figueiredo",
-      "profileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/FIGUEIREDO_DEIVESON_R_05-30.png?itok=MUeNlZQc",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/FIGUEIREDO_DEIVESON_10-03.png?h=a30e7339&itok=1jcAbQeY"
-      ]
-    },
-    {
       "name": "Francisco Figueiredo",
       "slug": "francisco-figueiredo",
       "profileUrl": "https://www.ufc.com/athlete/francisco-figueiredo",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-07/FIGUEIREDO_FRANCISCO_R_07-17.png?itok=ntagm1Nt",
         "https://ufc.com/images/styles/teaser/s3/2021-07/71736%252Fprofile-galery%252Fprofile-picture%252FFIGUEIREDO_FRANCISCO_07-17.png?h=a30e7339&itok=m6qo6FQG"
+      ]
+    },
+    {
+      "name": "Deiveson Figueiredo",
+      "slug": "deiveson-figueiredo",
+      "profileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/FIGUEIREDO_DEIVESON_R_05-30.png?itok=MUeNlZQc",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/FIGUEIREDO_DEIVESON_10-03.png?h=a30e7339&itok=1jcAbQeY"
       ]
     },
     {
@@ -7500,8 +7513,8 @@
       "slug": "jafel-filho",
       "profileUrl": "https://www.ufc.com/athlete/jafel-filho",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-03/FILHO_JAFEL_R_03-18.png?itok=Kau6Y1dn",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/FILHO_JAFEL_04-25.png?h=a30e7339&itok=MHUY-pB_"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/FILHO_JAFEL_R_12-05.png?itok=BR9sNqg0",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/FILHO_JAFEL_12-05.png?h=a30e7339&itok=bsTl9wlW"
       ]
     },
     {
@@ -7605,8 +7618,8 @@
     },
     {
       "name": "AJ Fletcher",
-      "slug": "kori-makkenna-2",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-2",
+      "slug": "aj-fletcher",
+      "profileUrl": "https://www.ufc.com/athlete/aj-fletcher",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-09/FLETCHER_AJ_R_09-23.png?itok=IBqdW5dF",
         "https://ufc.com/images/styles/teaser/s3/2023-09/FLETCHER_AJ_09-23.png?h=a30e7339&itok=1PgJvDha"
@@ -7941,13 +7954,14 @@
       "slug": "allen-frye-jr",
       "profileUrl": "https://www.ufc.com/athlete/allen-frye-jr",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/FRYE_JR_ALLEN_L_10-10.png?itok=L0ASo_Lj",
         "https://ufc.com/images/styles/teaser/s3/2026-10/FRYE_JR_ALLEN_10-10.png?h=a30e7339&itok=xqMGT2Er"
       ]
     },
     {
       "name": "Anthony Fryklund",
-      "slug": "tony-frycklund",
-      "profileUrl": "https://www.ufc.com/athlete/tony-frycklund",
+      "slug": "anthony-fryklund",
+      "profileUrl": "https://www.ufc.com/athlete/anthony-fryklund",
       "images": []
     },
     {
@@ -8253,8 +8267,8 @@
     },
     {
       "name": "Fernie Garcia",
-      "slug": "liana-dzhodzhua-2",
-      "profileUrl": "https://www.ufc.com/athlete/liana-dzhodzhua-2",
+      "slug": "fernie-garcia",
+      "profileUrl": "https://www.ufc.com/athlete/fernie-garcia",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-05/8a5825a6-9992-4c1b-bd4e-f521b24ae472%252FGARCIA_FERNIE_R_05-07.png?itok=Vm400R-a",
         "https://ufc.com/images/styles/teaser/s3/2022-05/83fe5d63-42c6-41ae-9501-277e4462e240%252FGARCIA_FERNIE_05-07.png?h=a30e7339&itok=a44VkOvO"
@@ -8347,8 +8361,8 @@
     },
     {
       "name": "Manuel Gaxhja",
-      "slug": "manuel-gatzha",
-      "profileUrl": "https://www.ufc.com/athlete/manuel-gatzha",
+      "slug": "manuel-gaxhja",
+      "profileUrl": "https://www.ufc.com/athlete/manuel-gaxhja",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2022-04/16cdc499-e93e-4621-b81b-7b960a96e728%252FGAXHJA_MANUEL.png?h=a30e7339&itok=ArNQ4RKU"
       ]
@@ -8359,7 +8373,7 @@
       "profileUrl": "https://www.ufc.com/athlete/shamil-gaziev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/GAZIEV_SHAMIL_R_08-22.png?itok=v0yWO3fi",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/GAZIEV_SHAMIL_08-22.png?h=a30e7339&itok=ZjwtL16Q"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/GAZIEV_SHAMIL_11-21.png?h=a30e7339&itok=lhfrYEvR"
       ]
     },
     {
@@ -8514,8 +8528,8 @@
     },
     {
       "name": "Alex Gilpin",
-      "slug": "aleks-munoz-0",
-      "profileUrl": "https://www.ufc.com/athlete/aleks-munoz-0",
+      "slug": "alex-gilpin",
+      "profileUrl": "https://www.ufc.com/athlete/alex-gilpin",
       "images": []
     },
     {
@@ -8560,7 +8574,10 @@
       "name": "Ivan Gnizditskiy",
       "slug": "ivan-gnizditskiy",
       "profileUrl": "https://www.ufc.com/athlete/ivan-gnizditskiy",
-      "images": []
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GNIZDITSKIY_IVAN_R_12-05.png?itok=hU7WMFq5",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/GNIZDITSKIY_IVAN_12-05.png?h=a30e7339&itok=bSH82iPX"
+      ]
     },
     {
       "name": "Mark Godbeer",
@@ -8759,8 +8776,8 @@
     },
     {
       "name": "Erick Gonzalez",
-      "slug": "mariya-agapova-1",
-      "profileUrl": "https://www.ufc.com/athlete/mariya-agapova-1",
+      "slug": "erick-gonzalez",
+      "profileUrl": "https://www.ufc.com/athlete/erick-gonzalez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/85095%252Fprofile-galery%252Ffullbodyright-picture%252FGONZALES_ERICK_R_10-16.png?itok=VxjMiQYC",
         "https://ufc.com/images/styles/teaser/s3/2023-02/GONZALES_ERICK_02-25.png?h=a30e7339&itok=1xjV1lPm"
@@ -8837,8 +8854,8 @@
       "slug": "jared-gordon",
       "profileUrl": "https://www.ufc.com/athlete/jared-gordon",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn",
-        "https://ufc.com/images/styles/teaser/s3/2026-11/GORDON_JARED_11-14.png?h=a30e7339&itok=p9lKcXAJ"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GORDON_JARED_R_12-12.png?itok=tkPzvclL",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/GORDON_JARED_12-12.png?h=a30e7339&itok=B1lKTi0z"
       ]
     },
     {
@@ -9052,15 +9069,6 @@
       ]
     },
     {
-      "name": "King Green",
-      "slug": "king-green",
-      "profileUrl": "https://www.ufc.com/athlete/king-green",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/GREEN_KING_R_02-28.png?itok=hQKKOyi0",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/GREEN_KING_10-03.png?h=a30e7339&itok=7bpSow6a"
-      ]
-    },
-    {
       "name": "Desmond Green",
       "slug": "desmond-green",
       "profileUrl": "https://www.ufc.com/athlete/desmond-green",
@@ -9071,11 +9079,20 @@
     },
     {
       "name": "Gabe Green",
-      "slug": "gabriel-green",
-      "profileUrl": "https://www.ufc.com/athlete/gabriel-green",
+      "slug": "gabe-green",
+      "profileUrl": "https://www.ufc.com/athlete/gabe-green",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-05/GREEN_GABE_R_05-13.png?itok=COlub5uY",
         "https://ufc.com/images/styles/teaser/s3/2025-05/GREEN_GABE_05-17.png?h=a30e7339&itok=n2MfusaN"
+      ]
+    },
+    {
+      "name": "King Green",
+      "slug": "king-green",
+      "profileUrl": "https://www.ufc.com/athlete/king-green",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/GREEN_KING_R_02-28.png?itok=hQKKOyi0",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/GREEN_KING_12-12.png?h=a30e7339&itok=Z8MXVI1S"
       ]
     },
     {
@@ -9162,8 +9179,8 @@
     },
     {
       "name": "Max Grishin",
-      "slug": "maxim-grishin",
-      "profileUrl": "https://www.ufc.com/athlete/maxim-grishin",
+      "slug": "max-grishin",
+      "profileUrl": "https://www.ufc.com/athlete/max-grishin",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-06/GRISHIN_MAXIM_R_06-03.png?itok=I4I4LCp2",
         "https://ufc.com/images/styles/teaser/s3/2023-06/GRISHIN_MAXIM_06-03.png?h=a30e7339&itok=TmAjib-f"
@@ -9394,15 +9411,6 @@
       ]
     },
     {
-      "name": "Chris Gutierrez",
-      "slug": "chris-gutierrez",
-      "profileUrl": "https://www.ufc.com/athlete/chris-gutierrez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/GUTIERREZ_CHRIS_R_08-10.png?itok=-omcublE",
-        "https://ufc.com/images/styles/teaser/s3/2025-10/GUTIERREZ_CHRIS_10-04.png?h=a30e7339&itok=ZHdakBEL"
-      ]
-    },
-    {
       "name": "Horacio Gutierrez",
       "slug": "horacio-gutierrez",
       "profileUrl": "https://www.ufc.com/athlete/horacio-gutierrez",
@@ -9418,6 +9426,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-02/GUTIERREZ_MANDO_R.png?itok=1zGvdWis",
         "https://ufc.com/images/styles/teaser/s3/2023-02/GUTIERREZ_MANDO.png?h=a30e7339&itok=UFBBnSuO"
+      ]
+    },
+    {
+      "name": "Chris Gutierrez",
+      "slug": "chris-gutierrez",
+      "profileUrl": "https://www.ufc.com/athlete/chris-gutierrez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/GUTIERREZ_CHRIS_R_08-10.png?itok=-omcublE",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/GUTIERREZ_CHRIS_12-12.png?h=a30e7339&itok=F26pNxtt"
       ]
     },
     {
@@ -9447,14 +9464,14 @@
       "slug": "cody-haddon",
       "profileUrl": "https://www.ufc.com/athlete/cody-haddon",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HADDON_CODY_R_05-30.png?itok=Kqbc3bNY",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/HADDON_CODY_05-30.png?h=a30e7339&itok=7j70MGfa"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HADDON_CODY_R_12-12.png?itok=Th7kWtdq",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/HADDON_CODY_12-12.png?h=a30e7339&itok=iise_0er"
       ]
     },
     {
       "name": "Jake Hadley",
-      "slug": "aleks-oliveyra-1",
-      "profileUrl": "https://www.ufc.com/athlete/aleks-oliveyra-1",
+      "slug": "jake-hadley",
+      "profileUrl": "https://www.ufc.com/athlete/jake-hadley",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-10/11/HADLEY_JAKE_R_05-11.png?itok=fQSe9k5a",
         "https://ufc.com/images/styles/teaser/s3/2024-10/9/HADLEY_JAKE_10-19.png?h=a30e7339&itok=SWMd71Ga"
@@ -9494,15 +9511,6 @@
       ]
     },
     {
-      "name": "Ryan Hall",
-      "slug": "ryan-hall",
-      "profileUrl": "https://www.ufc.com/athlete/ryan-hall",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-07/HALL_RYAN_R_07-10.png?itok=UinDeG3T",
-        "https://ufc.com/images/styles/teaser/s3/2021-07/69177%252Fprofile-galery%252Fprofile-picture%252FHALL_RYAN_07-10.png?h=a30e7339&itok=wL0wM0QJ"
-      ]
-    },
-    {
       "name": "Uriah Hall",
       "slug": "uriah-hall",
       "profileUrl": "https://www.ufc.com/athlete/uriah-hall",
@@ -9516,6 +9524,15 @@
       "slug": "tim-kheyg-0",
       "profileUrl": "https://www.ufc.com/athlete/tim-kheyg-0",
       "images": []
+    },
+    {
+      "name": "Ryan Hall",
+      "slug": "ryan-hall",
+      "profileUrl": "https://www.ufc.com/athlete/ryan-hall",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-07/HALL_RYAN_R_07-10.png?itok=UinDeG3T",
+        "https://ufc.com/images/styles/teaser/s3/2021-07/69177%252Fprofile-galery%252Fprofile-picture%252FHALL_RYAN_07-10.png?h=a30e7339&itok=wL0wM0QJ"
+      ]
     },
     {
       "name": "Dennis Hallman",
@@ -9937,8 +9954,8 @@
     },
     {
       "name": "Benson Henderson",
-      "slug": "ben-henderson",
-      "profileUrl": "https://www.ufc.com/athlete/ben-henderson",
+      "slug": "benson-henderson",
+      "profileUrl": "https://www.ufc.com/athlete/benson-henderson",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/78c624e5-e935-4a1c-93b1-293953562ee4%252FBenson-Henderson_1016_RightFullBodyImage.png?itok=_FaAhrF1",
         "https://ufc.com/images/styles/teaser/s3/2022-03/bfd14b1d-01f8-4f91-8426-d728f721e368%252FBensonHenderson_Headshot.png?h=a6dfc888&itok=vip7B6mQ"
@@ -10015,8 +10032,8 @@
     },
     {
       "name": "Dave Herman",
-      "slug": "darrik-minner-1",
-      "profileUrl": "https://www.ufc.com/athlete/darrik-minner-1",
+      "slug": "dave-herman",
+      "profileUrl": "https://www.ufc.com/athlete/dave-herman",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Dave_Herman/DaveHerman_Headshot.png?VersionId=Z86f7ZUA8Je9oYHwgo6nmYq5X6miXdRj&itok=9s62ZRKZ"
       ]
@@ -10081,21 +10098,21 @@
       "images": []
     },
     {
+      "name": "Carlos Hernandez",
+      "slug": "carlos-hernandez",
+      "profileUrl": "https://www.ufc.com/athlete/carlos-hernandez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/HERNANDEZ_CARLOS_R_05-17.png?itok=FdlE9Fyl",
+        "https://ufc.com/images/styles/teaser/s3/2025-05/HERNANDEZ_CARLOS_05-17.png?h=a30e7339&itok=jCBd1Rw1"
+      ]
+    },
+    {
       "name": "Anthony Hernandez",
       "slug": "anthony-hernandez",
       "profileUrl": "https://www.ufc.com/athlete/anthony-hernandez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/HERNANDEZ_ANTHONY_R_02-21.png?itok=phkVTHVT",
         "https://ufc.com/images/styles/teaser/s3/2026-08/HERNANDEZ_ANTHONY_08-22.png?h=a30e7339&itok=vVp5bHdC"
-      ]
-    },
-    {
-      "name": "Carlos Hernandez",
-      "slug": "lyudovit-klayn-2",
-      "profileUrl": "https://www.ufc.com/athlete/lyudovit-klayn-2",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/HERNANDEZ_CARLOS_R_05-17.png?itok=FdlE9Fyl",
-        "https://ufc.com/images/styles/teaser/s3/2025-05/HERNANDEZ_CARLOS_05-17.png?h=a30e7339&itok=jCBd1Rw1"
       ]
     },
     {
@@ -10196,15 +10213,6 @@
       "images": []
     },
     {
-      "name": "Jamahal Hill",
-      "slug": "jamahal-hill",
-      "profileUrl": "https://www.ufc.com/athlete/jamahal-hill",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/7/HILL_JAMAHAL_R_01-18.png?itok=nDm1CXgh",
-        "https://ufc.com/images/styles/teaser/s3/2025-06/HILL_JAMAHAL_06-21.png?h=a30e7339&itok=tcthVs2k"
-      ]
-    },
-    {
       "name": "Tyler Hill",
       "slug": "tyler-hill",
       "profileUrl": "https://www.ufc.com/athlete/tyler-hill",
@@ -10220,20 +10228,29 @@
       "images": []
     },
     {
-      "name": "Angela Hill",
-      "slug": "angela-hill",
-      "profileUrl": "https://www.ufc.com/athlete/angela-hill",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/HILL_ANGELA_R_08-09.png?itok=QeicJ-E_",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/HILL_ANGELA_05-30.png?h=a30e7339&itok=EpImSgmi"
-      ]
-    },
-    {
       "name": "Kailan Hill",
       "slug": "kailan-hill",
       "profileUrl": "https://www.ufc.com/athlete/kailan-hill",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2022-03/11c6fd9c-5be7-4989-ac5f-6e587d6d7eac%252FHILL_KAILAN.png?h=a30e7339&itok=w-nstE4E"
+      ]
+    },
+    {
+      "name": "Jamahal Hill",
+      "slug": "jamahal-hill",
+      "profileUrl": "https://www.ufc.com/athlete/jamahal-hill",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/7/HILL_JAMAHAL_R_01-18.png?itok=nDm1CXgh",
+        "https://ufc.com/images/styles/teaser/s3/2025-06/HILL_JAMAHAL_06-21.png?h=a30e7339&itok=tcthVs2k"
+      ]
+    },
+    {
+      "name": "Angela Hill",
+      "slug": "angela-hill",
+      "profileUrl": "https://www.ufc.com/athlete/angela-hill",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/HILL_ANGELA_R_08-09.png?itok=QeicJ-E_",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/HILL_ANGELA_12-12.png?h=a30e7339&itok=LPPr14dz"
       ]
     },
     {
@@ -10380,8 +10397,8 @@
     },
     {
       "name": "Joseph Holmes",
-      "slug": "rozherio-bontorin-0",
-      "profileUrl": "https://www.ufc.com/athlete/rozherio-bontorin-0",
+      "slug": "joseph-holmes",
+      "profileUrl": "https://www.ufc.com/athlete/joseph-holmes",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-11/HOLMES_JOSEPH_R_10-29.png?itok=A7RvIa9l",
         "https://ufc.com/images/styles/teaser/s3/2023-05/HOLMES_JOSEPH_05-06.png?h=a30e7339&itok=DoqXhQk7"
@@ -10478,8 +10495,8 @@
     },
     {
       "name": "Lorenzo Hood",
-      "slug": "kerol-rosa-0",
-      "profileUrl": "https://www.ufc.com/athlete/kerol-rosa-0",
+      "slug": "lorenzo-hood",
+      "profileUrl": "https://www.ufc.com/athlete/lorenzo-hood",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/68599%252Fprofile-galery%252Fprofile-picture%252FHOOD_LORENZO.png?h=a30e7339&itok=UEHTWyYR"
       ]
@@ -10490,7 +10507,7 @@
       "profileUrl": "https://www.ufc.com/athlete/dan-hooker",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/HOOKER_DAN_R_11-22.png?itok=fUTv78e7",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/HOOKER_DAN_09-05.png?h=a30e7339&itok=YJJ-RXVJ"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/HOOKER_DAN_11-21.png?h=a30e7339&itok=e6sLLlH9"
       ]
     },
     {
@@ -10499,7 +10516,7 @@
       "profileUrl": "https://www.ufc.com/athlete/chase-hooper",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/HOOPER_CHASE_R_04-12.png?itok=R7TGDej0",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/HOOPER_CHASE_07-18.png?h=a30e7339&itok=47sjfHmh"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/HOOPER_CHASE_12-12.png?h=a30e7339&itok=jYHxBUhQ"
       ]
     },
     {
@@ -10540,8 +10557,8 @@
       "slug": "kyoji-horiguchi",
       "profileUrl": "https://www.ufc.com/athlete/kyoji-horiguchi",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/HORIGUCHI_KYOJI_R_11-22.png?itok=qRrP_oHZ",
-        "https://ufc.com/images/styles/teaser/s3/2025-11/HORIGUCHI_KYOJI_11-22.png?h=a30e7339&itok=L_pCdcJw"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/HORIGUCHI_KYOJI_R_06-20.png?itok=6wjdLhu_",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/HORIGUCHI_KYOJI_11-21.png?h=a30e7339&itok=nlkh9lkZ"
       ]
     },
     {
@@ -10607,8 +10624,8 @@
     },
     {
       "name": "Harold Howard",
-      "slug": "mett-khorvich-0",
-      "profileUrl": "https://www.ufc.com/athlete/mett-khorvich-0",
+      "slug": "harold-howard",
+      "profileUrl": "https://www.ufc.com/athlete/harold-howard",
       "images": []
     },
     {
@@ -10687,8 +10704,8 @@
     },
     {
       "name": "Sam Hughes",
-      "slug": "samu-hiyusu",
-      "profileUrl": "https://www.ufc.com/athlete/samu-hiyusu",
+      "slug": "sam-hughes",
+      "profileUrl": "https://www.ufc.com/athlete/sam-hughes",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/HUGHES_SAM_R_03-14.png?itok=n5t30nvL",
         "https://ufc.com/images/styles/teaser/s3/2026-03/HUGHES_SAM_03-14.png?h=a30e7339&itok=8TytU7ze"
@@ -10750,7 +10767,7 @@
       "profileUrl": "https://www.ufc.com/athlete/abdul-hussein",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/HUSSEIN_ABDUL_R_07-25.png?itok=0_Xa-0Bf",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/HUSSEIN_ABDUL_07-25.png?h=a30e7339&itok=-02mWqRM"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/HUSSEIN_ABDUL_12-05.png?h=a30e7339&itok=FlMBAGmT"
       ]
     },
     {
@@ -11172,8 +11189,8 @@
     },
     {
       "name": "Brandon Jenkins",
-      "slug": "sem-khyuz-2",
-      "profileUrl": "https://www.ufc.com/athlete/sem-khyuz-2",
+      "slug": "brandon-jenkins",
+      "profileUrl": "https://www.ufc.com/athlete/brandon-jenkins",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/84837%252Fprofile-galery%252Ffullbodyright-picture%252FJENKINS_BRANDON_R_09-18.png?itok=EkMBcU6i",
         "https://ufc.com/images/styles/teaser/s3/2021-09/84837%252Fprofile-galery%252Fprofile-picture%252FJENKINS_BRANDON_09-18.png?h=a30e7339&itok=1ULL7c8q"
@@ -11412,15 +11429,6 @@
       ]
     },
     {
-      "name": "Charles Johnson",
-      "slug": "charles-johnson",
-      "profileUrl": "https://www.ufc.com/athlete/charles-johnson",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/JOHNSON_CHARLES_08-15.png?h=a30e7339&itok=dkiY380l"
-      ]
-    },
-    {
       "name": "Jose Johnson",
       "slug": "jose-johnson",
       "profileUrl": "https://www.ufc.com/athlete/jose-johnson",
@@ -11462,6 +11470,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/JOHNSON_DONTE_L_08-26.png?itok=nYvP7EAT",
         "https://ufc.com/images/styles/teaser/s3/2026-11/JOHNSON_DONTE_11-14.png?h=a30e7339&itok=w639zh98"
+      ]
+    },
+    {
+      "name": "Charles Johnson",
+      "slug": "charles-johnson",
+      "profileUrl": "https://www.ufc.com/athlete/charles-johnson",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/JOHNSON_CHARLES_R_12-12.png?itok=g_RUmUBI",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/JOHNSON_CHARLES_12-12.png?h=a30e7339&itok=em2fptQ3"
       ]
     },
     {
@@ -11528,8 +11545,8 @@
     },
     {
       "name": "Justin Jones",
-      "slug": "dzhastin-dzhaynes-0",
-      "profileUrl": "https://www.ufc.com/athlete/dzhastin-dzhaynes-0",
+      "slug": "justin-jones",
+      "profileUrl": "https://www.ufc.com/athlete/justin-jones",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/193c94e1-61db-4242-bba9-5625d01ef4f9%252FJustin-Jones_631433_RightFullBodyImage.png?itok=9wH69oEX",
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Justin_Jones/JustinJones_Headshot.png?itok=nxbmnZ0d"
@@ -11712,8 +11729,8 @@
     },
     {
       "name": "Da Woon Jung",
-      "slug": "da-un-jung",
-      "profileUrl": "https://www.ufc.com/athlete/da-un-jung",
+      "slug": "da-woon-jung",
+      "profileUrl": "https://www.ufc.com/athlete/da-woon-jung",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-09/JUNG_DA_WOON_R_09-28.png?itok=JmN8j0HK",
         "https://ufc.com/images/styles/teaser/s3/2024-09/JUNG_DA_WOON_09-28.png?h=a30e7339&itok=-TCD25Z8"
@@ -11751,8 +11768,8 @@
     },
     {
       "name": "Oron Kahlon",
-      "slug": "trevin-dzhayls-1",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-1",
+      "slug": "oron-kahlon",
+      "profileUrl": "https://www.ufc.com/athlete/oron-kahlon",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/71641%252Fprofile-galery%252Fprofile-picture%252FKAHLON_ORON.png?h=a30e7339&itok=TxZ5m-De"
       ]
@@ -11802,8 +11819,8 @@
     },
     {
       "name": "Kai Kamaka III",
-      "slug": "kai-kamaka",
-      "profileUrl": "https://www.ufc.com/athlete/kai-kamaka",
+      "slug": "kai-kamaka-iii",
+      "profileUrl": "https://www.ufc.com/athlete/kai-kamaka-iii",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/KAMAKA_KAI_R_10-10.png?itok=76iakX5J",
         "https://ufc.com/images/styles/teaser/s3/2026-10/KAMAKA_KAI_10-10.png?h=a30e7339&itok=Bw3XQL2J"
@@ -12140,8 +12157,8 @@
     },
     {
       "name": "Maimaitituoheti Keremuaili",
-      "slug": "guram-kutateladze-0",
-      "profileUrl": "https://www.ufc.com/athlete/guram-kutateladze-0",
+      "slug": "maimaitituoheti-keremuaili",
+      "profileUrl": "https://www.ufc.com/athlete/maimaitituoheti-keremuaili",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2022-06/b9ff8ff3-4cf7-4e95-8b54-50e4e7872ce0%252FMAIMAITITUOHETI_RTU.png?h=a30e7339&itok=WMkOxlHp"
       ]
@@ -12189,8 +12206,8 @@
     },
     {
       "name": "Aliaskhab Khizriev",
-      "slug": "khorkhe-gonzalez-0",
-      "profileUrl": "https://www.ufc.com/athlete/khorkhe-gonzalez-0",
+      "slug": "aliaskhab-khizriev",
+      "profileUrl": "https://www.ufc.com/athlete/aliaskhab-khizriev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-04/KHIZRIEV_ALIASKHAB_R_02-03.png?itok=hPuww8b5",
         "https://ufc.com/images/styles/teaser/s3/2024-02/KHIZRIEV_ALIASKHAB_02-03.png?h=a30e7339&itok=_4rYScne"
@@ -12299,8 +12316,8 @@
     },
     {
       "name": "Dong Hyun Kim",
-      "slug": "dong-hyun-kim-0",
-      "profileUrl": "https://www.ufc.com/athlete/dong-hyun-kim-0",
+      "slug": "dong-hyun-kim",
+      "profileUrl": "https://www.ufc.com/athlete/dong-hyun-kim",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/ufc-fighter-container/67847/profile-galery/fullbodyright-picture/Dong-Hyun-Kim_904_RightFullBodyImage.png?VersionId=7ZCi7cYw9T7k6RPLHqi_yjmCIimxrZAz&itok=IOAxiyNZ",
         "https://ufc.com/images/styles/teaser/s3/image/ufc-fighter-container/67847/profile-galery/profile-picture/DongHyunKim_Headshot.png?VersionId=gyBIQvx12.Nye0.DL8r7oZHzke6jI.wt&itok=vdnaruFj"
@@ -12411,8 +12428,8 @@
     },
     {
       "name": "Ludovít Klein",
-      "slug": "rutohito-kurain",
-      "profileUrl": "https://www.ufc.com/athlete/rutohito-kurain",
+      "slug": "ludovit-klein",
+      "profileUrl": "https://www.ufc.com/athlete/ludovit-klein",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/KLEIN_LUDOVIT_R_05-31.png?itok=HLCnWdgO",
         "https://ufc.com/images/styles/teaser/s3/2026-07/KLEIN_LUDOVIT_08-01.png?h=a30e7339&itok=uBj9ss2n"
@@ -12550,8 +12567,8 @@
       "slug": "roman-kopylov",
       "profileUrl": "https://www.ufc.com/athlete/roman-kopylov",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/KOPYLOV_ROMAN_R_10-03.png?itok=0_R5F4T1",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/KOPYLOV_ROMAN_10-03.png?h=a30e7339&itok=UfzQ97pE"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/KOPYLOV_ROMAN_R_12-05.png?itok=-btLr5Hf",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/KOPYLOV_ROMAN_12-05.png?h=a30e7339&itok=XDKyS6Vu"
       ]
     },
     {
@@ -12757,8 +12774,8 @@
     },
     {
       "name": "Ramazan Kuramagomedov",
-      "slug": "kayl-prepolec-0",
-      "profileUrl": "https://www.ufc.com/athlete/kayl-prepolec-0",
+      "slug": "ramazan-kuramagomedov",
+      "profileUrl": "https://www.ufc.com/athlete/ramazan-kuramagomedov",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-02/71524%252Fprofile-galery%252Ffullbodyright-picture%252FKURAMAGOMEDOV_RAMAZAN_R_02-27.png?itok=meA0cKLt",
         "https://ufc.com/images/styles/teaser/s3/2021-02/71524%252Fprofile-galery%252Fprofile-picture%252FKURAMAGOMEDOV_RAMAZAN_02-27.png?h=a30e7339&itok=ghp20Ps_"
@@ -12804,6 +12821,7 @@
       "slug": "preston-la-grange",
       "profileUrl": "https://www.ufc.com/athlete/preston-la-grange",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/LA_GRANGE_PRESTON_L.png?itok=Nju-XCtm",
         "https://ufc.com/images/styles/teaser/s3/2026-10/LA_GRANGE_PRESTON.png?h=a30e7339&itok=3A3_asJq"
       ]
     },
@@ -12869,8 +12887,8 @@
     },
     {
       "name": "Yohan Lainesse",
-      "slug": "nassurdin-imavov-1",
-      "profileUrl": "https://www.ufc.com/athlete/nassurdin-imavov-1",
+      "slug": "yohan-lainesse",
+      "profileUrl": "https://www.ufc.com/athlete/yohan-lainesse",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-01/LAINESSE_YOHAN_R_01-20.png?itok=eV2go_HR",
         "https://ufc.com/images/styles/teaser/s3/2024-01/LAINESSE_YOHAN_01-20.png?h=a30e7339&itok=0Jy_unAW"
@@ -13436,8 +13454,8 @@
       "slug": "matthieu-letho-duclos",
       "profileUrl": "https://www.ufc.com/athlete/matthieu-letho-duclos",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/DUCLOS_MATTHIEU_L_09-05.png?itok=i3eeGT2N",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/DUCLOS_MATTHIEU_09-05.png?h=a30e7339&itok=xPSL5Hep"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LETHO-DUCLOS_MATTHIEU_R_12-05.png?itok=FWIQHOXS",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/LETHO-DUCLOS_MATTHIEU_12-05.png?h=a30e7339&itok=gm4njXbr"
       ]
     },
     {
@@ -13513,8 +13531,8 @@
     },
     {
       "name": "Brandon Lewis",
-      "slug": "brendon-lyuis",
-      "profileUrl": "https://www.ufc.com/athlete/brendon-lyuis",
+      "slug": "brandon-lewis",
+      "profileUrl": "https://www.ufc.com/athlete/brandon-lewis",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-02/LEWIS_BRANDON_R.png?itok=x8p-96Uw",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71786%252Fprofile-galery%252Fprofile-picture%252FLEWIS_BRANDON.png?h=a30e7339&itok=UxupGpst"
@@ -13551,8 +13569,8 @@
     },
     {
       "name": "Chuck Liddell",
-      "slug": "chak-liddell",
-      "profileUrl": "https://www.ufc.com/athlete/chak-liddell",
+      "slug": "chuck-liddell",
+      "profileUrl": "https://www.ufc.com/athlete/chuck-liddell",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Chuck_Lidell/Chuck_Lidell_500x325.png?VersionId=nLqsY0sVMPznXed6UxuG73n0A4mEkcku&itok=CjzjBLWH"
       ]
@@ -13669,8 +13687,8 @@
     },
     {
       "name": "Philipe Lins",
-      "slug": "fuirihe-rinsu",
-      "profileUrl": "https://www.ufc.com/athlete/fuirihe-rinsu",
+      "slug": "philipe-lins",
+      "profileUrl": "https://www.ufc.com/athlete/philipe-lins",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-09/LINS_PHILIPE_R_10-01.png?itok=E6c6MVhF",
         "https://ufc.com/images/styles/teaser/s3/2022-09/LINS_PHILIPE_10-01.png?h=a30e7339&itok=2pLCN9dq"
@@ -13812,8 +13830,8 @@
     },
     {
       "name": "Xiao Long",
-      "slug": "shiyao-ron",
-      "profileUrl": "https://www.ufc.com/athlete/shiyao-ron",
+      "slug": "xiao-long",
+      "profileUrl": "https://www.ufc.com/athlete/xiao-long",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/LONG_XIAO_R_03-07.png?itok=dZFjKz_9",
         "https://ufc.com/images/styles/teaser/s3/2026-08/LONG_XIAO_08-29.png?h=a30e7339&itok=lWPflif1"
@@ -13830,8 +13848,8 @@
     },
     {
       "name": "Ange Loosa",
-      "slug": "loren-myuller-0",
-      "profileUrl": "https://www.ufc.com/athlete/loren-myuller-0",
+      "slug": "ange-loosa",
+      "profileUrl": "https://www.ufc.com/athlete/ange-loosa",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/LOOSA_ANGE_R_06-14.png?itok=XJ0KibLN",
         "https://ufc.com/images/styles/teaser/s3/2025-06/LOOSA_ANGE_06-14.png?h=a30e7339&itok=Z07xoq_b"
@@ -13847,21 +13865,21 @@
       ]
     },
     {
-      "name": "Diego Lopes",
-      "slug": "diego-lopes",
-      "profileUrl": "https://www.ufc.com/athlete/diego-lopes",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/LOPES_DIEGO_06-14.png?h=a30e7339&itok=iSYFuRU6"
-      ]
-    },
-    {
       "name": "Bruno Lopes",
       "slug": "bruno-lopes",
       "profileUrl": "https://www.ufc.com/athlete/bruno-lopes",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/LOPES_BRUNO_R_08-08.png?itok=xz3ohYzl",
         "https://ufc.com/images/styles/teaser/s3/2026-08/LOPES_BRUNO_08-08.png?h=a30e7339&itok=R1xpKuf-"
+      ]
+    },
+    {
+      "name": "Diego Lopes",
+      "slug": "diego-lopes",
+      "profileUrl": "https://www.ufc.com/athlete/diego-lopes",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LOPES_DIEGO_R_12-12.png?itok=gUVbOryK",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/LOPES_DIEGO_12-12.png?h=a30e7339&itok=tU77Vpn6"
       ]
     },
     {
@@ -13918,14 +13936,14 @@
       "slug": "alik-lorenz",
       "profileUrl": "https://www.ufc.com/athlete/alik-lorenz",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/LORENZ_ALIK_R_08-26.png?itok=tzh6zoFT",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/LORENZ_ALIK_08-18.png?h=a30e7339&itok=MDvhal-G"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/LORENZ_ALIK_R_11-21.png?itok=boeifljZ",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/LORENZ_ALIK_11-21.png?h=a30e7339&itok=fSZnSBwS"
       ]
     },
     {
       "name": "Brendan Loughnane",
-      "slug": "brendon-shaub-0",
-      "profileUrl": "https://www.ufc.com/athlete/brendon-shaub-0",
+      "slug": "brendan-loughnane",
+      "profileUrl": "https://www.ufc.com/athlete/brendan-loughnane",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/39032b8e-02a4-438f-aae7-014e734676aa%252FLOUGHNANE_BRENDAN_R.png?itok=J11rf567",
         "https://ufc.com/images/styles/teaser/s3/2022-03/b72dbd49-90fc-4110-a31e-7582e628daaa%252FLOUGHNANE_BRENDAN.png?h=a30e7339&itok=ixnlEx_f"
@@ -14021,8 +14039,8 @@
     },
     {
       "name": "Qiu Lun",
-      "slug": "filipe-lins-1",
-      "profileUrl": "https://www.ufc.com/athlete/filipe-lins-1",
+      "slug": "qiu-lun",
+      "profileUrl": "https://www.ufc.com/athlete/qiu-lun",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2022-06/36e4aabc-0893-401e-a635-ddc18d8d1ac4%252FLUN_QIU_RTU.png?h=a30e7339&itok=GoHxuol-"
       ]
@@ -14032,8 +14050,8 @@
       "slug": "santiago-luna",
       "profileUrl": "https://www.ufc.com/athlete/santiago-luna",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/LUNA_SANTIAGO_R_06-06.png?itok=7JsNf2Fo",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/LUNA_SANTIAGO_06-06.png?h=a30e7339&itok=22W1t5C0"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/LUNA_SANTIAGO_R_11-21.png?itok=IEAXCf8Q",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/LUNA_SANTIAGO_11-21.png?h=a30e7339&itok=goTywQL-"
       ]
     },
     {
@@ -14150,8 +14168,8 @@
     },
     {
       "name": "Veronica Hardy",
-      "slug": "veronica-macedo",
-      "profileUrl": "https://www.ufc.com/athlete/veronica-macedo",
+      "slug": "veronica-hardy",
+      "profileUrl": "https://www.ufc.com/athlete/veronica-hardy",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-11/HARDY_VERONICA_R_05-11.png?itok=3yLDRYj4",
         "https://ufc.com/images/styles/teaser/s3/2025-10/HARDY_VERONICA_10-04.png?h=a30e7339&itok=VbYtnA8M"
@@ -14181,7 +14199,7 @@
       "profileUrl": "https://www.ufc.com/athlete/ian-machado-garry",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/MACHADO_GARRY_IAN_R_08-15.png?itok=7O_VRTQ7",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/MACHADO_GARRY_IAN_08-15.png?h=a30e7339&itok=mK82s4tC"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/MACHADO_GARRY_IAN_12-05.png?h=a30e7339&itok=IbSNU-y5"
       ]
     },
     {
@@ -14331,6 +14349,15 @@
       ]
     },
     {
+      "name": "Murtazali Magomedov",
+      "slug": "murtazali-magomedov",
+      "profileUrl": "https://www.ufc.com/athlete/murtazali-magomedov",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MAGOMEDOV_MURTAZALI_R_11-07.png?itok=rMAR7WQX",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/MAGOMEDOV_MURTAZALI_11-07.png?h=a30e7339&itok=6atN1DD7"
+      ]
+    },
+    {
       "name": "Abus Magomedov",
       "slug": "abus-magomedov",
       "profileUrl": "https://www.ufc.com/athlete/abus-magomedov",
@@ -14346,15 +14373,6 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/MAGOMEDOV_SHARA_R_06-22.png?itok=7FqoiXhr",
         "https://ufc.com/images/styles/teaser/s3/2026-06/MAGOMEDOV_SHARA_06-27.png?h=a30e7339&itok=XAGi6oW0"
-      ]
-    },
-    {
-      "name": "Murtazali Magomedov",
-      "slug": "murtazali-magomedov",
-      "profileUrl": "https://www.ufc.com/athlete/murtazali-magomedov",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MAGOMEDOV_MURTAZALI_R_11-07.png?itok=rMAR7WQX",
-        "https://ufc.com/images/styles/teaser/s3/2026-11/MAGOMEDOV_MURTAZALI_11-07.png?h=a30e7339&itok=6atN1DD7"
       ]
     },
     {
@@ -14376,8 +14394,8 @@
     },
     {
       "name": "Maheshate",
-      "slug": "filipe-lins-3",
-      "profileUrl": "https://www.ufc.com/athlete/filipe-lins-3",
+      "slug": "hayisaer-maheshate",
+      "profileUrl": "https://www.ufc.com/athlete/hayisaer-maheshate",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-04/MAHESHATE_R_04-27.png?itok=ZusS7KFB",
         "https://ufc.com/images/styles/teaser/s3/2026-08/MAHESHATE_08-28.png?h=a30e7339&itok=riPRgOU4"
@@ -14465,8 +14483,8 @@
     },
     {
       "name": "Bilyal Makhov",
-      "slug": "bill-aldzheo",
-      "profileUrl": "https://www.ufc.com/athlete/bill-aldzheo",
+      "slug": "bilyal-makhov",
+      "profileUrl": "https://www.ufc.com/athlete/bilyal-makhov",
       "images": []
     },
     {
@@ -14868,15 +14886,6 @@
       "images": []
     },
     {
-      "name": "David Martinez",
-      "slug": "david-martinez",
-      "profileUrl": "https://www.ufc.com/athlete/david-martinez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/MARTINEZ_DAVID_R_02-28.png?itok=EN_S96XC",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/MARTINEZ_DAVID_09-12.png?h=a30e7339&itok=I7jv2gxi"
-      ]
-    },
-    {
       "name": "Melissa Martinez",
       "slug": "melissa-martinez",
       "profileUrl": "https://www.ufc.com/athlete/melissa-martinez",
@@ -14887,8 +14896,8 @@
     },
     {
       "name": "Mana Martinez",
-      "slug": "uillyam-nayt-1",
-      "profileUrl": "https://www.ufc.com/athlete/uillyam-nayt-1",
+      "slug": "mana-martinez",
+      "profileUrl": "https://www.ufc.com/athlete/mana-martinez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-02/a49fe2af-db14-4137-8622-e3bf20350069%252FMARTINEZ_MANA_R_08-28.png?itok=tt9Z1z47",
         "https://ufc.com/images/styles/teaser/s3/2023-03/MARTINEZ_MANA_03-05.png?h=a30e7339&itok=WdnF4oJC"
@@ -14896,8 +14905,8 @@
     },
     {
       "name": "Victor Martinez",
-      "slug": "dzhonatan-pirs-2",
-      "profileUrl": "https://www.ufc.com/athlete/dzhonatan-pirs-2",
+      "slug": "victor-martinez",
+      "profileUrl": "https://www.ufc.com/athlete/victor-martinez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/MARTINEZ_VICTOR_R_05-28.png?itok=Oj-yQ98F",
         "https://ufc.com/images/styles/teaser/s3/2026-05/MARTINEZ_VICTOR_05-28.png?h=a30e7339&itok=8iQWU1vj"
@@ -14910,6 +14919,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-06/69657%252Fprofile-galery%252Ffullbodyright-picture%252FMARTINEZ_ROQUE_R_06-19.png?itok=8EUoA7nS",
         "https://ufc.com/images/styles/teaser/s3/2021-06/69657%252Fprofile-galery%252Fprofile-picture%252FMARTINEZ_ROQUE_06_19.png?h=a30e7339&itok=TNUG8IFp"
+      ]
+    },
+    {
+      "name": "David Martinez",
+      "slug": "david-martinez",
+      "profileUrl": "https://www.ufc.com/athlete/david-martinez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/MARTINEZ_DAVID_R_02-28.png?itok=EN_S96XC",
+        "https://ufc.com/images/styles/teaser/s3/2026-09/MARTINEZ_DAVID_09-12.png?h=a30e7339&itok=I7jv2gxi"
       ]
     },
     {
@@ -15029,7 +15047,7 @@
       "profileUrl": "https://www.ufc.com/athlete/jake-matthews",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-05/MATTHEWS_JAKE_R_06-01.png?itok=_K1MOhA8",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/MATTHEWS_JAKE_05-30.png?h=a30e7339&itok=DWQ5Ofea"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/MATTHEWS_JAKE_11-21.png?h=a30e7339&itok=pNb_d60Q"
       ]
     },
     {
@@ -15292,8 +15310,8 @@
     },
     {
       "name": "Cory McKenna",
-      "slug": "kori-matsukenna",
-      "profileUrl": "https://www.ufc.com/athlete/kori-matsukenna",
+      "slug": "cory-mckenna",
+      "profileUrl": "https://www.ufc.com/athlete/cory-mckenna",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-10/1/MCKENNA_CORY_R_10-12.png?itok=qpZPpgci",
         "https://ufc.com/images/styles/teaser/s3/2024-10/1/MCKENNA_CORY_10-12.png?h=a30e7339&itok=Q5Uudy9a"
@@ -15712,15 +15730,6 @@
       "images": []
     },
     {
-      "name": "Trent Miller",
-      "slug": "trent-miller",
-      "profileUrl": "https://www.ufc.com/athlete/trent-miller",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/MILLER_TRENT_R_08-18.png?itok=-1rx8J1B",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/MILLER_TRENT_08-18.png?h=a30e7339&itok=V8zxd5Jw"
-      ]
-    },
-    {
       "name": "Ty Miller",
       "slug": "ty-miller",
       "profileUrl": "https://www.ufc.com/athlete/ty-miller",
@@ -15754,6 +15763,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-04/MILLER_JIM_R_04-13.png?itok=3hBfq9z9",
         "https://ufc.com/images/styles/teaser/s3/2026-11/MILLER_JIM_11-14.png?h=a30e7339&itok=9lL5h1mx"
+      ]
+    },
+    {
+      "name": "Trent Miller",
+      "slug": "trent-miller",
+      "profileUrl": "https://www.ufc.com/athlete/trent-miller",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/MILLER_TRENT_R_08-18.png?itok=-1rx8J1B",
+        "https://ufc.com/images/styles/teaser/s3/2026-08/MILLER_TRENT_08-18.png?h=a30e7339&itok=V8zxd5Jw"
       ]
     },
     {
@@ -15802,8 +15820,8 @@
     },
     {
       "name": "Zhang Mingyang",
-      "slug": "guram-kutateladze-1",
-      "profileUrl": "https://www.ufc.com/athlete/guram-kutateladze-1",
+      "slug": "zhang-mingyang",
+      "profileUrl": "https://www.ufc.com/athlete/zhang-mingyang",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/MINGYANG_ZHANG_R_08-23.png?itok=QTDwllKn",
         "https://ufc.com/images/styles/teaser/s3/2026-05/MINGYANG_ZHANG_05-30.png?h=a30e7339&itok=z4JgHA33"
@@ -15934,21 +15952,30 @@
       "images": []
     },
     {
-      "name": "Bryce Mitchell",
-      "slug": "bryce-mitchell",
-      "profileUrl": "https://www.ufc.com/athlete/bryce-mitchell",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/MITCHELL_BRYCE_R_12-16.png?itok=CnBQfQQb",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/MITCHELL_BRYCE_06-06.png?h=a30e7339&itok=UHa7OkVl"
-      ]
-    },
-    {
       "name": "Terrence Mitchell",
       "slug": "terrence-mitchell",
       "profileUrl": "https://www.ufc.com/athlete/terrence-mitchell",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-09/MITCHELL_TERRENCE_R_09-16.png?itok=XDlaSU6h",
         "https://ufc.com/images/styles/teaser/s3/2023-07/MITCHELL_TERRENCE_07-08.png?h=a30e7339&itok=8Vb-EFHR"
+      ]
+    },
+    {
+      "name": "John Mitchell",
+      "slug": "john-mitchell",
+      "profileUrl": "https://www.ufc.com/athlete/john-mitchell",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MITCHELL_JOHN_R_11-21.png?itok=n39eRPif",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/MITCHELL_JOHN_11-21.png?h=a30e7339&itok=x78ie7jV"
+      ]
+    },
+    {
+      "name": "Bryce Mitchell",
+      "slug": "bryce-mitchell",
+      "profileUrl": "https://www.ufc.com/athlete/bryce-mitchell",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/MITCHELL_BRYCE_R_12-16.png?itok=CnBQfQQb",
+        "https://ufc.com/images/styles/teaser/s3/2026-06/MITCHELL_BRYCE_06-06.png?h=a30e7339&itok=UHa7OkVl"
       ]
     },
     {
@@ -16036,8 +16063,8 @@
     },
     {
       "name": "Muhammad Mokaev",
-      "slug": "liana-dzhodzhua-0",
-      "profileUrl": "https://www.ufc.com/athlete/liana-dzhodzhua-0",
+      "slug": "muhammad-mokaev",
+      "profileUrl": "https://www.ufc.com/athlete/muhammad-mokaev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/ebcc340d-7c19-4cb7-befb-c3d7447a8b42%252FMOKAEV_MUHAMMAD_R_03-19.png?itok=GmXLezFX",
         "https://ufc.com/images/styles/teaser/s3/2022-03/bbab8878-b435-4aa1-af15-b7fa867d41af%252FMOKAEV_MUHAMMAD_03-19.png?h=a30e7339&itok=KVOM3bYr"
@@ -16302,8 +16329,8 @@
     },
     {
       "name": "Vinicius Moreira",
-      "slug": "vinicius-moreira",
-      "profileUrl": "https://www.ufc.com/athlete/vinicius-moreira",
+      "slug": "vinicius-castro",
+      "profileUrl": "https://www.ufc.com/athlete/vinicius-castro",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/d2945b18-09e1-49cb-a99b-a0dd40561231%252FMOREIRA_VINICIUS_R_01-19.png?itok=zpZ01eR8",
         "https://ufc.com/images/styles/teaser/s3/2022-03/cbef0b2c-191c-4af0-a31f-3d678307bd84%252FMOREIRA_VINICIUS_01-19.png?h=a30e7339&itok=00iOI-ja"
@@ -16332,7 +16359,7 @@
       "profileUrl": "https://www.ufc.com/athlete/brandon-moreno",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/MORENO_BRANDON_R_02-24.png?itok=rxoDwxbg",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/MORENO_BRANDON_09-12.png?h=a30e7339&itok=1qzAFci1"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/MORENO_BRANDON_12-12.png?h=a30e7339&itok=5J7bxBs7"
       ]
     },
     {
@@ -16440,7 +16467,7 @@
       "profileUrl": "https://www.ufc.com/athlete/nikolas-motta",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/MOTTA_NIKOLAS_R_06-21.png?itok=YMXZ9yH5",
-        "https://ufc.com/images/styles/teaser/s3/2025-06/MOTTA_NIKOLAS_06-21.png?h=a30e7339&itok=4zGKrvGf"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/MOTTA_NIKOLAS_11-21.png?h=a30e7339&itok=JliN5Rr3"
       ]
     },
     {
@@ -16469,8 +16496,8 @@
     },
     {
       "name": "Kris Moutinho",
-      "slug": "kameron-els-7",
-      "profileUrl": "https://www.ufc.com/athlete/kameron-els-7",
+      "slug": "kris-moutinho",
+      "profileUrl": "https://www.ufc.com/athlete/kris-moutinho",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/MOUTINHO_KRIS_R_02-28.png?itok=LTkeVC42",
         "https://ufc.com/images/styles/teaser/s3/2026-02/MOUTINHO_KRIS_02-28.png?h=a30e7339&itok=50YZJ-FC"
@@ -16487,8 +16514,8 @@
     },
     {
       "name": "Askar Mozharov",
-      "slug": "shakhin-santana-1",
-      "profileUrl": "https://www.ufc.com/athlete/shakhin-santana-1",
+      "slug": "askar-mozharov",
+      "profileUrl": "https://www.ufc.com/athlete/askar-mozharov",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-06/807087a2-82c3-44aa-81d6-30961ced2413%252FMOZHAROV_ASKAR_R_06-04.png?itok=G-5hBHm6",
         "https://ufc.com/images/styles/teaser/s3/2022-06/d5620690-ecbc-4469-96b8-3f27dc0ad108%252FMOZHAROV_ASKAR_06-04.png?h=a30e7339&itok=m21yqtV2"
@@ -16496,8 +16523,8 @@
     },
     {
       "name": "Sumudaerji",
-      "slug": "sumudaerji",
-      "profileUrl": "https://www.ufc.com/athlete/sumudaerji",
+      "slug": "su-mudaerji",
+      "profileUrl": "https://www.ufc.com/athlete/su-mudaerji",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/SUMUDAERJI_R_08-29.png?itok=4a4_VNHQ",
         "https://ufc.com/images/styles/teaser/s3/2026-08/SUMUDAERJI_08-29.png?h=a30e7339&itok=dPpGYe3x"
@@ -16610,8 +16637,8 @@
     },
     {
       "name": "Olivier Murad",
-      "slug": "olive-mirad",
-      "profileUrl": "https://www.ufc.com/athlete/olive-mirad",
+      "slug": "olivier-murad",
+      "profileUrl": "https://www.ufc.com/athlete/olivier-murad",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/84831%252Fprofile-galery%252Ffullbodyright-picture%252FMURAD_OLIVIER_R.png?itok=0Ys3sgdV",
         "https://ufc.com/images/styles/teaser/s3/2021-10/84831%252Fprofile-galery%252Fprofile-picture%252FMURAD_OLIVIER.png?h=a30e7339&itok=1RqXaXeK"
@@ -16690,8 +16717,8 @@
     },
     {
       "name": "Jesse Murray",
-      "slug": "dzhessi-myurrey",
-      "profileUrl": "https://www.ufc.com/athlete/dzhessi-myurrey",
+      "slug": "jesse-murray",
+      "profileUrl": "https://www.ufc.com/athlete/jesse-murray",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/71852%252Fprofile-galery%252Ffullbodyright-picture%252FMURRAY_JESSE_R.png?itok=cnHQ_hgr",
         "https://ufc.com/images/styles/teaser/s3/2021-10/71852%252Fprofile-galery%252Fprofile-picture%252FMURRAY_JESSE.png?h=a30e7339&itok=-2CkvVpb"
@@ -17150,8 +17177,8 @@
     },
     {
       "name": "Steven Nguyen",
-      "slug": "dzhelin-tyorner-0",
-      "profileUrl": "https://www.ufc.com/athlete/dzhelin-tyorner-0",
+      "slug": "steven-nguyen",
+      "profileUrl": "https://www.ufc.com/athlete/steven-nguyen",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/NGUYEN_STEVEN_R_07-26.png?itok=YveUp1a0",
         "https://ufc.com/images/styles/teaser/s3/2025-07/NGUYEN_STEVEN_07-26.png?h=a30e7339&itok=EkxdnFY3"
@@ -17266,8 +17293,8 @@
     },
     {
       "name": "Chidi Njokuani",
-      "slug": "bruno-korea-0",
-      "profileUrl": "https://www.ufc.com/athlete/bruno-korea-0",
+      "slug": "chidi-njokuani",
+      "profileUrl": "https://www.ufc.com/athlete/chidi-njokuani",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NJOKUANI_CHIDI_R_07-12.png?itok=xB70yfwZ",
         "https://ufc.com/images/styles/teaser/s3/2026-08/NJOKUANI_CHIDI_08-15.png?h=a30e7339&itok=BknXHkaN"
@@ -17304,8 +17331,8 @@
     },
     {
       "name": "Alexandre Nogueira",
-      "slug": "aleks-serdyukov",
-      "profileUrl": "https://www.ufc.com/athlete/aleks-serdyukov",
+      "slug": "alexandre-nogueira",
+      "profileUrl": "https://www.ufc.com/athlete/alexandre-nogueira",
       "images": []
     },
     {
@@ -17447,7 +17474,7 @@
       "profileUrl": "https://www.ufc.com/athlete/diyar-nurgozhay",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/NURGOZHAY_DIYAR_R_03-07.png?itok=yC4m3txq",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/NURGOZHAY_DIYAR_08-08.png?h=a30e7339&itok=UMDxGfQQ"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/NURGOZHAY_DIYAR_11-21.png?h=a30e7339&itok=2gK86jli"
       ]
     },
     {
@@ -17733,15 +17760,6 @@
       ]
     },
     {
-      "name": "Charles Oliveira",
-      "slug": "charles-oliveira",
-      "profileUrl": "https://www.ufc.com/athlete/charles-oliveira",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_R_03-07.png?itok=GXtQd0nC",
-        "https://ufc.com/images/styles/teaser/s3/2026-03/OLIVEIRA_CHARLES_BMFMOCK.png?h=a30e7339&itok=bkYYu4ZO"
-      ]
-    },
-    {
       "name": "Michael Oliveira",
       "slug": "michael-oliveira",
       "profileUrl": "https://www.ufc.com/athlete/michael-oliveira",
@@ -17761,8 +17779,8 @@
     },
     {
       "name": "Saimon Oliveira",
-      "slug": "liana-dzhodzhua-1",
-      "profileUrl": "https://www.ufc.com/athlete/liana-dzhodzhua-1",
+      "slug": "saimon-oliveira",
+      "profileUrl": "https://www.ufc.com/athlete/saimon-oliveira",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/OLIVEIRA_SAIMON_R_10-11.png?itok=oDdDiGoU",
         "https://ufc.com/images/styles/teaser/s3/2025-10/OLIVEIRA_SAIMON_10-11.png?h=a30e7339&itok=NYsanWAn"
@@ -17775,6 +17793,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2020-10/67525%252Fprofile-galery%252Ffullbodyright-picture%252FOLIVEIRA_BRUNO_R.png?itok=BezoC-sV",
         "https://ufc.com/images/styles/teaser/s3/2020-10/67525%252Fprofile-galery%252Fprofile-picture%252FOLIVEIRA_BRUNO.png?h=a30e7339&itok=HsQqq6Ip"
+      ]
+    },
+    {
+      "name": "Charles Oliveira",
+      "slug": "charles-oliveira",
+      "profileUrl": "https://www.ufc.com/athlete/charles-oliveira",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_R_03-07.png?itok=GXtQd0nC",
+        "https://ufc.com/images/styles/teaser/s3/2026-03/OLIVEIRA_CHARLES_03-07.png?h=a30e7339&itok=4Jf_YfJ7"
       ]
     },
     {
@@ -17806,8 +17833,8 @@
     },
     {
       "name": "Gadzhi Omargadzhiev",
-      "slug": "trevin-dzhayls-2",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-2",
+      "slug": "gadzhi-omargadzhiev",
+      "profileUrl": "https://www.ufc.com/athlete/gadzhi-omargadzhiev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-04/67b1ded9-ddd4-47e3-9ce0-83cfdf546db5%252FOMARGADZHIEV_GADZHI_R_04-16.png?itok=sdVC72fd",
         "https://ufc.com/images/styles/teaser/s3/2022-04/5a2af039-dab6-482e-8fb3-25e4afa6d525%252FOMARGADZHIEV_GADZHI_04-16.png?h=a30e7339&itok=h_gRDc2D"
@@ -17885,8 +17912,8 @@
       "slug": "brian-ortega",
       "profileUrl": "https://www.ufc.com/athlete/brian-ortega",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/ORTEGA_BRIAN_R_09-14.png?itok=c5IyAJv6",
-        "https://ufc.com/images/styles/teaser/s3/2025-08/ORTEGA_BRIAN_08-23.png?h=a30e7339&itok=a6G9x6zg"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/ORTEGA_BRIAN_R_11-21.png?itok=j8RKebLL",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/ORTEGA_BRIAN_11-21.png?h=a30e7339&itok=lHTLuWxV"
       ]
     },
     {
@@ -17928,8 +17955,8 @@
       "slug": "mahammadali-osmanli",
       "profileUrl": "https://www.ufc.com/athlete/mahammadali-osmanli",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/OSMANLI_MAHAMMADALI_L_09-26.png?itok=bYG-PGhq",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/OSMANLI_MAHAMMADALI_09-26.png?h=a30e7339&itok=Lhec4sDU"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/OSMANLI_MAHAMMADALI_R_12-05.png?itok=0UHDysIb",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/OSMANLI_MAHAMMADALI_12-05.png?h=a30e7339&itok=O-6JZnkm"
       ]
     },
     {
@@ -18019,21 +18046,21 @@
       ]
     },
     {
+      "name": "Fernando Padilla",
+      "slug": "fernando-padilla",
+      "profileUrl": "https://www.ufc.com/athlete/fernando-padilla",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-12/PADILLA_FERNANDO_R_12-14.png?itok=1N1vx1Fl",
+        "https://ufc.com/images/styles/teaser/s3/2024-12/PADILLA_FERNANDO_12-14.png?h=a30e7339&itok=ikdOhwzQ"
+      ]
+    },
+    {
       "name": "Chris Padilla",
       "slug": "chris-padilla",
       "profileUrl": "https://www.ufc.com/athlete/chris-padilla",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PADILLA_CHRIS_R_03-22.png?itok=2FGqZbSQ",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/PADILLA_CHRIS_08-22.png?h=a30e7339&itok=6A_qyof2"
-      ]
-    },
-    {
-      "name": "Fernando Padilla",
-      "slug": "vegnni-fabiano-3",
-      "profileUrl": "https://www.ufc.com/athlete/vegnni-fabiano-3",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-12/PADILLA_FERNANDO_R_12-14.png?itok=1N1vx1Fl",
-        "https://ufc.com/images/styles/teaser/s3/2024-12/PADILLA_FERNANDO_12-14.png?h=a30e7339&itok=ikdOhwzQ"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PADILLA_CHRIS_R_12-12.png?itok=Zpfst7iz",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PADILLA_CHRIS_12-12.png?h=a30e7339&itok=yLoWbbWp"
       ]
     },
     {
@@ -18164,8 +18191,8 @@
     },
     {
       "name": "Kathryn Paprocki",
-      "slug": "ketrin-paprokki",
-      "profileUrl": "https://www.ufc.com/athlete/ketrin-paprokki",
+      "slug": "kathryn-paprocki",
+      "profileUrl": "https://www.ufc.com/athlete/kathryn-paprocki",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/85094%252Fprofile-galery%252Ffullbodyright-picture%252FPAPROCKI_KATHRYN_R.png?itok=NuuqBU-c",
         "https://ufc.com/images/styles/teaser/s3/2021-10/85094%252Fprofile-galery%252Fprofile-picture%252FPAPROCKI_KATHRYN.png?h=a30e7339&itok=0hjYW55G"
@@ -18201,15 +18228,6 @@
       ]
     },
     {
-      "name": "JunYong Park",
-      "slug": "jun-yong-park",
-      "profileUrl": "https://www.ufc.com/athlete/jun-yong-park",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_JUNYONG_R_10-25.png?itok=EP89Vm8v",
-        "https://ufc.com/images/styles/teaser/s3/2025-10/PARK_JUNYONG_10-25.png?h=a30e7339&itok=7R09heDi"
-      ]
-    },
-    {
       "name": "Jae Hyun Park",
       "slug": "jae-hyun-park",
       "profileUrl": "https://www.ufc.com/athlete/jae-hyun-park",
@@ -18231,6 +18249,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_HYUN_SUNG_R_10-18.png?itok=LgNESEL7",
         "https://ufc.com/images/styles/teaser/s3/2025-10/PARK_HYUN_SUNG_10-18.png?h=a30e7339&itok=oR528Kp-"
+      ]
+    },
+    {
+      "name": "JunYong Park",
+      "slug": "junyong-park",
+      "profileUrl": "https://www.ufc.com/athlete/junyong-park",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PARK_JUNYONG_R_12-05.png?itok=KNd4nD1D",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PARK_JUNYONG_12-05.png?h=a30e7339&itok=m_pEezXM"
       ]
     },
     {
@@ -18268,8 +18295,8 @@
     },
     {
       "name": "Jonny Parsons",
-      "slug": "norma-dyumont-viana-3",
-      "profileUrl": "https://www.ufc.com/athlete/norma-dyumont-viana-3",
+      "slug": "jonny-parsons",
+      "profileUrl": "https://www.ufc.com/athlete/jonny-parsons",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-07/PARSONS_JONNY_R_07-22.png?itok=M6VuxI5q",
         "https://ufc.com/images/styles/teaser/s3/2026-11/PARSONS_JONNY_11-07.png?h=a30e7339&itok=tQUxuqDH"
@@ -18277,8 +18304,8 @@
     },
     {
       "name": "Preston Parsons",
-      "slug": "kameron-els-0",
-      "profileUrl": "https://www.ufc.com/athlete/kameron-els-0",
+      "slug": "preston-parsons",
+      "profileUrl": "https://www.ufc.com/athlete/preston-parsons",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/2/PARSONS_PRESTON_R_01-11.png?itok=pRzWOdGm",
         "https://ufc.com/images/styles/teaser/s3/2025-01/12/PARSONS_PRESTON_01-11.png?h=a30e7339&itok=yPiEIUiL"
@@ -18304,7 +18331,7 @@
       "slug": "quentin-pasley",
       "profileUrl": "https://www.ufc.com/athlete/quentin-pasley",
       "images": [
-        "https://ufc.com/images/styles/teaser/s3/2026-09/PASLEY_QUENTEN_09-08.png?h=a30e7339&itok=H9C-H-tW"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PASLEY_QUENTIN_12-12.png?h=a30e7339&itok=E42OEhWP"
       ]
     },
     {
@@ -18407,8 +18434,8 @@
       "slug": "sergei-pavlovich",
       "profileUrl": "https://www.ufc.com/athlete/sergei-pavlovich",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/PAVLOVICH_SERGEI_05-30.png?h=a30e7339&itok=MGsIlz5-"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PAVLOVICH_SERGEI_R_12-12.png?itok=csuu45ih",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PAVLOVICH_SERGEI_12-12.png?h=a30e7339&itok=4aA8Y3Ny"
       ]
     },
     {
@@ -18513,6 +18540,15 @@
       ]
     },
     {
+      "name": "Julianna Peña",
+      "slug": "julianna-pena",
+      "profileUrl": "https://www.ufc.com/athlete/julianna-pena",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PENA_JULIANNA_R_10-05.png?itok=gh4uKwlV",
+        "https://ufc.com/images/styles/teaser/s3/2024-10/PENA_JULIANNA_10-05.png?h=a30e7339&itok=qei5QXyc"
+      ]
+    },
+    {
       "name": "Matěj Peňáz",
       "slug": "matej-penaz",
       "profileUrl": "https://www.ufc.com/athlete/matej-penaz",
@@ -18570,8 +18606,8 @@
     },
     {
       "name": "Tecia Pennington",
-      "slug": "tecia-torres",
-      "profileUrl": "https://www.ufc.com/athlete/tecia-torres",
+      "slug": "tecia-pennington",
+      "profileUrl": "https://www.ufc.com/athlete/tecia-pennington",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PENNINGTON_TECIA_R_10-05.png?itok=p1quKKWF",
         "https://ufc.com/images/styles/teaser/s3/2025-05/PENNINGTON_TECIA_05-17.png?h=a30e7339&itok=Mzd9nwxr"
@@ -18584,15 +18620,6 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PENNINGTON_RAQUEL_R_01-20.png?itok=BRF0fugm",
         "https://ufc.com/images/styles/teaser/s3/2025-01/5/PENNINGTON_RAQUEL_01-20.png?h=a30e7339&itok=WxQ70k9l"
-      ]
-    },
-    {
-      "name": "Julianna Peña",
-      "slug": "julianna-pena",
-      "profileUrl": "https://www.ufc.com/athlete/julianna-pena",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PENA_JULIANNA_R_10-05.png?itok=gh4uKwlV",
-        "https://ufc.com/images/styles/teaser/s3/2024-10/PENA_JULIANNA_10-05.png?h=a30e7339&itok=qei5QXyc"
       ]
     },
     {
@@ -18641,6 +18668,12 @@
       ]
     },
     {
+      "name": "Daniel Pereira",
+      "slug": "daniel-pereira",
+      "profileUrl": "https://www.ufc.com/athlete/daniel-pereira",
+      "images": []
+    },
+    {
       "name": "Alice Pereira",
       "slug": "alice-pereira",
       "profileUrl": "https://www.ufc.com/athlete/alice-pereira",
@@ -18648,12 +18681,6 @@
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-09/PEREIRA_ALICE_R_09-13.png?itok=9B53B5wZ",
         "https://ufc.com/images/styles/teaser/s3/2026-10/PEREIRA_ALICE_10-10.png?h=a30e7339&itok=U50sbbAa"
       ]
-    },
-    {
-      "name": "Daniel Pereira",
-      "slug": "daniel-pereira",
-      "profileUrl": "https://www.ufc.com/athlete/daniel-pereira",
-      "images": []
     },
     {
       "name": "Alex Pereira",
@@ -18701,21 +18728,21 @@
       ]
     },
     {
-      "name": "Alex Perez",
-      "slug": "alex-perez",
-      "profileUrl": "https://www.ufc.com/athlete/alex-perez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PEREZ_ALEX_R_04-27.png?itok=33f_sFDd",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/PEREZ_ALEX_08-29.png?h=a30e7339&itok=p0TmH-xJ"
-      ]
-    },
-    {
       "name": "Ailin Perez",
       "slug": "ailin-perez",
       "profileUrl": "https://www.ufc.com/athlete/ailin-perez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/PEREZ_AILIN_R_09-26.png?itok=_xy5YSIk",
         "https://ufc.com/images/styles/teaser/s3/2026-09/PEREZ_AILIN_09-26.png?h=a30e7339&itok=vj9u7I0j"
+      ]
+    },
+    {
+      "name": "Alex Perez",
+      "slug": "alex-perez",
+      "profileUrl": "https://www.ufc.com/athlete/alex-perez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PEREZ_ALEX_R_04-27.png?itok=33f_sFDd",
+        "https://ufc.com/images/styles/teaser/s3/2026-08/PEREZ_ALEX_08-29.png?h=a30e7339&itok=p0TmH-xJ"
       ]
     },
     {
@@ -18852,8 +18879,8 @@
     },
     {
       "name": "Armen Petrosyan",
-      "slug": "karlos-olberg-4",
-      "profileUrl": "https://www.ufc.com/athlete/karlos-olberg-4",
+      "slug": "armen-petrosyan",
+      "profileUrl": "https://www.ufc.com/athlete/armen-petrosyan",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PETROSYAN_ARMEN_R_03-08.png?itok=J54aX9Bu",
         "https://ufc.com/images/styles/teaser/s3/2025-03/PETROSYAN_ARMEN_03-08.png?h=a30e7339&itok=LIc16f4j"
@@ -18968,7 +18995,7 @@
       "profileUrl": "https://www.ufc.com/athlete/kyler-phillips",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PHILLIPS_KYLER_R_10-19.png?itok=fanltO4T",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/PHILLIPS_KYLER_04-18.png?h=a30e7339&itok=7Lx9IJhA"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PHILLIPS_KYLER_12-12.png?h=a30e7339&itok=94ABeKj5"
       ]
     },
     {
@@ -19069,7 +19096,7 @@
       "profileUrl": "https://www.ufc.com/athlete/damian-pinas",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PINAS_DAMIAN_R_09-30.png?itok=f18MAqq5",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/PINAS_DAMIAN_10-03.png?h=a30e7339&itok=jil5cGmY"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/PINAS_DAMIAN_12-12.png?h=a30e7339&itok=MwRcmwtA"
       ]
     },
     {
@@ -19182,8 +19209,8 @@
     },
     {
       "name": "Julia Polastri",
-      "slug": "kori-makkenna-7",
-      "profileUrl": "https://www.ufc.com/athlete/kori-makkenna-7",
+      "slug": "julia-polastri",
+      "profileUrl": "https://www.ufc.com/athlete/julia-polastri",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/POLASTRI_JULIA_R_08-29.png?itok=wBm2Pz5O",
         "https://ufc.com/images/styles/teaser/s3/2026-08/POLASTRI_JULIA_08-29.png?h=a30e7339&itok=j3DD0LT6"
@@ -19227,8 +19254,8 @@
     },
     {
       "name": "Ihor Potieria",
-      "slug": "ikhor-poteria",
-      "profileUrl": "https://www.ufc.com/athlete/ikhor-poteria",
+      "slug": "ihor-potieria",
+      "profileUrl": "https://www.ufc.com/athlete/ihor-potieria",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/12/POTIERIA_IHOR_R_01-11.png?itok=WoNaS2GI",
         "https://ufc.com/images/styles/teaser/s3/2025-01/12/POTIERIA_IHOR_01-11.png?h=a30e7339&itok=bRdD5P_M"
@@ -19245,8 +19272,8 @@
     },
     {
       "name": "Dylan Potter",
-      "slug": "dilan-potter",
-      "profileUrl": "https://www.ufc.com/athlete/dilan-potter",
+      "slug": "dylan-potter",
+      "profileUrl": "https://www.ufc.com/athlete/dylan-potter",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/84666%252Fprofile-galery%252Ffullbodyright-picture%252FPOTTER_DYLAN_R.png?itok=TiUAn10l",
         "https://ufc.com/images/styles/teaser/s3/2021-09/84666%252Fprofile-galery%252Fprofile-picture%252FPOTTER_DYLAN.png?h=a30e7339&itok=ZPchOWtw"
@@ -19387,7 +19414,7 @@
       "profileUrl": "https://www.ufc.com/athlete/jiri-prochazka",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/PROCHAZKA_JIRI_R_01-18.png?itok=DgQc2XWQ",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/PROCHAZKA_JIRI_04-11.png?h=a30e7339&itok=2FniqYt8"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/PROCHAZKA_JIRI_11-21.png?h=a30e7339&itok=K5LykTFz"
       ]
     },
     {
@@ -19428,8 +19455,8 @@
     },
     {
       "name": "Juan Puerta",
-      "slug": "glover-teysheyra-0",
-      "profileUrl": "https://www.ufc.com/athlete/glover-teysheyra-0",
+      "slug": "juan-puerta",
+      "profileUrl": "https://www.ufc.com/athlete/juan-puerta",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-11/68391%252Fprofile-galery%252Ffullbodyright-picture%252FPUERTA_JUAN_R.png?itok=BpCmU3Z_",
         "https://ufc.com/images/styles/teaser/s3/2021-11/68391%252Fprofile-galery%252Fprofile-picture%252FPUERTA_JUAN.png?h=a30e7339&itok=vdjtvTxz"
@@ -19440,6 +19467,7 @@
       "slug": "roman-puga",
       "profileUrl": "https://www.ufc.com/athlete/roman-puga",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/PUGA_ROMAN_L_08-18.png?itok=eNA4moeV",
         "https://ufc.com/images/styles/teaser/s3/2026-08/PUGA_ROMAN_08-18.png?h=a30e7339&itok=eyfKuEof"
       ]
     },
@@ -19529,8 +19557,8 @@
     },
     {
       "name": "Josh Quinlan",
-      "slug": "niklas-shtolce-0",
-      "profileUrl": "https://www.ufc.com/athlete/niklas-shtolce-0",
+      "slug": "josh-quinlan",
+      "profileUrl": "https://www.ufc.com/athlete/josh-quinlan",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-08/QUINLAN_JOSH_R_08-06.png?itok=lH7mSO_S",
         "https://ufc.com/images/styles/teaser/s3/2024-02/QUINLAN_JOSH_02-17.png?h=a30e7339&itok=Q4etMr3W"
@@ -19565,8 +19593,8 @@
     },
     {
       "name": "Cristian Quiñonez",
-      "slug": "trevin-dzhayls-6",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-6",
+      "slug": "cristian-quinonez",
+      "profileUrl": "https://www.ufc.com/athlete/cristian-quinonez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/QUINONEZ_CRISTIAN_R_02-24.png?itok=UuLvEswM",
         "https://ufc.com/images/styles/teaser/s3/2026-02/QUINONEZ_CRISTIAN_02-28.png?h=a30e7339&itok=nEnhSjlW"
@@ -19765,7 +19793,7 @@
       "profileUrl": "https://www.ufc.com/athlete/mateusz-rebecki",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/REBECKI_MATEUSZ_R_05-09.png?itok=R9ECdJi8",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/REBECKI_MATEUSZ_08-01.png?h=a30e7339&itok=j9Q7FFOx"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/REBECKI_MATEUSZ_12-05.png?h=a30e7339&itok=ZAtlp4yM"
       ]
     },
     {
@@ -19797,8 +19825,8 @@
     },
     {
       "name": "Elise Reed",
-      "slug": "karlos-olberg-3",
-      "profileUrl": "https://www.ufc.com/athlete/karlos-olberg-3",
+      "slug": "elise-reed",
+      "profileUrl": "https://www.ufc.com/athlete/elise-reed",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/REED_ELISE_R_08-22.png?itok=10F5JT9K",
         "https://ufc.com/images/styles/teaser/s3/2026-08/REED_ELISE_08-22.png?h=a30e7339&itok=rU8RleYY"
@@ -19893,8 +19921,8 @@
     },
     {
       "name": "Solomon Renfro",
-      "slug": "norma-dyumont-viana-4",
-      "profileUrl": "https://www.ufc.com/athlete/norma-dyumont-viana-4",
+      "slug": "solomon-renfro",
+      "profileUrl": "https://www.ufc.com/athlete/solomon-renfro",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/71841%252Fprofile-galery%252Ffullbodyright-picture%252FRENFRO_SOLOMAN_R.png?itok=UG-e4RL_",
         "https://ufc.com/images/styles/teaser/s3/2021-10/71841%252Fprofile-galery%252Fprofile-picture%252FRENFRO_SOLOMAN.png?h=a30e7339&itok=0qC6c9Xs"
@@ -19928,15 +19956,6 @@
       ]
     },
     {
-      "name": "Dominick Reyes",
-      "slug": "dominick-reyes",
-      "profileUrl": "https://www.ufc.com/athlete/dominick-reyes",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/REYES_DOMINICK_R_10-24.png?itok=kP_F84gA",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/REYES_DOMINICK_10-24.png?h=a30e7339&itok=n1jjgiBF"
-      ]
-    },
-    {
       "name": "Javier Reyes",
       "slug": "javier-reyes",
       "profileUrl": "https://www.ufc.com/athlete/javier-reyes",
@@ -19950,6 +19969,15 @@
       "slug": "kyle-reyes",
       "profileUrl": "https://www.ufc.com/athlete/kyle-reyes",
       "images": []
+    },
+    {
+      "name": "Dominick Reyes",
+      "slug": "dominick-reyes",
+      "profileUrl": "https://www.ufc.com/athlete/dominick-reyes",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/REYES_DOMINICK_R_10-24.png?itok=kP_F84gA",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/REYES_DOMINICK_10-24.png?h=a30e7339&itok=n1jjgiBF"
+      ]
     },
     {
       "name": "Victor Reyna",
@@ -20086,7 +20114,7 @@
       "profileUrl": "https://www.ufc.com/athlete/luke-riley",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/RILEY_LUKE_R_11-22.png?itok=p-Iw1e-E",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/RILEY_LUKE_07-11.png?h=a30e7339&itok=tKEjO-TE"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/RILEY_LUKE_12-05.png?h=a30e7339&itok=UaCvRiZ5"
       ]
     },
     {
@@ -20189,8 +20217,8 @@
     },
     {
       "name": "Theo Rlayang",
-      "slug": "teo-rlaeng",
-      "profileUrl": "https://www.ufc.com/athlete/teo-rlaeng",
+      "slug": "theo-rlayang",
+      "profileUrl": "https://www.ufc.com/athlete/theo-rlayang",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/71805%252Fprofile-galery%252Ffullbodyright-picture%252FRLAYANG_THEO_R.png?itok=snzT240O",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71805%252Fprofile-galery%252Fprofile-picture%252FRLAYANG_THEO.png?h=a30e7339&itok=7z8FGMad"
@@ -20359,6 +20387,15 @@
       ]
     },
     {
+      "name": "Kleydson Rodrigues",
+      "slug": "kleidison-rodrigues",
+      "profileUrl": "https://www.ufc.com/athlete/kleidison-rodrigues",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/RODRIGUES_KLEIDISON_R_05-18.png?itok=7HBK_XeG",
+        "https://ufc.com/images/styles/teaser/s3/2025-01/RODRIGUES_KLEIDISON_05-18.png?h=a30e7339&itok=iWBAt1JU"
+      ]
+    },
+    {
       "name": "Gregory Rodrigues",
       "slug": "gregory-rodrigues",
       "profileUrl": "https://www.ufc.com/athlete/gregory-rodrigues",
@@ -20373,16 +20410,7 @@
       "profileUrl": "https://www.ufc.com/athlete/modestino-rodrigues",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/RODRIGUES_MODESTINO_R_09-01.png?itok=BeHk6h5D",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/RODRIGUES_MODESTINO_09-01.png?h=a30e7339&itok=hBGekf84"
-      ]
-    },
-    {
-      "name": "Kleydson Rodrigues",
-      "slug": "kleidison-rodrigues",
-      "profileUrl": "https://www.ufc.com/athlete/kleidison-rodrigues",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/RODRIGUES_KLEIDISON_R_05-18.png?itok=7HBK_XeG",
-        "https://ufc.com/images/styles/teaser/s3/2025-01/RODRIGUES_KLEIDISON_05-18.png?h=a30e7339&itok=iWBAt1JU"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/RODRIGUES_MODESTINO_12-05.png?h=a30e7339&itok=58tdKWp3"
       ]
     },
     {
@@ -20433,33 +20461,6 @@
       "images": []
     },
     {
-      "name": "Daniel Rodriguez",
-      "slug": "daniel-rodriguez",
-      "profileUrl": "https://www.ufc.com/athlete/daniel-rodriguez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/RODRIGUEZ_DANIEL_R_08-01.png?itok=Apo-1Jrn",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/RODRIGUEZ_DANIEL_08-01.png?h=a30e7339&itok=aSVFyWUj"
-      ]
-    },
-    {
-      "name": "Yair Rodriguez",
-      "slug": "yair-rodriguez",
-      "profileUrl": "https://www.ufc.com/athlete/yair-rodriguez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/RODRIGUEZ_YAIR_R_02-24.png?itok=Cqz2ULrj",
-        "https://ufc.com/images/styles/teaser/s3/2025-04/RODRIGUEZ_YAIR_04-12.png?h=a30e7339&itok=HdyY6geL"
-      ]
-    },
-    {
-      "name": "Piera Rodriguez",
-      "slug": "piera-rodriguez",
-      "profileUrl": "https://www.ufc.com/athlete/piera-rodriguez",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/RODRIGUEZ_PIERA_R_10-31.png?itok=pC9KSh7T",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/RODRIGUEZ_PIERA_10-31.png?h=a30e7339&itok=GXZCseNP"
-      ]
-    },
-    {
       "name": "Imanol Rodriguez",
       "slug": "imanol-rodriguez",
       "profileUrl": "https://www.ufc.com/athlete/imanol-rodriguez",
@@ -20496,8 +20497,8 @@
     },
     {
       "name": "Christian Rodriguez",
-      "slug": "ches-skelli-0",
-      "profileUrl": "https://www.ufc.com/athlete/ches-skelli-0",
+      "slug": "christian-rodriguez",
+      "profileUrl": "https://www.ufc.com/athlete/christian-rodriguez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/2/RODRIGUEZ_CHRISTIAN_R_01-11.png?itok=DUtRburK",
         "https://ufc.com/images/styles/teaser/s3/2025-03/RODRIGUEZ_CHRISTIAN_03-29.png?h=a30e7339&itok=rqMp3QXb"
@@ -20519,6 +20520,33 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-03/71534%252Fprofile-galery%252Ffullbodyright-picture%252FRODRIGUEZ_RAY_R_09-05.png?itok=nlDXwYpE",
         "https://ufc.com/images/styles/teaser/s3/2021-03/71534%252Fprofile-galery%252Fprofile-picture%252FRODRIGUEZ_RAY_09-05.png?h=a30e7339&itok=ozud39b7"
+      ]
+    },
+    {
+      "name": "Yair Rodriguez",
+      "slug": "yair-rodriguez",
+      "profileUrl": "https://www.ufc.com/athlete/yair-rodriguez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/RODRIGUEZ_YAIR_R_02-24.png?itok=Cqz2ULrj",
+        "https://ufc.com/images/styles/teaser/s3/2025-04/RODRIGUEZ_YAIR_04-12.png?h=a30e7339&itok=HdyY6geL"
+      ]
+    },
+    {
+      "name": "Piera Rodriguez",
+      "slug": "piera-rodriguez",
+      "profileUrl": "https://www.ufc.com/athlete/piera-rodriguez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/RODRIGUEZ_PIERA_R_10-31.png?itok=pC9KSh7T",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/RODRIGUEZ_PIERA_10-31.png?h=a30e7339&itok=GXZCseNP"
+      ]
+    },
+    {
+      "name": "Daniel Rodriguez",
+      "slug": "daniel-rodriguez",
+      "profileUrl": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/RODRIGUEZ_DANIEL_R_08-01.png?itok=Apo-1Jrn",
+        "https://ufc.com/images/styles/teaser/s3/2026-07/RODRIGUEZ_DANIEL_08-01.png?h=a30e7339&itok=aSVFyWUj"
       ]
     },
     {
@@ -20550,8 +20578,8 @@
       "slug": "nilson-rojas",
       "profileUrl": "https://www.ufc.com/athlete/nilson-rojas",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/ROJAS_NILSON_R_08-29.png?itok=FLmg-vOX",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/ROJAS_NILSON_08-29.png?h=a30e7339&itok=GBzSbmWL"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ROJAS_NILSON_R_12-12.png?itok=LPX8C6K0",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/ROJAS_NILSON_12-12.png?h=a30e7339&itok=5KKHhh7W"
       ]
     },
     {
@@ -20604,15 +20632,6 @@
       ]
     },
     {
-      "name": "Anthony Romero",
-      "slug": "anthony-romero-0",
-      "profileUrl": "https://www.ufc.com/athlete/anthony-romero-0",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/ROMERO_ANTHONY_R_10-03.png?itok=z3zO2qGY",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/ROMERO_ANTHONY_10-03.png?h=a30e7339&itok=RPCP5fEe"
-      ]
-    },
-    {
       "name": "Roberto Romero",
       "slug": "roberto-romero",
       "profileUrl": "https://www.ufc.com/athlete/roberto-romero",
@@ -20637,6 +20656,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-07/ROMERO_KALEIO_R_CS.png?itok=y0LO8r-g",
         "https://ufc.com/images/styles/teaser/s3/2022-07/ROMERO_KALEIO_CS.png?h=a30e7339&itok=ft7-aN-T"
+      ]
+    },
+    {
+      "name": "Anthony Romero",
+      "slug": "anthony-romero-0",
+      "profileUrl": "https://www.ufc.com/athlete/anthony-romero-0",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/ROMERO_ANTHONY_R_10-03.png?itok=z3zO2qGY",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/ROMERO_ANTHONY_10-03.png?h=a30e7339&itok=RPCP5fEe"
       ]
     },
     {
@@ -20727,8 +20755,8 @@
     },
     {
       "name": "Jacob Rosales",
-      "slug": "dzhonatan-pirs-0",
-      "profileUrl": "https://www.ufc.com/athlete/dzhonatan-pirs-0",
+      "slug": "jacob-rosales",
+      "profileUrl": "https://www.ufc.com/athlete/jacob-rosales",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/ROSALES_JACOB_R.png?itok=8N7jLPva",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71502%252Fprofile-galery%252Fprofile-picture%252FROSALES_JACOB-cs.png?h=a30e7339&itok=tWXFYb1A"
@@ -20924,8 +20952,8 @@
     },
     {
       "name": "Montserrat Conejo Ruiz",
-      "slug": "montserrat-ruiz",
-      "profileUrl": "https://www.ufc.com/athlete/montserrat-ruiz",
+      "slug": "montserrat-conejo",
+      "profileUrl": "https://www.ufc.com/athlete/montserrat-conejo",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/RUIZ_MONTSERRAT_CONEJO_R_11-01.png?itok=jkYW7zf0",
         "https://ufc.com/images/styles/teaser/s3/2025-10/RUIZ_MONTSERRAT_CONEJO_11-01.png?h=a30e7339&itok=pZfTkV8q"
@@ -21036,8 +21064,8 @@
     },
     {
       "name": "Saparbeg Safarov",
-      "slug": "saparbeg-safarov",
-      "profileUrl": "https://www.ufc.com/athlete/saparbeg-safarov",
+      "slug": "saparbek-safarov",
+      "profileUrl": "https://www.ufc.com/athlete/saparbek-safarov",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2020-11/69203%252Fprofile-galery%252Ffullbodyright-picture%252FSAFAROV_SAPARBEG_R_03-16.png?itok=n6ykOaJY",
         "https://ufc.com/images/styles/teaser/s3/2020-11/69203%252Fprofile-galery%252Fprofile-picture%252FSAFAROV_SAPARBEG_03-16.png?h=a30e7339&itok=DL3fmSST"
@@ -21226,8 +21254,8 @@
     },
     {
       "name": "Vinicius Salvador",
-      "slug": "vegnni-fabiano-2",
-      "profileUrl": "https://www.ufc.com/athlete/vegnni-fabiano-2",
+      "slug": "vinicius-salvador",
+      "profileUrl": "https://www.ufc.com/athlete/vinicius-salvador",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-05/SALVADOR_VINICIUS_R_05-18.png?itok=WwwR8f-Z",
         "https://ufc.com/images/styles/teaser/s3/2024-05/SALVADOR_VINICIUS_05-18.png?h=a30e7339&itok=iNEiVlMj"
@@ -21515,39 +21543,12 @@
       "images": []
     },
     {
-      "name": "Yana Santos",
-      "slug": "yana-santos",
-      "profileUrl": "https://www.ufc.com/athlete/yana-santos",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/SANTOS_YANA_R_10-04.png?itok=hJ-icv1r",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/SANTOS_YANA_10-31.png?h=a30e7339&itok=Dx_cLbEp"
-      ]
-    },
-    {
-      "name": "Luana Santos",
-      "slug": "luana-santos",
-      "profileUrl": "https://www.ufc.com/athlete/luana-santos",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/SANTOS_LUANA_R_10-31.png?itok=gxDAO06V",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/SANTOS_LUANA_10-31.png?h=a30e7339&itok=LoVNiDl8"
-      ]
-    },
-    {
       "name": "Djorden Santos",
       "slug": "djorden-santos",
       "profileUrl": "https://www.ufc.com/athlete/djorden-santos",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/SANTOS_DJORDEN_R_09-12.png?itok=k-bSt3NQ",
         "https://ufc.com/images/styles/teaser/s3/2026-09/SANTOS_DJORDEN_09-12.png?h=a30e7339&itok=MllUTIsv"
-      ]
-    },
-    {
-      "name": "Gabriel Santos",
-      "slug": "gabriel-santos",
-      "profileUrl": "https://www.ufc.com/athlete/gabriel-santos",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/SANTOS_GABRIEL_R_02-08.png?itok=a4oFa2AC",
-        "https://ufc.com/images/styles/teaser/s3/2025-02/SANTOS_GABRIEL_02-08.png?h=a30e7339&itok=logPtvrv"
       ]
     },
     {
@@ -21569,11 +21570,38 @@
     },
     {
       "name": "Edivan Santos",
-      "slug": "mario-souza-2",
-      "profileUrl": "https://www.ufc.com/athlete/mario-souza-2",
+      "slug": "edivan-santos",
+      "profileUrl": "https://www.ufc.com/athlete/edivan-santos",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-09/71771%252Fprofile-galery%252Ffullbodyright-picture%252FSANTOS_EDIVAN_R.png?itok=-IvPWBPQ",
         "https://ufc.com/images/styles/teaser/s3/2021-09/71771%252Fprofile-galery%252Fprofile-picture%252FSANTOS_EDIVAN.png?h=a30e7339&itok=C_V3FkiP"
+      ]
+    },
+    {
+      "name": "Gabriel Santos",
+      "slug": "gabriel-santos",
+      "profileUrl": "https://www.ufc.com/athlete/gabriel-santos",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SANTOS_GABRIEL_R_12-05.png?itok=XISIbYou",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/SANTOS_GABRIEL_12-05.png?h=a30e7339&itok=Fat3NdFD"
+      ]
+    },
+    {
+      "name": "Luana Santos",
+      "slug": "luana-santos",
+      "profileUrl": "https://www.ufc.com/athlete/luana-santos",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/SANTOS_LUANA_R_10-31.png?itok=gxDAO06V",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/SANTOS_LUANA_10-31.png?h=a30e7339&itok=LoVNiDl8"
+      ]
+    },
+    {
+      "name": "Yana Santos",
+      "slug": "yana-santos",
+      "profileUrl": "https://www.ufc.com/athlete/yana-santos",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/SANTOS_YANA_R_10-04.png?itok=hJ-icv1r",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/SANTOS_YANA_10-31.png?h=a30e7339&itok=Dx_cLbEp"
       ]
     },
     {
@@ -21582,7 +21610,7 @@
       "profileUrl": "https://www.ufc.com/athlete/mairon-santos-alves",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/SANTOS_MAIRON_R_12-06.png?itok=4gX50t2A",
-        "https://ufc.com/images/styles/teaser/s3/2025-12/SANTOS_MAIRON_12-06.png?h=a30e7339&itok=_fHzm5I7"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/SANTOS_MAIRON_12-05.png?h=a30e7339&itok=wgqSYHsH"
       ]
     },
     {
@@ -21677,7 +21705,7 @@
       "profileUrl": "https://www.ufc.com/athlete/uran-satybaldiev",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/SATYBALDIEV_URAN_R_04-05..png?itok=Scs3zfAF",
-        "https://ufc.com/images/styles/teaser/s3/2025-08/SATYBALDIEV_URAN_08-23.png?h=a30e7339&itok=cELjLLud"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/SATYBALDIEV_URAN_12-05.png?h=a30e7339&itok=i-tBLIi8"
       ]
     },
     {
@@ -21691,8 +21719,8 @@
     },
     {
       "name": "Chris Saunders",
-      "slug": "diego-sarayva-2",
-      "profileUrl": "https://www.ufc.com/athlete/diego-sarayva-2",
+      "slug": "chris-saunders",
+      "profileUrl": "https://www.ufc.com/athlete/chris-saunders",
       "images": []
     },
     {
@@ -22002,21 +22030,21 @@
       ]
     },
     {
-      "name": "Edmen Shahbazyan",
-      "slug": "etomen-shiyahashian",
-      "profileUrl": "https://www.ufc.com/athlete/etomen-shiyahashian",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/SHAHBAZYAN_EDMEN_R_06-06.png?itok=EY_Somn3",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/SHAHBAZYAN_EDMEN_09-19.png?h=a30e7339&itok=q6hr7XCY"
-      ]
-    },
-    {
       "name": "Leon Shahbazyan",
       "slug": "leon-shahbazyan",
       "profileUrl": "https://www.ufc.com/athlete/leon-shahbazyan",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/SHAHBAZYAN_LEON_R_10-10.png?itok=MMP2CZ8p",
         "https://ufc.com/images/styles/teaser/s3/2026-10/SHAHBAZYAN_LEON_10-10.png?h=a30e7339&itok=fCBKh-Zf"
+      ]
+    },
+    {
+      "name": "Edmen Shahbazyan",
+      "slug": "edmen-shahbazyan",
+      "profileUrl": "https://www.ufc.com/athlete/edmen-shahbazyan",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/SHAHBAZYAN_EDMEN_R_06-06.png?itok=EY_Somn3",
+        "https://ufc.com/images/styles/teaser/s3/2026-09/SHAHBAZYAN_EDMEN_09-19.png?h=a30e7339&itok=q6hr7XCY"
       ]
     },
     {
@@ -22030,8 +22058,8 @@
     },
     {
       "name": "Liliya Shakirova",
-      "slug": "meyson-dzhons-1",
-      "profileUrl": "https://www.ufc.com/athlete/meyson-dzhons-1",
+      "slug": "liliya-shakirova",
+      "profileUrl": "https://www.ufc.com/athlete/liliya-shakirova",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2020-10/71717%252Fprofile-galery%252Ffullbodyright-picture%252FSHAKIROVA_LILIYA_R_10-24.png?itok=EY0n0cy1",
         "https://ufc.com/images/styles/teaser/s3/2020-10/71717%252Fprofile-galery%252Fprofile-picture%252FSHAKIROVA_LILIYA_10-24.png?h=a30e7339&itok=3xKd4kw8"
@@ -22228,15 +22256,6 @@
       ]
     },
     {
-      "name": "Bruno Silva",
-      "slug": "bruno-silva",
-      "profileUrl": "https://www.ufc.com/athlete/bruno-silva",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/SILVA_BRUNO_R_03-14.png?itok=ERoIiAHg",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/SILVA_BRUNO_06-06.png?h=a30e7339&itok=uPxUPHdR"
-      ]
-    },
-    {
       "name": "Gabriel Silva",
       "slug": "gabriel-silva",
       "profileUrl": "https://www.ufc.com/athlete/gabriel-silva",
@@ -22348,33 +22367,6 @@
       "images": []
     },
     {
-      "name": "Karine Silva",
-      "slug": "karine-silva",
-      "profileUrl": "https://www.ufc.com/athlete/karine-silva",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/SILVA_KARINE_R_04-18.png?itok=sxnJobi0",
-        "https://ufc.com/images/styles/teaser/s3/2026-11/SILVA_KARINE_11-07.png?h=a30e7339&itok=8gGsBq90"
-      ]
-    },
-    {
-      "name": "Natalia Silva",
-      "slug": "natalia-silva",
-      "profileUrl": "https://www.ufc.com/athlete/natalia-silva",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/SILVA_NATALIA_R_05-10.png?itok=AuFjhs6t",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/SILVA_NATALIA_BELT.png?h=a30e7339&itok=8jXLlwO6"
-      ]
-    },
-    {
-      "name": "Jean Silva",
-      "slug": "jean-silva",
-      "profileUrl": "https://www.ufc.com/athlete/jean-silva",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/SILVA_JEAN_R_01-24.png?itok=Ry5DcPV7",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/SILVA_JEAN_09-12.png?h=a30e7339&itok=e3PLJhPI"
-      ]
-    },
-    {
       "name": "Jhonata Silva",
       "slug": "jhonata-silva",
       "profileUrl": "https://www.ufc.com/athlete/jhonata-silva",
@@ -22424,19 +22416,55 @@
     },
     {
       "name": "Maria Silva",
-      "slug": "mariya-agapova-3",
-      "profileUrl": "https://www.ufc.com/athlete/mariya-agapova-3",
+      "slug": "maria-silva",
+      "profileUrl": "https://www.ufc.com/athlete/maria-silva",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/71819%252Fprofile-galery%252Fprofile-picture%252FSILVA_MARIA.png?h=a30e7339&itok=eTt0T7yW"
       ]
     },
     {
       "name": "Jansey Silva",
-      "slug": "trevin-dzhayls-3",
-      "profileUrl": "https://www.ufc.com/athlete/trevin-dzhayls-3",
+      "slug": "jansey-silva",
+      "profileUrl": "https://www.ufc.com/athlete/jansey-silva",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-10/71797%252Fprofile-galery%252Ffullbodyright-picture%252FSILVA_JANSEY_R.png?itok=hDeR34Ms",
         "https://ufc.com/images/styles/teaser/s3/2021-10/71797%252Fprofile-galery%252Fprofile-picture%252FSILVA_JANSEY.png?h=a30e7339&itok=B_RB_3k_"
+      ]
+    },
+    {
+      "name": "Jean Silva",
+      "slug": "jean-silva",
+      "profileUrl": "https://www.ufc.com/athlete/jean-silva",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/SILVA_JEAN_R_01-24.png?itok=Ry5DcPV7",
+        "https://ufc.com/images/styles/teaser/s3/2026-09/SILVA_JEAN_09-12.png?h=a30e7339&itok=e3PLJhPI"
+      ]
+    },
+    {
+      "name": "Natalia Silva",
+      "slug": "natalia-silva",
+      "profileUrl": "https://www.ufc.com/athlete/natalia-silva",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/SILVA_NATALIA_R_05-10.png?itok=AuFjhs6t",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/SILVA_NATALIA_BELT.png?h=a30e7339&itok=8jXLlwO6"
+      ]
+    },
+    {
+      "name": "Karine Silva",
+      "slug": "karine-silva",
+      "profileUrl": "https://www.ufc.com/athlete/karine-silva",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/SILVA_KARINE_R_04-18.png?itok=sxnJobi0",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/SILVA_KARINE_11-07.png?h=a30e7339&itok=8gGsBq90"
+      ]
+    },
+    {
+      "name": "Bruno Silva",
+      "slug": "bruno-silva",
+      "profileUrl": "https://www.ufc.com/athlete/bruno-silva",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/SILVA_BRUNO_R_03-14.png?itok=ERoIiAHg",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/SILVA_BRUNO_12-05.png?h=a30e7339&itok=9RRA-wU9"
       ]
     },
     {
@@ -22761,8 +22789,8 @@
     },
     {
       "name": "Shimon Smotritsky",
-      "slug": "mettyu-semelsberger-2",
-      "profileUrl": "https://www.ufc.com/athlete/mettyu-semelsberger-2",
+      "slug": "shimon-smotritsky",
+      "profileUrl": "https://www.ufc.com/athlete/shimon-smotritsky",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2022-07/SMOTRITSKY_SHIMON_CS.png?h=a30e7339&itok=4dcOmw5V"
       ]
@@ -22834,6 +22862,7 @@
       "slug": "roberto-soldic",
       "profileUrl": "https://www.ufc.com/athlete/roberto-soldic",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/SOLDIC_ROBERTO_L_10-03.png?itok=zMMnGKXc",
         "https://ufc.com/images/styles/teaser/s3/2026-10/SOLDIC_ROBERTO_10-03.png?h=a30e7339&itok=HAdUinln"
       ]
     },
@@ -22908,8 +22937,8 @@
       "slug": "hecher-sosa",
       "profileUrl": "https://www.ufc.com/athlete/hecher-sosa",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/SOSA_HECHER_R_03-14.png?itok=idjegzqh",
-        "https://ufc.com/images/styles/teaser/s3/2026-03/SOSA_HECHER_03-14.png?h=a30e7339&itok=Kx1NI0y6"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SOSA_HECHER_R_12-05.png?itok=mrJyVQ1u",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/SOSA_HECHER_12-05.png?h=a30e7339&itok=lQwwHebj"
       ]
     },
     {
@@ -23061,8 +23090,8 @@
     },
     {
       "name": "Bruno Souza",
-      "slug": "nassurdin-imavov-5",
-      "profileUrl": "https://www.ufc.com/athlete/nassurdin-imavov-5",
+      "slug": "bruno-souza",
+      "profileUrl": "https://www.ufc.com/athlete/bruno-souza",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/955d1b49-bc24-4816-9a3b-91b21cf22a23%252FSOUZA_BRUNO_R_03-26.png?itok=mLGJ335t",
         "https://ufc.com/images/styles/teaser/s3/2022-03/acab3b3a-3e25-4442-9b51-bc9f19e036bb%252FSOUZA_BRUNO_03-26.png?h=a30e7339&itok=xQ6amRlC"
@@ -23096,6 +23125,7 @@
       "slug": "marina-spasic",
       "profileUrl": "https://www.ufc.com/athlete/marina-spasic",
       "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/SPASIC_MARINA_L_08-01.png?itok=0yGlidm1",
         "https://ufc.com/images/styles/teaser/s3/2026-07/SPASIC_MARINA_08-01.png?h=a30e7339&itok=guAqlNXw"
       ]
     },
@@ -23344,7 +23374,7 @@
       "profileUrl": "https://www.ufc.com/athlete/aljamain-sterling",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/STERLING_ALJAMAIN_R_08-23.png?itok=1vyHQ7IU",
-        "https://ufc.com/images/styles/teaser/s3/2026-04/STERLING_ALJAMAIN_04-25.png?h=a30e7339&itok=JomMW1EU"
+        "https://ufc.com/images/styles/teaser/s3/2026-11/STERLING_ALJAMAIN_11-21.png?h=a30e7339&itok=bhLwYtJX"
       ]
     },
     {
@@ -23404,8 +23434,8 @@
       "slug": "navajo-stirling",
       "profileUrl": "https://www.ufc.com/athlete/navajo-stirling",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/STIRLING_NAVAJO_R_08-01.png?itok=aL1Vfoli",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/STIRLING_NAVAJO_08-01.png?h=a30e7339&itok=JvSvjk2s"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/STIRLING_NAVAJO_R_11-21.png?itok=Fdg5nkaq",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/STIRLING_NAVAJO_11-21.png?h=a30e7339&itok=xVdgZGIm"
       ]
     },
     {
@@ -23564,8 +23594,8 @@
     },
     {
       "name": "Josh Stuart",
-      "slug": "dmitriy-stepanov-0",
-      "profileUrl": "https://www.ufc.com/athlete/dmitriy-stepanov-0",
+      "slug": "josh-stuart",
+      "profileUrl": "https://www.ufc.com/athlete/josh-stuart",
       "images": []
     },
     {
@@ -23793,8 +23823,8 @@
     },
     {
       "name": "Justin Tafa",
-      "slug": "shiyasutein-tafua",
-      "profileUrl": "https://www.ufc.com/athlete/shiyasutein-tafua",
+      "slug": "justin-tafa",
+      "profileUrl": "https://www.ufc.com/athlete/justin-tafa",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/TAFA_JUSTIN_R_03-23.png?itok=SLWlIQX3",
         "https://ufc.com/images/styles/teaser/s3/2025-09/TAFA_JUSTIN_09-27.png?h=a30e7339&itok=mWTBFwxF"
@@ -23802,11 +23832,11 @@
     },
     {
       "name": "Junior Tafa",
-      "slug": "shiyunia-tafua",
-      "profileUrl": "https://www.ufc.com/athlete/shiyunia-tafua",
+      "slug": "junior-tafa",
+      "profileUrl": "https://www.ufc.com/athlete/junior-tafa",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/TAFA_JUNIOR_R_06-06.png?itok=O41jc27J",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/TAFA_JUNIOR_06-06.png?h=a30e7339&itok=8EKm9QwE"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/TAFA_JUNIOR_R_12-12.png?itok=f93UEm5Q",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/TAFA_JUNIOR_12-12.png?h=a30e7339&itok=nPOGTQfw"
       ]
     },
     {
@@ -24320,21 +24350,21 @@
       ]
     },
     {
-      "name": "Aleksandre Topuria",
-      "slug": "aleksandre-topuria",
-      "profileUrl": "https://www.ufc.com/athlete/aleksandre-topuria",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/TOPURIA_ALEKSANDRE_R_11-22.png?itok=fKevpDfn",
-        "https://ufc.com/images/styles/teaser/s3/2025-11/TOPURIA_ALEKSANDRE_11-22.png?h=a30e7339&itok=wUuIwwyZ"
-      ]
-    },
-    {
       "name": "Ilia Topuria",
       "slug": "ilia-topuria",
       "profileUrl": "https://www.ufc.com/athlete/ilia-topuria",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/TOPURIA_ILIA_R_02-17.png?itok=NWtZspBU",
         "https://ufc.com/images/styles/teaser/s3/2025-06/TOPURIA_ILIA_06-28.png?h=a30e7339&itok=Mhpi1owU"
+      ]
+    },
+    {
+      "name": "Aleksandre Topuria",
+      "slug": "aleksandre-topuria",
+      "profileUrl": "https://www.ufc.com/athlete/aleksandre-topuria",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/TOPURIA_ALEKSANDRE_R_11-22.png?itok=fKevpDfn",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/TOPURIA_ALEKSANDRE_11-21.png?h=a30e7339&itok=MaH8fmHT"
       ]
     },
     {
@@ -24529,13 +24559,13 @@
       "slug": "magomed-tuchalov",
       "profileUrl": "https://www.ufc.com/athlete/magomed-tuchalov",
       "images": [
-        "https://ufc.com/images/styles/teaser/s3/2026-07/TUCHALOV_MAGOMED_07-25.png?h=a30e7339&itok=BzXj62ju"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/TUCHALOV_MAGOMED_12-05.png?h=a30e7339&itok=c2JYDguZ"
       ]
     },
     {
       "name": "Chris Tuchscherer",
-      "slug": "chris-tuchscherer",
-      "profileUrl": "https://www.ufc.com/athlete/chris-tuchscherer",
+      "slug": "kris-fishgold-1",
+      "profileUrl": "https://www.ufc.com/athlete/kris-fishgold-1",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Chris_Tuchscherer/Chris_Tuchscherer_500x325.png?VersionId=1tSnk036YWkOUjOpnvL5eec16UzGVxHg&itok=cedFqPK7"
       ]
@@ -24599,7 +24629,7 @@
       "profileUrl": "https://www.ufc.com/athlete/marco-tulio",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/TULIO_MARCO_R_05-09.png?itok=OG3uY3uf",
-        "https://ufc.com/images/styles/teaser/s3/2026-05/TULIO_MARCO_05-09.png?h=a30e7339&itok=FvxGB7il"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/TULIO_MARCO_12-05.png?h=a30e7339&itok=dWOP1Eao"
       ]
     },
     {
@@ -24631,8 +24661,8 @@
     },
     {
       "name": "Anton Turkalj",
-      "slug": "meyson-dzhons-2",
-      "profileUrl": "https://www.ufc.com/athlete/meyson-dzhons-2",
+      "slug": "anton-turkalj",
+      "profileUrl": "https://www.ufc.com/athlete/anton-turkalj",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-03/TURKALJ_ANTON_R_03-30.png?itok=aMV63Xpi",
         "https://ufc.com/images/styles/teaser/s3/2024-03/TURKALJ_ANTON_03-30.png?h=a30e7339&itok=7cUZKJu8"
@@ -24749,8 +24779,8 @@
     },
     {
       "name": "Gilbert Urbina",
-      "slug": "kiruhato-uruhina",
-      "profileUrl": "https://www.ufc.com/athlete/kiruhato-uruhina",
+      "slug": "gilbert-urbina",
+      "profileUrl": "https://www.ufc.com/athlete/gilbert-urbina",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/URBINA_GILBERT_R_08-01.png?itok=qOYQl3r-",
         "https://ufc.com/images/styles/teaser/s3/2026-07/URBINA_GILBERT_08-01.png?h=a30e7339&itok=5SVfD3qE"
@@ -24792,21 +24822,21 @@
       ]
     },
     {
-      "name": "Kamaru Usman",
-      "slug": "kamaru-usman",
-      "profileUrl": "https://www.ufc.com/athlete/kamaru-usman",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/USMAN_KAMARU_R_07-18.png?itok=rESacxuF",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/USMAN_KAMARU_07-18.png?h=a30e7339&itok=KSOJ8a8M"
-      ]
-    },
-    {
       "name": "Mohammed Usman",
       "slug": "mohammed-usman",
       "profileUrl": "https://www.ufc.com/athlete/mohammed-usman",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/USMAN_MOHAMMED_R_10-11.png?itok=cLZaa7ia",
         "https://ufc.com/images/styles/teaser/s3/2025-10/USMAN_MOHAMMED_10-11.png?h=a30e7339&itok=cQhORiqD"
+      ]
+    },
+    {
+      "name": "Kamaru Usman",
+      "slug": "kamaru-usman",
+      "profileUrl": "https://www.ufc.com/athlete/kamaru-usman",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/USMAN_KAMARU_R_07-18.png?itok=rESacxuF",
+        "https://ufc.com/images/styles/teaser/s3/2026-07/USMAN_KAMARU_07-18.png?h=a30e7339&itok=KSOJ8a8M"
       ]
     },
     {
@@ -24854,8 +24884,8 @@
     },
     {
       "name": "Genaro Valdez",
-      "slug": "mark-shtrigl-0",
-      "profileUrl": "https://www.ufc.com/athlete/mark-shtrigl-0",
+      "slug": "genaro-valdez",
+      "profileUrl": "https://www.ufc.com/athlete/genaro-valdez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-07/VALDEZ_GENARO_R_07-15.png?itok=RJYC8xCa",
         "https://ufc.com/images/styles/teaser/s3/2023-07/VALDEZ_GENARO_07-15.png?h=a30e7339&itok=IvHPKPJ6"
@@ -24960,8 +24990,8 @@
     },
     {
       "name": "Cameron VanCamp",
-      "slug": "kameron-vankamp",
-      "profileUrl": "https://www.ufc.com/athlete/kameron-vankamp",
+      "slug": "cameron-vancamp",
+      "profileUrl": "https://www.ufc.com/athlete/cameron-vancamp",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2021-11/84794%252Fprofile-galery%252Ffullbodyright-picture%252FVANCAMP_CAMERON_R_09-18.png?itok=LmRi0Ngw",
         "https://ufc.com/images/styles/teaser/s3/2021-11/84794%252Fprofile-galery%252Fprofile-picture%252FVANCAMP_CAMERON_09-18.png?h=a30e7339&itok=Ypjui36m"
@@ -25097,7 +25127,7 @@
     {
       "name": "Cain Velasquez",
       "slug": "cain-velasquez",
-      "profileUrl": "https://www.ufc.com/athlete/cain-velasquez",
+      "profileUrl": "https://www.ufc.com/index%2Ephp/athlete/cain-velasquez",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/ufc-fighter-container/67538/profile-galery/fullbodyright-picture/VELASQUEZ_CAIN_R.png?VersionId=p.g51ZlwNckf0SKXs_jchM95yUO4wHua&itok=p4X5-fEq",
         "https://ufc.com/images/styles/teaser/s3/image/ufc-fighter-container/67538/profile-galery/profile-picture/VELASQUEZ_CAIN.png?VersionId=g8e9uEmiom2Il6tNBL4BfVHxp1m03RWK&itok=HySg1OUv"
@@ -25120,8 +25150,8 @@
     },
     {
       "name": "Karlos Vemola",
-      "slug": "karlos-vemola",
-      "profileUrl": "https://www.ufc.com/athlete/karlos-vemola",
+      "slug": "kamaru-usman-0",
+      "profileUrl": "https://www.ufc.com/athlete/kamaru-usman-0",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Karlos_Vemola/KarlosVemola_Headshot.png?VersionId=iAs5xTjYPtAC1TWhQVE06XmQ3X6RunBb&itok=VD9ttUZe"
       ]
@@ -25160,21 +25190,21 @@
       ]
     },
     {
-      "name": "Marlon Vera",
-      "slug": "marlon-vera",
-      "profileUrl": "https://www.ufc.com/athlete/marlon-vera",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/VERA_MARLON_R_03-09.png?itok=6sKJdF2X",
-        "https://ufc.com/images/styles/teaser/s3/2026-09/VERA_MARLON_09-19.png?h=a30e7339&itok=kEb7aidG"
-      ]
-    },
-    {
       "name": "Carlos Vera",
       "slug": "carlos-vera",
       "profileUrl": "https://www.ufc.com/athlete/carlos-vera",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/VERA_CARLOS_R_02-17.png?itok=rlmE6uMP",
         "https://ufc.com/images/styles/teaser/s3/2025-03/VERA_CARLOS_03-15.png?h=a30e7339&itok=Ke9wNN3h"
+      ]
+    },
+    {
+      "name": "Marlon Vera",
+      "slug": "marlon-vera",
+      "profileUrl": "https://www.ufc.com/athlete/marlon-vera",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/VERA_MARLON_R_03-09.png?itok=6sKJdF2X",
+        "https://ufc.com/images/styles/teaser/s3/2026-09/VERA_MARLON_09-19.png?h=a30e7339&itok=kEb7aidG"
       ]
     },
     {
@@ -25488,24 +25518,6 @@
       ]
     },
     {
-      "name": "Johnny Walker",
-      "slug": "johnny-walker",
-      "profileUrl": "https://www.ufc.com/athlete/johnny-walker",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/WALKER_JOHNNY_R_11-07.png?itok=brgNu9NT",
-        "https://ufc.com/images/styles/teaser/s3/2026-11/WALKER_JOHNNY_11-07.png?h=a30e7339&itok=uWJ5GUc5"
-      ]
-    },
-    {
-      "name": "Valter Walker",
-      "slug": "valter-walker",
-      "profileUrl": "https://www.ufc.com/athlete/valter-walker",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/WALKER_VALTER_R_07-12.png?itok=tjbhlac6",
-        "https://ufc.com/images/styles/teaser/s3/2026-07/WALKER_VALTER_07-25.png?h=a30e7339&itok=odETlHxV"
-      ]
-    },
-    {
       "name": "Julius Walker",
       "slug": "julius-walker",
       "profileUrl": "https://www.ufc.com/athlete/julius-walker",
@@ -25529,6 +25541,24 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/WALKER_BROGAN_R_10-04.png?itok=dGqaxjGc",
         "https://ufc.com/images/styles/teaser/s3/2025-10/WALKER_BROGAN_10-04.png?h=a30e7339&itok=zRtSj3pu"
+      ]
+    },
+    {
+      "name": "Valter Walker",
+      "slug": "valter-walker",
+      "profileUrl": "https://www.ufc.com/athlete/valter-walker",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/WALKER_VALTER_R_07-12.png?itok=tjbhlac6",
+        "https://ufc.com/images/styles/teaser/s3/2026-07/WALKER_VALTER_07-25.png?h=a30e7339&itok=odETlHxV"
+      ]
+    },
+    {
+      "name": "Johnny Walker",
+      "slug": "johnny-walker",
+      "profileUrl": "https://www.ufc.com/athlete/johnny-walker",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/WALKER_JOHNNY_R_11-07.png?itok=brgNu9NT",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/WALKER_JOHNNY_11-07.png?h=a30e7339&itok=uWJ5GUc5"
       ]
     },
     {
@@ -25732,8 +25762,8 @@
     },
     {
       "name": "Darian Weeks",
-      "slug": "derian-uiks",
-      "profileUrl": "https://www.ufc.com/athlete/derian-uiks",
+      "slug": "darian-weeks",
+      "profileUrl": "https://www.ufc.com/athlete/darian-weeks",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/2502eddf-aacc-492c-b0c3-a048727b7dab%252FWEEKS_DARIAN_R_12-04.png?itok=1rNdZHvM",
         "https://ufc.com/images/styles/teaser/s3/2021-12/71803%252Fprofile-galery%252Fprofile-picture%252FWEEKS_DARIAN_12-04.png?h=a30e7339&itok=20K33vDn"
@@ -25790,7 +25820,7 @@
       "profileUrl": "https://www.ufc.com/athlete/malcolm-wellmaker",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/WELLMAKER_MALCOM_L_06-14.png?itok=ovBwsviT",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/WELLMAKER_MALCOM_10-10.png?h=a30e7339&itok=Ii0PSSdV"
+        "https://ufc.com/images/styles/teaser/s3/2026-12/WELLMAKER_MALCOM_12-12.png?h=a30e7339&itok=TeiKt5Xk"
       ]
     },
     {
@@ -25858,8 +25888,8 @@
     },
     {
       "name": "Patrik White",
-      "slug": "patrik-uayt",
-      "profileUrl": "https://www.ufc.com/athlete/patrik-uayt",
+      "slug": "patrik-white",
+      "profileUrl": "https://www.ufc.com/athlete/patrik-white",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-10/71833%252Fprofile-galery%252Fprofile-picture%252FWHITE_PATRIK.png?h=a30e7339&itok=LBq59hAt"
       ]
@@ -26000,15 +26030,6 @@
       ]
     },
     {
-      "name": "Khaos Williams",
-      "slug": "khaos-williams",
-      "profileUrl": "https://www.ufc.com/athlete/khaos-williams",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WILLIAMS_KHAOS_R_10-03.png?itok=ynsCp2mN",
-        "https://ufc.com/images/styles/teaser/s3/2026-10/WILLIAMS_KHAOS_10-03.png?h=a30e7339&itok=Y2ogSrfV"
-      ]
-    },
-    {
       "name": "Tim Williams",
       "slug": "tim-williams",
       "profileUrl": "https://www.ufc.com/athlete/tim-williams",
@@ -26054,6 +26075,15 @@
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/WILLIAMS_KARL_R_08-10.png?itok=q1gFrHD5",
         "https://ufc.com/images/styles/teaser/s3/2024-08/WILLIAMS_KARL_08-10.png?h=a30e7339&itok=FflY6o39"
+      ]
+    },
+    {
+      "name": "Khaos Williams",
+      "slug": "khaos-williams",
+      "profileUrl": "https://www.ufc.com/athlete/khaos-williams",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WILLIAMS_KHAOS_R_10-03.png?itok=ynsCp2mN",
+        "https://ufc.com/images/styles/teaser/s3/2026-10/WILLIAMS_KHAOS_10-03.png?h=a30e7339&itok=Y2ogSrfV"
       ]
     },
     {
@@ -26278,6 +26308,15 @@
       ]
     },
     {
+      "name": "Yan Xiaonan",
+      "slug": "yan-xiaonan",
+      "profileUrl": "https://www.ufc.com/athlete/yan-xiaonan",
+      "images": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/XIAONAN_YAN_R_04-13.png?itok=kWuZPifO",
+        "https://ufc.com/images/styles/teaser/s3/2026-08/XIAONAN_YAN_08-29.png?h=a30e7339&itok=LtovNVvo"
+      ]
+    },
+    {
       "name": "Song Yadong",
       "slug": "song-yadong",
       "profileUrl": "https://www.ufc.com/athlete/song-yadong",
@@ -26358,29 +26397,20 @@
       "images": []
     },
     {
+      "name": "Qihui Yan",
+      "slug": "qihui-yan",
+      "profileUrl": "https://www.ufc.com/athlete/qihui-yan",
+      "images": [
+        "https://ufc.com/images/styles/teaser/s3/2023-02/a27e3968-f324-45f2-8fff-1f3a491c4a5c%252FQIHUI_YAN.png?h=a30e7339&itok=4N70Q0If"
+      ]
+    },
+    {
       "name": "Petr Yan",
       "slug": "petr-yan",
       "profileUrl": "https://www.ufc.com/athlete/petr-yan",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/YAN_PETR_R_BELT_04-09.png?itok=AElW3c3h",
         "https://ufc.com/images/styles/teaser/s3/2026-10/YAN_PETR_BELT_10-24.png?h=a30e7339&itok=Uzc66DJD"
-      ]
-    },
-    {
-      "name": "Yan Xiaonan",
-      "slug": "yan-xiaonan",
-      "profileUrl": "https://www.ufc.com/athlete/yan-xiaonan",
-      "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/XIAONAN_YAN_R_04-13.png?itok=kWuZPifO",
-        "https://ufc.com/images/styles/teaser/s3/2026-08/XIAONAN_YAN_08-29.png?h=a30e7339&itok=LtovNVvo"
-      ]
-    },
-    {
-      "name": "Qihui Yan",
-      "slug": "kikhui-yan",
-      "profileUrl": "https://www.ufc.com/athlete/kikhui-yan",
-      "images": [
-        "https://ufc.com/images/styles/teaser/s3/2023-02/a27e3968-f324-45f2-8fff-1f3a491c4a5c%252FQIHUI_YAN.png?h=a30e7339&itok=4N70Q0If"
       ]
     },
     {
@@ -26433,8 +26463,8 @@
       "slug": "john-yannis",
       "profileUrl": "https://www.ufc.com/athlete/john-yannis",
       "images": [
-        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/YANNIS_JOHN_R_06-06.png?itok=JnB7fomQ",
-        "https://ufc.com/images/styles/teaser/s3/2026-06/YANNIS_JOHN_06-06.png?h=a30e7339&itok=t1JyqoaS"
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/YANNIS_JOHN_R_12-12.png?itok=y8C0i1mm",
+        "https://ufc.com/images/styles/teaser/s3/2026-12/YANNIS_JOHN_12-12.png?h=a30e7339&itok=vXH8qBP6"
       ]
     },
     {
@@ -26536,6 +26566,14 @@
       ]
     },
     {
+      "name": "Shoaib Yousaf",
+      "slug": "shoaib-yousaf",
+      "profileUrl": "https://www.ufc.com/athlete/shoaib-yousaf",
+      "images": [
+        "https://ufc.com/images/styles/teaser/s3/2026-11/YOUSAF_SHOAIB_11-21.png?h=a30e7339&itok=De9R5rsa"
+      ]
+    },
+    {
       "name": "Besam Yousef",
       "slug": "besam-yousef",
       "profileUrl": "https://www.ufc.com/athlete/besam-yousef",
@@ -26569,7 +26607,7 @@
     {
       "name": "Luke Zachrich",
       "slug": "luke-zachrich",
-      "profileUrl": "https://www.ufc.com/athlete/luke-zachrich",
+      "profileUrl": "https://www.ufc.com/index%2Ephp/athlete/luke-zachrich",
       "images": [
         "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2022-03/3744d3c5-3b11-4e73-a25f-6911e0b1e209%252FLuke-Zachrich_480475_RightFullBodyImage.png?itok=GMiKV8JQ",
         "https://ufc.com/images/styles/teaser/s3/image/fighter_images/Luke_Zachrich/LukeZachrich_Headshot.png?VersionId=8FXdrcLAjtenPS2x9JiX7_YFYx8ZTRhF&itok=YvaxrnU7"
@@ -26720,8 +26758,8 @@
     },
     {
       "name": "Shang Zhifa",
-      "slug": "filipe-lins-0",
-      "profileUrl": "https://www.ufc.com/athlete/filipe-lins-0",
+      "slug": "shang-zhifa",
+      "profileUrl": "https://www.ufc.com/athlete/shang-zhifa",
       "images": [
         "https://ufc.com/images/styles/teaser/s3/2021-11/71821%252Fprofile-galery%252Fprofile-picture%252FZHIFA_SHANG.png?h=a30e7339&itok=BDb4tWQd"
       ]

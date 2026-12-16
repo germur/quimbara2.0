@@ -81,7 +81,7 @@
     "f1": "Yair Rodríguez",
     "f2": "Steve Garcia",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-    "checkedAt": "2026-12-16T05:40:29.753Z",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
     "segments": [
       {
         "kind": "prelims",
@@ -99,7 +99,7 @@
     "f1": "Gabriel Bonfim",
     "f2": "Sean Brady",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-    "checkedAt": "2026-12-16T05:40:29.753Z",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
     "segments": [
       {
         "kind": "prelims",
@@ -117,7 +117,7 @@
     "f1": "Joshua Van",
     "f2": "Manel Kape",
     "sourceUrl": "https://www.ufc.com/event/ufc-336",
-    "checkedAt": "2026-12-16T05:40:29.753Z",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
     "segments": [
       {
         "kind": "early",
@@ -139,7 +139,7 @@
     "f1": "Quillan Salkilld",
     "f2": "Benoît Saint Denis",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-    "checkedAt": "2026-12-16T05:40:29.753Z",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
     "segments": [
       {
         "kind": "prelims",
@@ -157,7 +157,7 @@
     "f1": "Joe Pyfer",
     "f2": "Bo Nickal",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-    "checkedAt": "2026-12-16T05:40:29.753Z",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
     "segments": [
       {
         "kind": "prelims",
@@ -166,6 +166,24 @@
       {
         "kind": "main",
         "startUTC": "2027-02-14T01:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "eventId": "ufc-337-2027-02-20",
+    "date": "2027-02-20",
+    "f1": "Strickland",
+    "f2": "Imavov 2",
+    "sourceUrl": "https://www.ufc.com/event/ufc-337",
+    "checkedAt": "2026-12-16T20:53:31.032Z",
+    "segments": [
+      {
+        "kind": "prelims",
+        "startUTC": "2027-02-20T23:00:00.000Z"
+      },
+      {
+        "kind": "main",
+        "startUTC": "2027-02-21T01:00:00.000Z"
       }
     ]
   }

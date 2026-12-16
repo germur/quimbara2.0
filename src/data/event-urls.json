@@ -380,6 +380,30 @@
       "aliases": [
         "ufc-fight-night-2027-01-01"
       ]
+    },
+    {
+      "id": "ufc-338-2027-03-13",
+      "primarySlug": "ufc-338-2027-03-13",
+      "slug": "ufc-338-2027-03-13",
+      "aliases": [
+        "ufc-338-2027-03-13"
+      ]
+    },
+    {
+      "id": "ufc-fight-night-302-2027-03-20",
+      "primarySlug": "ufc-fight-night-302-2027-03-20",
+      "slug": "ufc-fight-night-302-2027-03-20",
+      "aliases": [
+        "ufc-fight-night-302-2027-03-20"
+      ]
+    },
+    {
+      "id": "ufc-fight-night-303-2027-03-28",
+      "primarySlug": "ufc-fight-night-303-2027-03-28",
+      "slug": "ufc-fight-night-303-2027-03-28",
+      "aliases": [
+        "ufc-fight-night-303-2027-03-28"
+      ]
     }
   ]
 }

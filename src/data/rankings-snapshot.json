@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T05:38:43.081Z",
+  "checkedAt": "2026-12-16T20:51:39.368Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -11,20 +11,20 @@
       "slug": "joshua-van"
     },
     {
-      "name": "Alexandre Pantoja",
-      "rank": "1",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/alexandre-pantoja",
-      "sourceSlug": "alexandre-pantoja",
-      "slug": "alexandre-pantoja"
-    },
-    {
       "name": "Manel Kape",
       "rank": "1",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/manel-kape",
       "sourceSlug": "manel-kape",
       "slug": "manel-kape"
+    },
+    {
+      "name": "Alexandre Pantoja",
+      "rank": "1",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/alexandre-pantoja",
+      "sourceSlug": "alexandre-pantoja",
+      "slug": "alexandre-pantoja"
     },
     {
       "name": "Brandon Royval",
@@ -99,20 +99,20 @@
       "slug": "tim-elliott"
     },
     {
-      "name": "Sumudaerji",
-      "rank": "12",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/su-mudaerji",
-      "sourceSlug": "su-mudaerji",
-      "slug": "sumudaerji"
-    },
-    {
       "name": "Steve Erceg",
       "rank": "12",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/steve-erceg",
       "sourceSlug": "steve-erceg",
       "slug": "steve-erceg"
+    },
+    {
+      "name": "Sumudaerji",
+      "rank": "12",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/su-mudaerji",
+      "sourceSlug": "su-mudaerji",
+      "slug": "sumudaerji"
     },
     {
       "name": "Charles Johnson",
@@ -227,20 +227,20 @@
       "slug": "marlon-vera"
     },
     {
-      "name": "Deiveson Figueiredo",
-      "rank": "12",
-      "div": "Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
-      "sourceSlug": "deiveson-figueiredo",
-      "slug": "deiveson-figueiredo"
-    },
-    {
       "name": "Marcus McGhee",
       "rank": "12",
       "div": "Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
       "sourceSlug": "marcus-mcghee",
       "slug": "marcus-mcghee"
+    },
+    {
+      "name": "Deiveson Figueiredo",
+      "rank": "12",
+      "div": "Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
+      "sourceSlug": "deiveson-figueiredo",
+      "slug": "deiveson-figueiredo"
     },
     {
       "name": "Raoni Barcelos",

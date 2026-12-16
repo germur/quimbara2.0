@@ -3867,19 +3867,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-16T05:40:29.004Z",
+    "cardCheckedAt": "2026-12-16T20:53:30.393Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-22T19:09:59.167Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-23T23:31:08.394Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4069,6 +4059,17 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-16T20:53:30.393Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos",
+          "Jackson McVey vs. Douglas da Lapa"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4080,7 +4081,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-16T05:40:29.004Z",
+    "scheduleCheckedAt": "2026-12-16T20:53:30.393Z",
     "cardSupplement": null
   },
   {
@@ -4251,7 +4252,7 @@
         "f2Id": "melissa-mullins"
       }
     ],
-    "cardCheckedAt": "2026-12-16T05:40:29.156Z",
+    "cardCheckedAt": "2026-12-16T20:53:30.513Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4309,6 +4310,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-16T20:53:30.513Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4320,7 +4329,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-16T05:40:29.156Z",
+    "scheduleCheckedAt": "2026-12-16T20:53:30.513Z",
     "cardSupplement": null
   },
   {
@@ -4454,7 +4463,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-16T05:40:29.275Z",
+    "cardCheckedAt": "2026-12-16T20:53:30.619Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4478,7 +4487,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-16T05:40:29.275Z"
+    "scheduleCheckedAt": "2026-12-16T20:53:30.619Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4689,7 +4698,7 @@
         "f2Id": "jimmy-crute"
       }
     ],
-    "cardCheckedAt": "2026-12-16T05:40:29.521Z",
+    "cardCheckedAt": "2026-12-16T20:53:30.841Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4719,7 +4728,7 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-16T05:40:29.521Z"
+    "scheduleCheckedAt": "2026-12-16T20:53:30.841Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
@@ -4782,7 +4791,9 @@
         "order": 3,
         "sourceStartUTC": "2027-02-14T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "wang-cong",
+        "f2Id": "manon-fiorot"
       },
       {
         "f1": "Mitch Raposo",
@@ -4837,7 +4848,7 @@
         "f2Id": "manolo-zecchini"
       }
     ],
-    "cardCheckedAt": "2026-12-16T05:40:29.639Z",
+    "cardCheckedAt": "2026-12-16T20:53:30.919Z",
     "cardSource": "ESPN",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
@@ -4849,7 +4860,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-02-13T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
-    "scheduleCheckedAt": "2026-12-16T05:40:29.639Z",
+    "scheduleCheckedAt": "2026-12-16T20:53:30.919Z",
     "cardHistory": [
       {
         "checkedAt": "2026-12-16T05:40:29.639Z",
@@ -4914,6 +4925,32 @@
     "status": "upcoming"
   },
   {
+    "slug": "ufc-338-2027-03-13",
+    "name": "UFC 338",
+    "main": "TBD",
+    "loc": "Anaheim, California, U.S.",
+    "date": "2027-03-13",
+    "dateLabel": "13 mar 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "upcoming"
+  },
+  {
+    "slug": "ufc-fight-night-302-2027-03-20",
+    "name": "UFC Fight Night 302",
+    "main": "TBD",
+    "loc": "London, England",
+    "date": "2027-03-20",
+    "dateLabel": "20 mar 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "upcoming"
+  },
+  {
     "slug": "ufc-fight-night-302-2027-03-27",
     "name": "UFC Fight Night 302",
     "main": "TBD",
@@ -4929,6 +4966,19 @@
   {
     "slug": "ufc-fight-night-302-2027-03-28",
     "name": "UFC Fight Night 302",
+    "main": "TBD",
+    "loc": "Nagoya, Japan",
+    "date": "2027-03-28",
+    "dateLabel": "28 mar 2027",
+    "f1": "TBD",
+    "f1img": "",
+    "f2": "TBD",
+    "f2img": "",
+    "status": "unconfirmed"
+  },
+  {
+    "slug": "ufc-fight-night-303-2027-03-28",
+    "name": "UFC Fight Night 303",
     "main": "TBD",
     "loc": "Nagoya, Japan",
     "date": "2027-03-28",

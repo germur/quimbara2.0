@@ -41,5 +41,22 @@
       "imageUrl": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/NELSON_CAM_R_08-29.png?itok=Ab4vpdkS",
       "checkedAt": "2026-12-01T01:19:22.703Z"
     }
+  },
+  {
+    "name": "John Mitchell",
+    "slug": "john-mitchell",
+    "img": "/fighters/john-mitchell.webp",
+    "photoSource": {
+      "profileUrl": "https://www.ufc.com/athlete/john-mitchell",
+      "provider": "UFC",
+      "athleteName": "John Mitchell",
+      "athleteSlug": "john-mitchell",
+      "sourceImages": [
+        "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MITCHELL_JOHN_R_11-21.png?itok=n39eRPif",
+        "https://ufc.com/images/styles/teaser/s3/2026-11/MITCHELL_JOHN_11-21.png?h=a30e7339&itok=x78ie7jV"
+      ],
+      "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MITCHELL_JOHN_R_11-21.png?itok=n39eRPif",
+      "checkedAt": "2026-12-16T20:58:44.029Z"
+    }
   }
 ]
