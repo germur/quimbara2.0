@@ -58,5 +58,21 @@
       "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/MITCHELL_JOHN_R_11-21.png?itok=n39eRPif",
       "checkedAt": "2026-12-16T20:58:44.029Z"
     }
+  },
+  {
+    "name": "Ben Johnston",
+    "slug": "benjamin-johnston",
+    "img": "/fighters/benjamin-johnston.webp",
+    "photoSource": {
+      "profileUrl": "https://www.ufc.com/athlete/benjamin-johnston",
+      "provider": "UFC",
+      "athleteName": "Ben Johnston",
+      "athleteSlug": "benjamin-johnston",
+      "sourceImages": [
+        "https://ufc.com/images/styles/teaser/s3/2026-04/JOHNSTON_BEN_05-02.png?h=a30e7339&itok=47g8Ck_c"
+      ],
+      "imageUrl": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-04/JOHNSTON_BEN_L_05-02.png?itok=dSuEYe94",
+      "checkedAt": "2026-12-23T13:26:46.942Z"
+    }
   }
 ]

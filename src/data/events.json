@@ -180,19 +180,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-16T20:53:30.393Z",
+    "cardCheckedAt": "2026-12-23T13:24:37.421Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-23T23:31:08.394Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-24T22:01:11.536Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -383,6 +373,16 @@
           "Carlos Diego Ferreira vs. MarQuel Mederos",
           "Jackson McVey vs. Douglas da Lapa"
         ]
+      },
+      {
+        "checkedAt": "2026-12-23T13:24:37.421Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -394,7 +394,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-16T20:53:30.393Z",
+    "scheduleCheckedAt": "2026-12-23T13:24:37.421Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -402,14 +402,14 @@
   {
     "slug": "ufc-fight-night-2027-01-23",
     "name": "UFC Fight Night",
-    "main": "Gabriel Bonfim vs. Sean Brady",
+    "main": "Sean Brady vs. Gabriel Bonfim",
     "loc": "Las Vegas, Nevada, U.S.",
     "date": "2027-01-23",
     "dateLabel": "23 ene 2027",
-    "f1": "Gabriel Bonfim",
-    "f1img": "/fighters/gabriel-bonfim.png",
-    "f2": "Sean Brady",
-    "f2img": "/fighters/sean-brady.png",
+    "f1": "Sean Brady",
+    "f1img": "/fighters/sean-brady.png",
+    "f2": "Gabriel Bonfim",
+    "f2img": "/fighters/gabriel-bonfim.png",
     "status": "upcoming",
     "fightCard": [
       {
@@ -552,9 +552,22 @@
         "segmentInferred": true,
         "f1Id": "smilla-sundell",
         "f2Id": "melissa-mullins"
+      },
+      {
+        "f1": "Damian Piwowarczyk",
+        "f2": "Felipe Franco",
+        "sourceFightId": "401945366",
+        "weightClass": "Light Heavyweight",
+        "bout": "prelim",
+        "order": 11,
+        "sourceStartUTC": "2027-01-23T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "damian-piwowarczyk",
+        "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-16T20:53:30.513Z",
+    "cardCheckedAt": "2026-12-23T13:24:37.519Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -620,6 +633,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-23T13:24:37.519Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -631,7 +652,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-16T20:53:30.513Z",
+    "scheduleCheckedAt": "2026-12-23T13:24:37.519Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -767,7 +788,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-16T20:53:30.619Z",
+    "cardCheckedAt": "2026-12-23T13:24:37.571Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -791,7 +812,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-16T20:53:30.619Z",
+    "scheduleCheckedAt": "2026-12-23T13:24:37.571Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }

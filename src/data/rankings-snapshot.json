@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T20:51:39.368Z",
+  "checkedAt": "2026-12-23T13:22:53.122Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "Alexandre Pantoja",
-      "rank": "1",
+      "rank": "2",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/alexandre-pantoja",
       "sourceSlug": "alexandre-pantoja",
@@ -59,20 +59,20 @@
       "slug": "loneer-kavanagh"
     },
     {
-      "name": "Asu Almabayev",
-      "rank": "7",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/asu-almabayev",
-      "sourceSlug": "asu-almabayev",
-      "slug": "asu-almabayev"
-    },
-    {
       "name": "Brandon Moreno",
-      "rank": "8",
+      "rank": "7",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/brandon-moreno",
       "sourceSlug": "brandon-moreno",
       "slug": "brandon-moreno"
+    },
+    {
+      "name": "Asu Almabayev",
+      "rank": "8",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/asu-almabayev",
+      "sourceSlug": "asu-almabayev",
+      "slug": "asu-almabayev"
     },
     {
       "name": "Amir Albazi",
@@ -108,27 +108,27 @@
     },
     {
       "name": "Sumudaerji",
-      "rank": "12",
+      "rank": "13",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/su-mudaerji",
       "sourceSlug": "su-mudaerji",
       "slug": "sumudaerji"
     },
     {
-      "name": "Charles Johnson",
-      "rank": "14",
-      "div": "Flyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/charles-johnson",
-      "sourceSlug": "charles-johnson",
-      "slug": "charles-johnson"
-    },
-    {
       "name": "Tagir Ulanbekov",
-      "rank": "15",
+      "rank": "14",
       "div": "Flyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/tagir-ulanbekov",
       "sourceSlug": "tagir-ulanbekov",
       "slug": "tagir-ulanbekov"
+    },
+    {
+      "name": "Alex Perez",
+      "rank": "15",
+      "div": "Flyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/alex-perez",
+      "sourceSlug": "alex-perez",
+      "slug": "alex-perez"
     },
     {
       "name": "Petr Yan",
@@ -227,20 +227,20 @@
       "slug": "marlon-vera"
     },
     {
-      "name": "Marcus McGhee",
-      "rank": "12",
-      "div": "Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
-      "sourceSlug": "marcus-mcghee",
-      "slug": "marcus-mcghee"
-    },
-    {
       "name": "Deiveson Figueiredo",
       "rank": "12",
       "div": "Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
       "sourceSlug": "deiveson-figueiredo",
       "slug": "deiveson-figueiredo"
+    },
+    {
+      "name": "Marcus McGhee",
+      "rank": "12",
+      "div": "Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
+      "sourceSlug": "marcus-mcghee",
+      "slug": "marcus-mcghee"
     },
     {
       "name": "Raoni Barcelos",
@@ -276,7 +276,7 @@
     },
     {
       "name": "Diego Lopes",
-      "rank": "1",
+      "rank": "2",
       "div": "Featherweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/diego-lopes",
       "sourceSlug": "diego-lopes",
@@ -419,12 +419,12 @@
       "slug": "charles-oliveira"
     },
     {
-      "name": "Max Holloway",
+      "name": "Diego Lopes",
       "rank": "4",
       "div": "Lightweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/max-holloway",
-      "sourceSlug": "max-holloway",
-      "slug": "max-holloway"
+      "ufcProfileUrl": "https://www.ufc.com/athlete/diego-lopes",
+      "sourceSlug": "diego-lopes",
+      "slug": "diego-lopes"
     },
     {
       "name": "Paddy Pimblett",
@@ -435,8 +435,16 @@
       "slug": "paddy-pimblett"
     },
     {
-      "name": "Benoît Saint Denis",
+      "name": "Max Holloway",
       "rank": "6",
+      "div": "Lightweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/max-holloway",
+      "sourceSlug": "max-holloway",
+      "slug": "max-holloway"
+    },
+    {
+      "name": "Benoît Saint Denis",
+      "rank": "7",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/benoit-saint-denis",
       "sourceSlug": "benoit-saint-denis",
@@ -444,7 +452,7 @@
     },
     {
       "name": "Quillan Salkilld",
-      "rank": "7",
+      "rank": "8",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/quillan-salkilld",
       "sourceSlug": "quillan-salkilld",
@@ -452,7 +460,7 @@
     },
     {
       "name": "Mauricio Ruffy",
-      "rank": "8",
+      "rank": "9",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/mauricio-ruffy",
       "sourceSlug": "mauricio-ruffy",
@@ -460,7 +468,7 @@
     },
     {
       "name": "Salahdine Parnasse",
-      "rank": "9",
+      "rank": "10",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/salahdine-parnasse",
       "sourceSlug": "salahdine-parnasse",
@@ -468,19 +476,11 @@
     },
     {
       "name": "Mateusz Gamrot",
-      "rank": "10",
+      "rank": "11",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/mateusz-gamrot",
       "sourceSlug": "mateusz-gamrot",
       "slug": "mateusz-gamrot"
-    },
-    {
-      "name": "Rafael Fiziev",
-      "rank": "11",
-      "div": "Lightweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/rafael-fiziev",
-      "sourceSlug": "rafael-fiziev",
-      "slug": "rafael-fiziev"
     },
     {
       "name": "Tom Nolan",
@@ -491,12 +491,12 @@
       "slug": "tom-nolan"
     },
     {
-      "name": "Renato Moicano",
+      "name": "Rafael Fiziev",
       "rank": "13",
       "div": "Lightweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/renato-moicano",
-      "sourceSlug": "renato-moicano",
-      "slug": "renato-moicano"
+      "ufcProfileUrl": "https://www.ufc.com/athlete/rafael-fiziev",
+      "sourceSlug": "rafael-fiziev",
+      "slug": "rafael-fiziev"
     },
     {
       "name": "Dan Hooker",
@@ -507,12 +507,12 @@
       "slug": "dan-hooker"
     },
     {
-      "name": "Grant Dawson",
+      "name": "Renato Moicano",
       "rank": "15",
       "div": "Lightweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/grant-dawson",
-      "sourceSlug": "grant-dawson",
-      "slug": "grant-dawson"
+      "ufcProfileUrl": "https://www.ufc.com/athlete/renato-moicano",
+      "sourceSlug": "renato-moicano",
+      "slug": "renato-moicano"
     },
     {
       "name": "Islam Makhachev",
@@ -923,12 +923,12 @@
       "slug": "alexander-volkov"
     },
     {
-      "name": "Sergei Pavlovich",
+      "name": "Alex Pereira",
       "rank": "3",
       "div": "Heavyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/sergei-pavlovich",
-      "sourceSlug": "sergei-pavlovich",
-      "slug": "sergei-pavlovich"
+      "ufcProfileUrl": "https://www.ufc.com/athlete/alex-pereira",
+      "sourceSlug": "alex-pereira",
+      "slug": "alex-pereira"
     },
     {
       "name": "Josh Hokit",
@@ -939,8 +939,16 @@
       "slug": "josh-hokit"
     },
     {
-      "name": "Curtis Blaydes",
+      "name": "Sergei Pavlovich",
       "rank": "5",
+      "div": "Heavyweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/sergei-pavlovich",
+      "sourceSlug": "sergei-pavlovich",
+      "slug": "sergei-pavlovich"
+    },
+    {
+      "name": "Curtis Blaydes",
+      "rank": "6",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/curtis-blaydes",
       "sourceSlug": "curtis-blaydes",
@@ -948,7 +956,7 @@
     },
     {
       "name": "Johnny Walker",
-      "rank": "6",
+      "rank": "7",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/johnny-walker",
       "sourceSlug": "johnny-walker",
@@ -956,7 +964,7 @@
     },
     {
       "name": "Rizvan Kuniev",
-      "rank": "7",
+      "rank": "8",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/rizvan-kuniev",
       "sourceSlug": "rizvan-kuniev",
@@ -964,7 +972,7 @@
     },
     {
       "name": "Waldo Cortes Acosta",
-      "rank": "8",
+      "rank": "9",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/waldo-cortes-acosta",
       "sourceSlug": "waldo-cortes-acosta",
@@ -972,7 +980,7 @@
     },
     {
       "name": "Vitor Petrino",
-      "rank": "9",
+      "rank": "10",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/vitor-petrino",
       "sourceSlug": "vitor-petrino",
@@ -980,7 +988,7 @@
     },
     {
       "name": "Serghei Spivac",
-      "rank": "10",
+      "rank": "11",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/serghei-spivac",
       "sourceSlug": "serghei-spivac",
@@ -988,7 +996,7 @@
     },
     {
       "name": "Ante Delija",
-      "rank": "11",
+      "rank": "12",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/ante-delija",
       "sourceSlug": "ante-delija",
@@ -996,7 +1004,7 @@
     },
     {
       "name": "Valter Walker",
-      "rank": "12",
+      "rank": "13",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/valter-walker",
       "sourceSlug": "valter-walker",
@@ -1004,7 +1012,7 @@
     },
     {
       "name": "Tyrell Fortune",
-      "rank": "13",
+      "rank": "14",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/tyrell-fortune",
       "sourceSlug": "tyrell-fortune",
@@ -1012,19 +1020,11 @@
     },
     {
       "name": "Derrick Lewis",
-      "rank": "14",
+      "rank": "15",
       "div": "Heavyweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/derrick-lewis",
       "sourceSlug": "derrick-lewis",
       "slug": "derrick-lewis"
-    },
-    {
-      "name": "Aleksandar Rakić",
-      "rank": "15",
-      "div": "Heavyweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/aleksandar-rakic",
-      "sourceSlug": "aleksandar-rakic",
-      "slug": "aleksandar-rakic"
     },
     {
       "name": "Mackenzie Dern",
@@ -1123,20 +1123,20 @@
       "slug": "jessica-andrade"
     },
     {
-      "name": "Amanda Ribas",
-      "rank": "12",
-      "div": "Women's Strawweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/amanda-ribas",
-      "sourceSlug": "amanda-ribas",
-      "slug": "amanda-ribas"
-    },
-    {
       "name": "Piera Rodriguez",
-      "rank": "13",
+      "rank": "12",
       "div": "Women's Strawweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/piera-rodriguez",
       "sourceSlug": "piera-rodriguez",
       "slug": "piera-rodriguez"
+    },
+    {
+      "name": "Amanda Ribas",
+      "rank": "13",
+      "div": "Women's Strawweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/amanda-ribas",
+      "sourceSlug": "amanda-ribas",
+      "slug": "amanda-ribas"
     },
     {
       "name": "Angela Hill",
@@ -1308,7 +1308,7 @@
     },
     {
       "name": "Julianna Peña",
-      "rank": "2",
+      "rank": "3",
       "div": "Women's Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/julianna-pena",
       "sourceSlug": "julianna-pena",
@@ -1347,20 +1347,20 @@
       "slug": "bia-mesquita"
     },
     {
-      "name": "Raquel Pennington",
+      "name": "Michelle Montague",
       "rank": "8",
+      "div": "Women's Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/michelle-montague",
+      "sourceSlug": "michelle-montague",
+      "slug": "michelle-montague"
+    },
+    {
+      "name": "Raquel Pennington",
+      "rank": "9",
       "div": "Women's Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/raquel-pennington",
       "sourceSlug": "raquel-pennington",
       "slug": "raquel-pennington"
-    },
-    {
-      "name": "Jacqueline Cavalcanti",
-      "rank": "9",
-      "div": "Women's Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-      "sourceSlug": "jacqueline-cavalcanti",
-      "slug": "jacqueline-cavalcanti"
     },
     {
       "name": "Karol Rosa",
@@ -1371,12 +1371,12 @@
       "slug": "karol-rosa"
     },
     {
-      "name": "Michelle Montague",
+      "name": "Jacqueline Cavalcanti",
       "rank": "11",
       "div": "Women's Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/michelle-montague",
-      "sourceSlug": "michelle-montague",
-      "slug": "michelle-montague"
+      "ufcProfileUrl": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+      "sourceSlug": "jacqueline-cavalcanti",
+      "slug": "jacqueline-cavalcanti"
     },
     {
       "name": "Nora Cornolle",
