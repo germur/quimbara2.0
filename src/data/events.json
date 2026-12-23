@@ -125,7 +125,9 @@
         "order": 8,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "diego-ferreira",
+        "f2Id": "marquel-mederos"
       },
       {
         "f1": "Magomed Zaynukov",
@@ -180,7 +182,7 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-23T13:24:37.421Z",
+    "cardCheckedAt": "2026-12-23T18:46:14.934Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -394,7 +396,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-23T13:24:37.421Z",
+    "scheduleCheckedAt": "2026-12-23T18:46:14.934Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -538,7 +540,9 @@
         "order": 9,
         "sourceStartUTC": "2027-01-23T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "ty-miller",
+        "f2Id": "christopher-alvidrez"
       },
       {
         "f1": "Smilla Sundell",
@@ -567,7 +571,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-23T13:24:37.519Z",
+    "cardCheckedAt": "2026-12-23T18:46:15.208Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -652,7 +656,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-23T13:24:37.519Z",
+    "scheduleCheckedAt": "2026-12-23T18:46:15.208Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -788,7 +792,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-23T13:24:37.571Z",
+    "cardCheckedAt": "2026-12-23T18:46:15.296Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -812,7 +816,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-23T13:24:37.571Z",
+    "scheduleCheckedAt": "2026-12-23T18:46:15.296Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }

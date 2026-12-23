@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:27:12.963Z",
+  "checkedAt": "2026-12-23T18:47:24.595Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -151,7 +151,7 @@
       "record": "24-7-0",
       "historyRecord": "23-7",
       "recordSourceUrl": "https://www.ufc.com/athlete/carlos-prates",
-      "historyCheckedAt": "2026-12-16T20:54:17.204Z"
+      "historyCheckedAt": "2026-12-23T18:46:26.047Z"
     },
     {
       "slug": "yair-rodriguez",
@@ -213,7 +213,7 @@
       "record": "22-4-0",
       "historyRecord": "21-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/roberto-soldic",
-      "historyCheckedAt": "2026-12-16T20:53:57.228Z"
+      "historyCheckedAt": "2026-12-23T18:46:20.003Z"
     }
   ],
   "errors": []
