@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import DataSources from '../../components/DataSources.astro';
 import FIGHTERS from '../../data/fighters.json';
 import RANKINGS from '../../data/rankings-snapshot.json';
+import {divisionRoster} from '../../lib/rankings.mjs';
 import { divOrder, divLabels, divSlugs, divWeights, isFemale } from '../../data/divisions';
 
 const PX = 'clamp(16px,4vw,60px)';
@@ -17,8 +18,9 @@ const WIN_BG: Record<string, string> = {
 const initials = (name: string) => name.split(' ').slice(0, 2).map(n => n[0]).join('');
 
 // Build rankings per division
+const roster = divisionRoster(FIGHTERS, RANKINGS.entries);
 const divisions = divOrder.map(div => {
-  const all = FIGHTERS.filter(f => f.div === div).sort((a, b) => {
+  const all = roster.filter(f => f.div === div).sort((a, b) => {
     if (a.rank === 'C' && b.rank !== 'C') return -1;
     if (b.rank === 'C' && a.rank !== 'C') return 1;
     const ra = Number(a.rank), rb = Number(b.rank);
@@ -107,7 +109,7 @@ const femaleDivs = divisions.filter(d => d.female);
       style="font-family:var(--font-sans);">Divisiones Masculinas</h2>
 
   {maleDivs.map(d => (
-    <section id={d.slug} class="mb-12 scroll-mt-20">
+    <section id={d.slug} data-ranking-division={d.key} class="mb-12 scroll-mt-20">
       <div class="flex items-center justify-between mb-4">
         <div class="flex items-center gap-3">
           <h3 class="text-2xl font-black text-[#111]" style="font-family:var(--font-display);">{d.label}</h3>
@@ -199,7 +201,7 @@ const femaleDivs = divisions.filter(d => d.female);
       style="font-family:var(--font-sans);">Divisiones Femeninas</h2>
 
   {femaleDivs.map(d => (
-    <section id={d.slug} class="mb-12 scroll-mt-20">
+    <section id={d.slug} data-ranking-division={d.key} class="mb-12 scroll-mt-20">
       <div class="flex items-center justify-between mb-4">
         <div class="flex items-center gap-3">
           <h3 class="text-2xl font-black text-[#111]" style="font-family:var(--font-display);">{d.label}</h3>

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {load} from 'cheerio';
-import {fetchBounded} from './lib/fetch.mjs';
+import {readProfileText} from './lib/fetch.mjs';
 import {recordHealth} from './lib/health.mjs';
 import {resolvePhotoSource} from './lib/photo-sources.mjs';
 import {parseUfcProfile} from './lib/ufc-profile.mjs';
@@ -25,7 +25,7 @@ for(const f of targets){
  f.recordAttemptedAt=new Date().toISOString();
  if(!url){unavailable++;f.recordRetryAfter=new Date(Date.now()+7*86400000).toISOString();continue;}
  try{
-  const html=await(await fetchBounded(url,{headers:{'User-Agent':'QuimbaraBot/1.0 (https://quimbara.org)'}})).text(),$=load(html),profile=parseUfcProfile(html);
+  const html=await readProfileText(url,{headers:{'User-Agent':'QuimbaraBot/1.0 (https://quimbara.org)'}}),$=load(html),profile=parseUfcProfile(html);
   const images=$('img').toArray().map(e=>$(e).attr('src')).filter(Boolean).map(src=>new URL(src,url).href);
   const verified=resolvePhotoSource(f,[{name:profile.name,slug:new URL(url).pathname.split('/').filter(Boolean).at(-1),profileUrl:url,images}]);
   if(!profile.rec||!verified){unavailable++;f.recordRetryAfter=new Date(Date.now()+7*86400000).toISOString();console.error('Record unavailable or identity unverified:',f.slug);continue;}

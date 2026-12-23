@@ -10,6 +10,8 @@ import { getPeleador, parseAltura, parseAlcance } from '../../lib/peleadores';
 import { divisionMeasurements } from '../../lib/search-intent.mjs';
 import { divSlugs } from '../../data/divisions';
 import FIGHTERS from '../../data/fighters.json';
+import RANKINGS from '../../data/rankings-snapshot.json';
+import {divisionRoster} from '../../lib/rankings.mjs';
 import EVENTS from '../../data/events-all.json';
 import AnswerFirst from '../../components/AnswerFirst.astro';
 import {fighterAnswer,nextFightLookup} from '../../lib/search-intent.mjs';
@@ -42,7 +44,8 @@ type FighterEnriched = {
 
 export function getStaticPaths() {
   const eventLinks = indexFighterEvents(EVENTS, FIGHTERS);
-  const measures = divisionMeasurements(FIGHTERS.filter(f=>f.rank).map(f=>({
+  const measures = divisionMeasurements(divisionRoster(FIGHTERS,RANKINGS.entries).filter(f=>f.rank).map(f=>({
+    secondaryDivision:f.secondaryDivision,
     slug:f.slug,div:f.div,rank:f.rank,height:parseAltura(f.height),reach:parseAlcance(f.reach),
   })));
   return FIGHTERS.map(f => ({ params: { slug: f.slug }, props: { fighter: f, eventLinks: eventLinks.get(f.slug) ?? [], measures:measures.get(f.slug) ?? [] } }));
@@ -84,6 +87,7 @@ const weightKg  = f.weight ? lbsToKg(f.weight)    : null;
 
 // ─── Estado: campeón / ranqueado / no ranqueado ───
 const isChampion = f.rank === 'C';
+const placements = f.rank ? RANKINGS.entries.filter(row=>row.slug===f.slug) : [];
 const isRanked   = !!f.rank && f.rank !== 'C';
 // División en español y género correcto. El chunker (scripts/rag-chunk.mjs)
 // destapó dos frases rotas que salían en el HTML público:
@@ -335,7 +339,7 @@ const metaDescription = f.metaDescription
             <div class="absolute -bottom-2 -right-2 bg-[#F2D928] text-[#111] text-[9px] font-black uppercase tracking-widest px-2 py-1 rounded-md"
                  style="font-family:var(--font-sans);">Campeón</div>
           )}
-          {isRanked && (
+          {isRanked && placements.length<=1 && (
             <div class="absolute -bottom-2 -right-2 bg-white text-[#111] text-[9px] font-black uppercase tracking-widest px-2 py-1 rounded-md border border-gray-200"
                  style="font-family:var(--font-sans);">#{f.rank}</div>
           )}
@@ -343,8 +347,18 @@ const metaDescription = f.metaDescription
 
         <!-- Nombre -->
         <div class="pb-1">
-          <div class="inline-block px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest rounded-sm border border-gray-600 text-gray-400 mb-3"
-               style="font-family:var(--font-sans);">{f.div}</div>
+          {placements.length>1 ? (
+            <div data-ranking-divisions class="flex flex-wrap gap-2 mb-3">
+              {placements.map(row=>(
+                <a href={'/peleadores/'+divSlugs[row.div]+'/'} class="text-xs text-white font-bold underline">
+                  {divLabels[row.div]} · {row.rank==='C'?campeonLbl:'#'+row.rank}
+                </a>
+              ))}
+            </div>
+          ) : (
+            <div class="inline-block px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest rounded-sm border border-gray-600 text-gray-400 mb-3"
+                 style="font-family:var(--font-sans);">{f.div}</div>
+          )}
           <h1 class="text-white leading-none"
               style="font-family:var(--font-display);font-size:clamp(2.2rem,7vw,5rem);">
             {f.name}

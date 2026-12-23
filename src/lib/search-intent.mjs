@@ -20,6 +20,9 @@ export function divisionMeasurements(rows) {
    const mid=Math.floor(sorted.length/2);
    const median=(sorted[mid]+sorted[sorted.length-1-mid])/2;
    for(const athlete of valid){
+    // Include every ranked fighter in the sample, but only show comparisons
+    // for the primary division labelled on this athlete's profile.
+    if(athlete.secondaryDivision)continue;
     const value=athlete[field];
     if(!output.has(athlete.slug))output.set(athlete.slug,[]);
     output.get(athlete.slug).push({label,value,median,count:valid.length,

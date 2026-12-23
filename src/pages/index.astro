@@ -11,6 +11,8 @@ import EVENT_DATA from '../data/events.json';
 import {calendarUpcomingEvents} from '../lib/upcoming-fights.mjs';
 import VIDEOS from '../data/videos.json';
 import FIGHTERS from '../data/fighters.json';
+import RANKINGS from '../data/rankings-snapshot.json';
+import {divisionRoster} from '../lib/rankings.mjs';
 import RESULTS from '../data/results.json';
 import ARCHIVE from '../data/event-results.json';
 import ALL_EVENTS from '../data/events-all.json';
@@ -28,7 +30,8 @@ const latestArticles = allPosts.slice(3);
 const PX = "clamp(16px,4vw,60px)";
 
 // ── Stats para los dividers Tale of the Tape ──
-const totalChamps = FIGHTERS.filter(f => f.rank === 'C').length;
+const champions = divisionRoster(FIGHTERS,RANKINGS.entries).filter(f=>f.rank==='C');
+const totalChamps = champions.length;
 const totalRanked = FIGHTERS.filter(f => f.rank === 'C' || (!isNaN(Number(f.rank)) && Number(f.rank) <= 15)).length;
 const totalFighters = FIGHTERS.length;
 
@@ -245,7 +248,7 @@ const homeSchema = `[${JSON.stringify(websiteSchema)}, ${JSON.stringify(organiza
       <a href="/rankings/" class="text-sm font-semibold underline">Ver rankings UFC por división →</a>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
-      {FIGHTERS.filter(f => f.rank === 'C').map(f => (
+      {champions.map(f => (
         <a href={`/peleadores/${f.slug}`} class="bg-gray-50 rounded-md overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-lg relative block"
              style="padding: clamp(18px,2.5vw,24px);">
           <!-- Rango fantasma -->
