@@ -5,7 +5,7 @@ import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/ev
 import {safeWriteJson} from "./lib/datasets.mjs";
 import {recordHealth} from "./lib/health.mjs";
 import {createFighterMedia,resolveBoutPerson,resolveEventPerson} from "../src/lib/fighter-media.mjs";
-import {expandAnnouncedNames,fightKey,preserveFightCorners} from "../src/lib/event-data.mjs";
+import {expandAnnouncedNames,fightKey,mainEventNames,preserveFightCorners} from "../src/lib/event-data.mjs";
 import {namedBouts,sameBout} from './lib/card-coverage.mjs';
 /**
  * Pipeline de datos UFC para Quimbara — SIN APIs de pago.
@@ -375,12 +375,17 @@ async function fetchFighters(){
 
 // ─── EVENTS (Wikipedia) ─────────────────────────────────────────────────────
 
-function parseDate(raw: string) {
-  const d = new Date(clean(raw));
-  if (isNaN(d.getTime())) return { date: raw, dateLabel: raw };
+export function parseScheduledDate(raw: string) {
+  const value=clean(raw);
+  // Date.parse("2027") fabricates a January 1 event. Require an actual day.
+  const match=value.match(/^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/);
+  const iso=value.match(/^\d{4}-\d{2}-(\d{2})$/);
+  if(!match && !iso)return null;
+  const d = new Date(value+' 00:00:00 UTC');
+  if (!Number.isFinite(d.getTime()) || d.getUTCDate()!==Number(match?.[2]??iso?.[1]))return null;
   return {
     date: d.toISOString().slice(0, 10),
-    dateLabel: d.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' }).replace('.', ''),
+    dateLabel: d.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric', timeZone:'UTC' }).replace('.', ''),
   };
 }
 
@@ -403,10 +408,15 @@ async function fetchEvents() {
     const dateRaw  = clean($(cells[Math.max(iDate, 1)]).text());
     const locCell  = clean($(cells[iLoc >= 0 ? iLoc : iVenue >= 0 ? iVenue : 3]).text());
     const [namePart, ...rest] = fullName.split(':');
-    const { date, dateLabel } = parseDate(dateRaw);
+    const scheduled = parseScheduledDate(dateRaw);
+    if(!scheduled){
+      console.warn('Fecha sin confirmar, evento omitido:',fullName,dateRaw);
+      return;
+    }
+    const { date, dateLabel } = scheduled;
     const name = namePart.trim();
     const main = rest.join(':').trim() || 'TBD';
-    const [f1, f2] = main !== 'TBD' ? main.split(' vs. ').map(s => s.trim()) : ['TBD', 'TBD'];
+    const {f1, f2} = mainEventNames(main);
     parsed.push({
       slug: makeEventSlug(name, date), name, main, loc: locCell,
       date, dateLabel,
@@ -415,6 +425,7 @@ async function fetchEvents() {
     });
   });
 
+  if (!parsed.length)throw new Error('No complete scheduled event dates; retaining previous calendar');
   parsed.sort((a, b) => a.date.localeCompare(b.date));
 
   const existing: EventRowFull[] = readJson<EventRowFull>('events-all.json');

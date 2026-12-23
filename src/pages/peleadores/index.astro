@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FIGHTERS from '../../data/fighters.json';
+import RANKINGS from '../../data/rankings-snapshot.json';
+import {divisionRoster} from '../../lib/rankings.mjs';
 import { divOrder, divLabels, divSlugs, isFemale } from '../../data/divisions';
 // @ts-ignore — criterio único compartido (sitemap, meta robots, listados)
 import { isRanked, isIndexable } from '../../lib/indexable.mjs';
@@ -10,7 +12,7 @@ const siteUrl = 'https://quimbara.org';
 
 type Fighter = typeof FIGHTERS[number];
 const byDiv: Record<string, Fighter[]> = {};
-for (const f of FIGHTERS) {
+for (const f of divisionRoster(FIGHTERS, RANKINGS.entries)) {
   if (!f.div || !divOrder.includes(f.div as any)) continue;
   if (!byDiv[f.div]) byDiv[f.div] = [];
   byDiv[f.div].push(f);
@@ -40,7 +42,7 @@ const divCount = (div: string) => {
 const divisions = divOrder.filter(d => divCount(d) > 0);
 const maleDivs = divisions.filter(d => !isFemale(d));
 const femaleDivs = divisions.filter(d => isFemale(d));
-const TOTAL = divisions.reduce((sum, d) => sum + divCount(d), 0);
+const TOTAL = new Set(divisions.flatMap(d => byDiv[d].filter(f=>isIndexable(f)).map(f=>f.slug))).size;
 ---
 
 <BaseLayout

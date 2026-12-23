@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {sourceId} from './lib/fighter-identity.mjs';
+import {rankingIssues} from '../src/lib/rankings.mjs';
 const fighters=JSON.parse(fs.readFileSync('src/data/fighters.json')),registry=JSON.parse(fs.readFileSync('src/data/fighter-identities.json')),snapshot=JSON.parse(fs.readFileSync('src/data/rankings-snapshot.json'));
 const errors=[],ids=new Set(),slugs=new Set();
 const histories=JSON.parse(fs.readFileSync('src/data/peleadores-peleas.json')).peleadores;
@@ -15,10 +16,6 @@ for(const f of fighters){
  if(f.recScope==='pro'&&f.ufcRec&&f.rec.split('-').some((n,i)=>Number(n)<Number(f.ufcRec.split('-')[i])))errors.push('Professional record below UFC subset: '+f.slug);
  if(f.recScope==='ufc'&&(!f.ufcRec||f.rec!==f.ufcRec))errors.push('Displayed UFC record differs from bout history: '+f.slug);
 }
-for(const entry of snapshot.entries){
- const f=fighters.find(f=>f.slug===entry.slug);
- if(!f||f.rank!==entry.rank||f.div!==entry.div||f.ufcProfileUrl!==entry.ufcProfileUrl)errors.push('Official ranking entry not applied: '+entry.name);
-}
-if(fighters.filter(f=>f.rank).length!==snapshot.entries.length)errors.push('Ranking snapshot and assigned coverage differ');
+errors.push(...rankingIssues(fighters,snapshot.entries));
 console.log(JSON.stringify({athletes:fighters.length,providerIdentities:ids.size,registeredHomonyms:Object.keys(registry.profiles).length,rankings:snapshot.entries.length,errors,recordSourceConflicts:fighters.filter(f=>f.recordConflict).map(f=>f.slug)},null,2));
 if(errors.length)process.exitCode=1;

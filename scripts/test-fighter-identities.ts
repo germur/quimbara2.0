@@ -1,8 +1,10 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {joinFighterSources} from './lib/fighter-identity.mjs';
-import {buildFighter} from './fetch-ufc-data.ts';
-import {parseOfficialRankings} from './fetch-rankings.mjs';
+import {buildFighter,parseScheduledDate} from './fetch-ufc-data.ts';
+import {parseOfficialRankings,assignRankings,readCurrentRankings} from './fetch-rankings.mjs';
+import {divisionRoster,rankingIssues} from '../src/lib/rankings.mjs';
+import {readProfileText} from './lib/fetch.mjs';
 import {failedIngestions} from './verify-ingestion.mjs';
 import {applyFighterEditorialFields,preserveRecordScope} from './lib/record-sanity.mjs';
 import {getPeleador} from '../src/lib/peleadores.ts';
@@ -22,7 +24,23 @@ test('unresolved homonyms cannot be merged and source failure blocks publication
  const steps=Object.fromEntries(['identities','base','rankings','records','details','history','images'].map(k=>[k,{outcome:'success'}]));
  assert.deepEqual(failedIngestions(steps),[]);steps.rankings.outcome='failure';assert.deepEqual(failedIngestions(steps),['rankings']);
 });
-test('ranking importer reads only the visible current block and refuses missing divisions',()=>{
+test('record lookup retries a transient outage once and respects rate limits',async()=>{
+ const pause=async()=>{};
+ let attempts=0;
+ const transient=()=>{attempts++;throw new TypeError('fetch failed',{cause:{code:'ECONNRESET'}})};
+ assert.equal(await readProfileText('url',{},async()=>attempts?{text:async()=>'ok'}:transient(),pause),'ok');
+ attempts=0;
+ await assert.rejects(readProfileText('url',{},transient,pause),/fetch failed/);
+ assert.equal(attempts,2);
+ attempts=0;
+ await assert.rejects(readProfileText('url',{},async()=>{attempts++;throw Object.assign(new Error('stop'),{status:429})},pause),/stop/);
+ assert.equal(attempts,1);
+});
+test('only complete calendar dates can become scheduled events',()=>{
+ for(const raw of ['2027','Jan 2027','TBD','February 30, 2027','2027-02-29'])assert.equal(parseScheduledDate(raw),null);
+ for(const raw of ['Jan 16, 2027','January 16, 2027','2027-01-16'])assert.equal(parseScheduledDate(raw)?.date,'2027-01-16');
+});
+test('ranking importer reads only the visible current block and refuses missing divisions',async()=>{
  const divisions=['Peso mosca','Peso gallo','Peso pluma','Ligero','Peso welter','Peso medio','Peso semipesado','De peso pesado','Peso de la mujer',"Women's Flyweight",'Gallo de las mujeres'];
  const group=(div:string,i:number)=>`<div class="view-grouping"><div class="view-grouping-header">${div}</div><div class="rankings--athlete--champion"><h5><a href="/athlete/champ-${i}">Champ ${i}</a></h5></div><table><tbody>${Array.from({length:15},(_,n)=>`<tr><td>${n+1}</td><td><a href="/athlete/f-${i}-${n}">F ${i} ${n}</a></td></tr>`).join('')}</tbody></table></div>`;
  const html='<div class="view-display-id-block_1">'+divisions.map(group).join('')+'</div><div class="view-display-id-meta_rankings">'+group('Peso mosca',99)+'</div>';
@@ -34,6 +52,34 @@ test('ranking importer reads only the visible current block and refuses missing 
  assert.equal(parseOfficialRankings(html.replace('/athlete/champ-0','/index.php/athlete/champ-0'))[0].ufcProfileUrl,'https://www.ufc.com/athlete/champ-0');
  assert.throws(()=>parseOfficialRankings(html.replace('/athlete/champ-0','https://example.com/athlete/champ-0')),/Invalid official athlete URL/);
  assert.throws(()=>parseOfficialRankings(html.replace('view-display-id-block_1','other')),/block not found/);
+ const partial=html.replace(group(divisions[1],1),'');
+ const multi=html.replace('f-1-1"','f-0-0"').replace('F 1 1<','F 0 0<');
+ const warnings:string[]=[];
+ const warn=(message:string)=>warnings.push(message);
+ const result=await readCurrentRankings(async(url:string)=>({url,text:async()=>url.includes('ufcespanol')?multi:partial}),warn);
+ assert.equal(warnings.length,1);
+ assert.match(warnings[0],/missing Bantamweight/);
+ assert.match(result.source,/ufcespanol/);
+ await assert.rejects(readCurrentRankings(async()=>({text:async()=>partial}),warn),/missing Bantamweight/);
+ const rows=result.entries.map(e=>({...e,slug:e.sourceSlug}));
+ const fighters:any[]=Array.from(new Set(rows.map(e=>e.slug)),slug=>({slug,div:'Bantamweight'}));
+ fighters.push({slug:'retired',rank:'1',rankCheckedAt:'before'});
+ assert.equal(assignRankings(fighters,rows,'today'),175);
+ assert.deepEqual(rankingIssues(fighters,rows),[]);
+ assert.ok(rankingIssues(fighters,rows.slice(1)).length);
+ assert.deepEqual(fighters.at(-1),{slug:'retired'});
+ const double=fighters.find(f=>f.slug==='f-0-0');
+ assert.equal(double.rank,'2');
+ assignRankings(fighters,[...rows].reverse(),'today');
+ assert.equal(double.div,'Bantamweight');
+ const roster=divisionRoster(fighters,rows);
+ assert.equal(roster.filter(f=>f.rank).length,176);
+ assert.deepEqual(roster.filter(f=>f.slug===double.slug).map(f=>f.rank),['1','2']);
+ const pair=rows.filter(e=>e.slug===double.slug);
+ assert.throws(()=>assignRankings(fighters,[...rows,pair[0]],'today'),/Duplicate athlete/);
+ assert.throws(()=>assignRankings(fighters,[pair[0],{...pair[1],ufcProfileUrl:'other'}],'today'),/Conflicting/);
+ assignRankings(fighters,[{...pair[0],rank:'C'},pair[1]],'today');
+ assert.equal(double.div,'Flyweight');
 });
 test('renamed events count once per bout ID, preserve rematches and reject conflicts',()=>{
  const match={EVENT:'Noche UFC',BOUT:'Bruno Silva vs. Rival',OUTCOME:'D/D',URL:'http://ufcstats.com/fight-details/1234567890abcdef'};

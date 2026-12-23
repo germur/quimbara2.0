@@ -6,6 +6,7 @@
  */
 import FIGHTERS from '../data/fighters.json';
 import RANKINGS from '../data/rankings-snapshot.json';
+import {divisionRoster} from '../lib/rankings.mjs';
 import { divLabels, divSlugs, divWeights, isFemale } from '../data/divisions';
 // @ts-ignore — criterio único compartido (sitemap, meta robots, listados)
 import { isRanked } from '../lib/indexable.mjs';
@@ -22,7 +23,7 @@ const weight = divWeights[division] ?? '';
 const female = isFemale(division);
 
 type Fighter = typeof FIGHTERS[number];
-const fighters = FIGHTERS
+const fighters = divisionRoster(FIGHTERS, RANKINGS.entries)
   .filter(f => f.div === division)
   .sort((a, b) => {
     if (a.rank === 'C' && b.rank !== 'C') return -1;

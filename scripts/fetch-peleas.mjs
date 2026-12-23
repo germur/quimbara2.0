@@ -1,6 +1,7 @@
 import {recordHealth} from "./lib/health.mjs";
 import {canonicalEvents} from '../src/lib/event-routing.mjs';
 import {activeFighterSlugs,selectHistoryRefreshTargets} from './lib/history-refresh.mjs';
+import {historyIdentityMatches} from '../src/lib/history-sanity.mjs';
 /**
  * fetch-peleas.mjs — historial completo de peleas desde Wikipedia.
  *
@@ -312,7 +313,8 @@ async function traerWikitext(titulo) {
   const j = await r.json();
   if (j.error?.code==='missingtitle') return null;
   if (j.error) throw new Error(`Wikipedia: ${j.error.code}`);
-  return j.parse?.wikitext ?? null;
+  if(!j.parse?.title||!j.parse?.wikitext)return null;
+  return {titulo:j.parse.title.replaceAll(' ','_'),wikitext:j.parse.wikitext};
 }
 
 async function buscarPagina(nombre) {
@@ -328,24 +330,16 @@ async function buscarPagina(nombre) {
 /** Intenta nombre exacto y, si no hay tabla, cae a búsqueda. */
 async function resolver(fighter) {
   const nombre=fighter.name;
-  const belongs=wt=>{
-   const dob=parsearBio(wt)?.nacimiento;
-   if(fighter.birthDate&&dob&&fighter.birthDate!==dob)return false;
-   return !fighter.identityAmbiguousName||Boolean(fighter.birthDate&&dob===fighter.birthDate);
-  };
-  const candidatos = [nombre.replace(/ /g, '_')];
-  let wt = await traerWikitext(candidatos[0]);
-  if (wt && wt.includes('{{MMA record start}}')&&belongs(wt)) {
-    return { titulo: candidatos[0], wikitext: wt };
-  }
+  const belongs=page=>page?.wikitext.includes('{{MMA record start}}')&&
+    historyIdentityMatches(fighter,{wikipedia:page.titulo,bio:parsearBio(page.wikitext)});
+  let page = await traerWikitext(nombre.replaceAll(' ', '_'));
+  if (belongs(page))return page;
 
   await dormir(PAUSA_MS);
   for (const t of await buscarPagina(nombre)) {
     await dormir(PAUSA_MS);
-    wt = await traerWikitext(t);
-    if (wt && wt.includes('{{MMA record start}}')&&belongs(wt)) {
-      return { titulo: t.replace(/ /g, '_'), wikitext: wt };
-    }
+    page = await traerWikitext(t);
+    if (belongs(page))return page;
   }
   return null;
 }
@@ -379,8 +373,7 @@ const salida = existsSync(RUTA_SALIDA)
 // Never retain a previously cached biography that now conflicts with source identity.
 for(const f of fighters){
  const saved=salida.peleadores[f.slug];if(!saved)continue;
- const dob=saved.bio?.nacimiento;
- if(saved.ufcStatsId&&f.ufcStatsId&&saved.ufcStatsId!==f.ufcStatsId||f.birthDate&&dob&&f.birthDate!==dob||f.identityAmbiguousName&&(!dob||dob!==f.birthDate)){
+ if(!historyIdentityMatches(f,saved)){
   salida.revisionIdentidad??={};salida.revisionIdentidad[f.slug]={reason:'Identity or birth date conflicts with the athlete source',expectedBirthDate:f.birthDate,previous:saved};
   delete salida.peleadores[f.slug];
  }

@@ -1,5 +1,12 @@
 export const normalizeName = s => String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
 export const fightKey = f => [normalizeName(f.f1),normalizeName(f.f2)].sort().join('|');
+// The trailing numeral belongs to the rematch title, never to an athlete.
+export function mainEventNames(main) {
+  if (!main || main === 'TBD') return {f1:'TBD', f2:'TBD', suffix:''};
+  const [f1, right=''] = main.split(' vs. ').map(s=>s.trim());
+  const suffix = right.match(/\s+[2-9]$/)?.[0] ?? '';
+  return {f1, f2:right.slice(0,right.length-suffix.length), suffix};
+}
 export function expandAnnouncedNames(event) {
   const own=[event.f1,event.f2];
   const compatible=(short,full)=>normalizeName(short)===normalizeName(full)||
