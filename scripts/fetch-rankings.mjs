@@ -68,7 +68,7 @@ export function parseOfficialRankings(html){
  }
  return entries;
 }
-export async function readCurrentRankings(read=fetchBounded){
+export async function readCurrentRankings(read=fetchBounded,warn=console.warn){
  const sources=['https://www.ufc.com/rankings','https://www.ufcespanol.com/rankings'];
  const errors=[];
  for(const source of sources){
@@ -77,7 +77,7 @@ export async function readCurrentRankings(read=fetchBounded){
    return {entries:parseOfficialRankings(await response.text()),source:response.url||source};
   } catch(error){
    errors.push(source+' '+error.message);
-   console.warn('::warning::'+errors.at(-1));
+   warn('::warning::'+errors.at(-1));
   }
  }
  throw new Error('No complete official rankings. '+errors.join(' | '));

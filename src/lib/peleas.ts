@@ -18,7 +18,7 @@
 
 import PELEAS_RAW from '../data/peleadores-peleas.json';
 import FIGHTERS from '../data/fighters.json';
-import {historyMatchesRecord} from './history-sanity.mjs';
+import {historyIdentityMatches,historyMatchesRecord} from './history-sanity.mjs';
 
 export type ResultadoPelea = 'victoria' | 'derrota' | 'empate' | 'nc';
 export type MetodoPelea = 'ko' | 'sub' | 'dec' | 'otro';
@@ -59,7 +59,10 @@ export interface HistorialPeleador {
   peleas: Pelea[];
 }
 
-const TABLA = (PELEAS_RAW as any).peleadores as Record<string, any>;
+const profiles = new Map(FIGHTERS.map(f=>[f.slug,f]));
+const TABLA = Object.fromEntries(
+  Object.entries(PELEAS_RAW.peleadores).filter(([slug,h])=>historyIdentityMatches(profiles.get(slug),h))
+) as Record<string, any>;
 
 export interface BioWikipedia {
   nacimiento: string | null;
@@ -78,7 +81,7 @@ export function getBio(slug: string): BioWikipedia | null {
 export function getHistorial(slug: string): HistorialPeleador | null {
   const h = TABLA[slug];
   if (!h || !Array.isArray(h.peleas) || h.peleas.length === 0) return null;
-  if (!historyMatchesRecord(h,FIGHTERS.find(f=>f.slug===slug))) return null;
+  if (!historyMatchesRecord(h,profiles.get(slug))) return null;
   return {
     wikipedia: h.wikipedia,
     actualizado: h.actualizado,

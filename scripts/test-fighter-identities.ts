@@ -54,9 +54,13 @@ test('ranking importer reads only the visible current block and refuses missing 
  assert.throws(()=>parseOfficialRankings(html.replace('view-display-id-block_1','other')),/block not found/);
  const partial=html.replace(group(divisions[1],1),'');
  const multi=html.replace('f-1-1"','f-0-0"').replace('F 1 1<','F 0 0<');
- const result=await readCurrentRankings(async(url:string)=>({url,text:async()=>url.includes('ufcespanol')?multi:partial}));
+ const warnings:string[]=[];
+ const warn=(message:string)=>warnings.push(message);
+ const result=await readCurrentRankings(async(url:string)=>({url,text:async()=>url.includes('ufcespanol')?multi:partial}),warn);
+ assert.equal(warnings.length,1);
+ assert.match(warnings[0],/missing Bantamweight/);
  assert.match(result.source,/ufcespanol/);
- await assert.rejects(readCurrentRankings(async()=>({text:async()=>partial})),/missing Bantamweight/);
+ await assert.rejects(readCurrentRankings(async()=>({text:async()=>partial}),warn),/missing Bantamweight/);
  const rows=result.entries.map(e=>({...e,slug:e.sourceSlug}));
  const fighters:any[]=Array.from(new Set(rows.map(e=>e.slug)),slug=>({slug,div:'Bantamweight'}));
  fighters.push({slug:'retired',rank:'1',rankCheckedAt:'before'});

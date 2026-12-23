@@ -2,7 +2,17 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {parseSherdogResults,resultPresentation,isLiveResult} from './lib/recent-results.mjs';
 import {archiveEventResults,calendarBreak,supplementRecentFights} from './lib/event-results.mjs';
-import {historyMatchesRecord} from '../src/lib/history-sanity.mjs';
+import {historyMatchesRecord,historyIdentityMatches} from '../src/lib/history-sanity.mjs';
+test('reject biographies of opponents even when the date of birth is unknown',()=>{
+ const f={name:'Quentin Pasley'};
+ assert.equal(historyIdentityMatches(f,{wikipedia:'Junior_Tafa'}),false);
+ assert.ok(historyIdentityMatches(f,{wikipedia:'Quentin_Pasley_(fighter)'}));
+ assert.equal(historyIdentityMatches({...f,identityAmbiguousName:true},{wikipedia:'Quentin_Pasley'}),false);
+ const h={wikipedia:'Carlos_Diego_Ferreira',bio:{nacimiento:'1985-01-18'}};
+ assert.equal(historyIdentityMatches({name:'Diego Ferreira'},h),false);
+ assert.ok(historyIdentityMatches({name:'Diego Ferreira',birthDate:h.bio.nacimiento},h));
+ assert.equal(historyIdentityMatches({name:'Steven Asplund',birthDate:h.bio.nacimiento},h),false);
+});
 import {historyRefreshDue,activeFighterSlugs,selectHistoryRefreshTargets} from './lib/history-refresh.mjs';
 import {preserveRecordScope} from './lib/record-sanity.mjs';
 
