@@ -3813,9 +3813,7 @@
         "order": 8,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "diego-ferreira",
-        "f2Id": "marquel-mederos"
+        "segmentInferred": true
       },
       {
         "f1": "Magomed Zaynukov",
@@ -3870,19 +3868,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-23T18:46:14.934Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.123Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-24T22:01:11.536Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-25T21:12:58.209Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -4073,6 +4061,16 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-24T18:25:00.123Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -4084,7 +4082,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-23T18:46:14.934Z",
+    "scheduleCheckedAt": "2026-12-24T18:25:00.123Z",
     "cardSupplement": null
   },
   {
@@ -4239,9 +4237,7 @@
         "order": 9,
         "sourceStartUTC": "2027-01-23T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "ty-miller",
-        "f2Id": "christopher-alvidrez"
+        "segmentInferred": true
       },
       {
         "f1": "Smilla Sundell",
@@ -4270,7 +4266,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-23T18:46:15.208Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.502Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4344,6 +4340,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-24T18:25:00.502Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -4355,7 +4359,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-23T18:46:15.208Z",
+    "scheduleCheckedAt": "2026-12-24T18:25:00.502Z",
     "cardSupplement": null
   },
   {
@@ -4489,7 +4493,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-23T18:46:15.296Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.577Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4513,7 +4517,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-23T18:46:15.296Z"
+    "scheduleCheckedAt": "2026-12-24T18:25:00.577Z"
   },
   {
     "slug": "ufc-fight-night-295-2027-02-07",
@@ -4615,9 +4619,7 @@
         "order": 2,
         "sourceStartUTC": "2027-02-06T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "joosang-yoo",
-        "f2Id": "marwan-rahiki"
+        "segmentInferred": true
       },
       {
         "f1": "Kaan Ofli",
@@ -4641,9 +4643,7 @@
         "order": 4,
         "sourceStartUTC": "2027-02-06T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "george-mangos",
-        "f2Id": "dagiisuren-chagnaadorj"
+        "segmentInferred": true
       },
       {
         "f1": "Ryo Tajima",
@@ -4654,9 +4654,7 @@
         "order": 5,
         "sourceStartUTC": "2027-02-06T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "ryo-tajima",
-        "f2Id": "rabindra-dhant"
+        "segmentInferred": true
       },
       {
         "f1": "Jiniushiyue",
@@ -4667,9 +4665,7 @@
         "order": 6,
         "sourceStartUTC": "2027-02-06T19:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "jiniushiyue",
-        "f2Id": "takaya-suzuki"
+        "segmentInferred": true
       },
       {
         "f1": "Meng Bo",
@@ -4680,9 +4676,7 @@
         "order": 7,
         "sourceStartUTC": "2027-02-06T19:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "bo-meng",
-        "f2Id": "bo-hyun-park"
+        "segmentInferred": true
       },
       {
         "f1": "Jonathan Micallef",
@@ -4706,9 +4700,7 @@
         "order": 9,
         "sourceStartUTC": "2027-02-06T19:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "josiane-nunes",
-        "f2Id": "nina-milosevic"
+        "segmentInferred": true
       },
       {
         "f1": "Modestas Bukauskas",
@@ -4745,12 +4737,10 @@
         "order": 12,
         "sourceStartUTC": "2027-02-06T19:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "ismail-naurdiev",
-        "f2Id": "cam-rowston"
+        "segmentInferred": true
       }
     ],
-    "cardCheckedAt": "2026-12-23T18:46:15.507Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.661Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -4785,6 +4775,23 @@
           "Nina Nikolija Milošević vs. Josiane Nunes",
           "Marwan Rahiki vs. Yoo Joo-sang"
         ]
+      },
+      {
+        "checkedAt": "2026-12-24T18:25:00.661Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
+        "added": [
+          "JooSang Yoo vs. Marwan Rahiki",
+          "George Mangos vs. Dagiisuren Chagnaadorj",
+          "Ryo Tajima vs. Rabindra Dhant",
+          "Jiniushiyue vs. Takaya Suzuki",
+          "Meng Bo vs. Bo Hyun Park",
+          "Josiane Nunes vs. Nina Milošević",
+          "Ismail Naurdiev vs. Cam Rowston"
+        ],
+        "removed": [
+          "Nina Nikolija Milošević vs. Josiane Nunes",
+          "Marwan Rahiki vs. Yoo Joo-sang"
+        ]
       }
     ],
     "cardSupplement": null,
@@ -4797,7 +4804,7 @@
     "country": "Australia",
     "programmingStartUTC": "2027-02-06T19:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270206",
-    "scheduleCheckedAt": "2026-12-23T18:46:15.507Z"
+    "scheduleCheckedAt": "2026-12-24T18:25:00.661Z"
   },
   {
     "slug": "ufc-fight-night-2027-02-13",
@@ -4930,7 +4937,7 @@
         "f2Id": "michal-oleksiejczuk"
       }
     ],
-    "cardCheckedAt": "2026-12-23T18:46:15.588Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.703Z",
     "cardSource": "ESPN",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
@@ -4942,7 +4949,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-02-13T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270213",
-    "scheduleCheckedAt": "2026-12-23T18:46:15.588Z",
+    "scheduleCheckedAt": "2026-12-24T18:25:00.703Z",
     "cardHistory": [
       {
         "checkedAt": "2026-12-16T05:40:29.639Z",
@@ -5121,7 +5128,7 @@
     ],
     "cardSupplement": null,
     "espnEventId": "600062902",
-    "cardCheckedAt": "2026-12-23T18:46:15.674Z",
+    "cardCheckedAt": "2026-12-24T18:25:00.750Z",
     "cardSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270220",
     "cardSource": "ESPN",
     "cardSourcePage": "https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc",
@@ -5131,7 +5138,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-02-20T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270220",
-    "scheduleCheckedAt": "2026-12-23T18:46:15.674Z"
+    "scheduleCheckedAt": "2026-12-24T18:25:00.750Z"
   },
   {
     "slug": "ufc-fight-night-300-2027-02-27",

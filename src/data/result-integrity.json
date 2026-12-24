@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T18:47:24.595Z",
+  "checkedAt": "2026-12-24T18:26:09.975Z",
   "results": 4,
   "sourceDisagreements": [
     {
@@ -68,14 +68,14 @@
       "record": "25-20-0",
       "historyRecord": "24-19",
       "recordSourceUrl": "https://www.ufc.com/athlete/michael-johnson",
-      "historyCheckedAt": "2026-12-23T13:25:26.376Z"
+      "historyCheckedAt": "2026-12-24T18:25:03.264Z"
     },
     {
       "slug": "neil-magny",
       "record": "32-15-0",
       "historyRecord": "31-14",
       "recordSourceUrl": "https://www.ufc.com/athlete/neil-magny",
-      "historyCheckedAt": "2026-12-23T13:26:10.284Z"
+      "historyCheckedAt": "2026-12-24T18:25:08.984Z"
     },
     {
       "slug": "miranda-maverick",
@@ -116,7 +116,7 @@
       "record": "26-12-0",
       "historyRecord": "25-12",
       "recordSourceUrl": "https://www.ufc.com/athlete/bruno-korea-0",
-      "historyCheckedAt": "2026-12-23T13:26:13.818Z"
+      "historyCheckedAt": "2026-12-24T18:25:12.893Z"
     },
     {
       "slug": "amanda-nunes",
@@ -151,14 +151,14 @@
       "record": "24-7-0",
       "historyRecord": "23-7",
       "recordSourceUrl": "https://www.ufc.com/athlete/carlos-prates",
-      "historyCheckedAt": "2026-12-23T18:46:26.047Z"
+      "historyCheckedAt": "2026-12-24T18:25:24.268Z"
     },
     {
       "slug": "yair-rodriguez",
       "record": "21-5-0",
       "historyRecord": "20-5",
       "recordSourceUrl": "https://www.ufc.com/athlete/yair-rodriguez",
-      "historyCheckedAt": "2026-12-23T13:26:09.646Z"
+      "historyCheckedAt": "2026-12-24T18:25:08.368Z"
     },
     {
       "slug": "tatiana-suarez",
@@ -199,21 +199,21 @@
       "record": "1-0-0",
       "historyRecord": "12-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/damian-piwowarczyk",
-      "historyCheckedAt": "2026-12-23T13:24:49.264Z"
+      "historyCheckedAt": "2026-12-24T18:25:01.420Z"
     },
     {
       "slug": "smilla-sundell",
       "record": "1-0-0",
       "historyRecord": "3-0",
       "recordSourceUrl": "https://www.ufc.com/athlete/smilla-sundell",
-      "historyCheckedAt": "2026-12-23T13:26:10.577Z"
+      "historyCheckedAt": "2026-12-24T18:25:09.301Z"
     },
     {
       "slug": "roberto-soldic",
       "record": "22-4-0",
       "historyRecord": "21-4",
       "recordSourceUrl": "https://www.ufc.com/athlete/roberto-soldic",
-      "historyCheckedAt": "2026-12-23T18:46:20.003Z"
+      "historyCheckedAt": "2026-12-24T18:25:18.088Z"
     }
   ],
   "errors": []
