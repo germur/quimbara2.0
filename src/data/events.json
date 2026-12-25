@@ -99,9 +99,7 @@
         "order": 6,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "gilbert-urbina",
-        "f2Id": "robert-valentin"
+        "segmentInferred": true
       },
       {
         "f1": "Alden Coria",
@@ -180,19 +178,9 @@
         "f2Id": "karolina-kowalkiewicz"
       }
     ],
-    "cardCheckedAt": "2026-12-24T18:25:00.123Z",
+    "cardCheckedAt": "2026-12-25T18:26:29.688Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-25T21:12:58.209Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-27T00:44:42.139Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -383,6 +371,17 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-25T18:26:29.688Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Gilbert Urbina vs. Robert Valentin",
+          "Diego Ferreira vs. MarQuel Mederos"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -394,7 +393,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-24T18:25:00.123Z",
+    "scheduleCheckedAt": "2026-12-25T18:26:29.688Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -567,7 +566,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-24T18:25:00.502Z",
+    "cardCheckedAt": "2026-12-25T18:26:29.769Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -649,6 +648,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-25T18:26:29.769Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -660,7 +667,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-24T18:25:00.502Z",
+    "scheduleCheckedAt": "2026-12-25T18:26:29.769Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -796,7 +803,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-24T18:25:00.577Z",
+    "cardCheckedAt": "2026-12-25T18:26:29.825Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -820,7 +827,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-24T18:25:00.577Z",
+    "scheduleCheckedAt": "2026-12-25T18:26:29.825Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }
