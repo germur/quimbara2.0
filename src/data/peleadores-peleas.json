@@ -6,12 +6,12 @@
     "importancia": "INFERIDA, no publicada por Wikipedia: titulo si las notas mencionan campeonato, main-event si el apellido aparece en el nombre del evento, main-card por defecto. El campo importanciaInferida lo marca.",
     "orden": "peleas[] va en orden cronologico ascendente (la mas antigua primero)."
   },
-  "actualizado": "2026-12-25T18:27:17.722Z",
+  "actualizado": "2026-12-26T17:27:44.574Z",
   "peleadores": {
     "charles-oliveira": {
       "ufcStatsId": "07225ba28ae309b6",
       "wikipedia": "Charles_Oliveira",
-      "actualizado": "2026-12-25T18:26:49.777Z",
+      "actualizado": "2026-12-26T17:27:30.540Z",
       "recordWiki": "37-12",
       "bio": {
         "nacimiento": "1989-10-17",
@@ -833,7 +833,7 @@
     "marlon-vera": {
       "ufcStatsId": "7c7332319c14094c",
       "wikipedia": "Marlon_Vera",
-      "actualizado": "2026-12-25T18:27:15.552Z",
+      "actualizado": "2026-12-26T17:27:42.459Z",
       "recordWiki": "23-12-1",
       "bio": {
         "nacimiento": "1992-12-02",
@@ -4785,7 +4785,7 @@
     "joshua-van": {
       "ufcStatsId": "17e97649403ba428",
       "wikipedia": "Joshua_Van",
-      "actualizado": "2026-12-25T18:26:33.999Z",
+      "actualizado": "2026-12-26T17:27:17.164Z",
       "recordWiki": "18-2",
       "bio": {
         "nacimiento": "2001-10-10",
@@ -5581,7 +5581,7 @@
     "sergei-pavlovich": {
       "ufcStatsId": "f14cf73e51b29254",
       "wikipedia": "Sergei_Pavlovich",
-      "actualizado": "2026-12-25T18:26:50.425Z",
+      "actualizado": "2026-12-26T17:27:31.200Z",
       "recordWiki": "21-4",
       "bio": {
         "nacimiento": "1992-05-13",
@@ -7167,7 +7167,7 @@
     "alex-pereira": {
       "ufcStatsId": "e5549c82bfb5582d",
       "wikipedia": "Alex_Pereira",
-      "actualizado": "2026-12-25T18:26:50.085Z",
+      "actualizado": "2026-12-26T17:27:30.861Z",
       "recordWiki": "14-4",
       "bio": {
         "nacimiento": "1987-07-07",
@@ -8401,7 +8401,7 @@
     "magomed-ankalaev": {
       "ufcStatsId": "d802174b0c0c1f4e",
       "wikipedia": "Magomed_Ankalaev",
-      "actualizado": "2026-12-25T18:27:13.437Z",
+      "actualizado": "2026-12-26T17:27:40.160Z",
       "recordWiki": "21-2-1",
       "bio": {
         "nacimiento": "1992-06-02",
@@ -9277,7 +9277,7 @@
     "robert-whittaker": {
       "ufcStatsId": "e1147d3d2dabe1ce",
       "wikipedia": "Robert_Whittaker_(fighter)",
-      "actualizado": "2026-12-25T18:27:14.593Z",
+      "actualizado": "2026-12-26T17:27:41.462Z",
       "recordWiki": "26-9",
       "bio": {
         "nacimiento": "1990-12-20",
@@ -9763,7 +9763,7 @@
     "paulo-costa": {
       "ufcStatsId": "2e5c2aa8e4ab9d82",
       "wikipedia": "Paulo_Costa",
-      "actualizado": "2026-12-25T18:27:14.908Z",
+      "actualizado": "2026-12-26T17:27:41.765Z",
       "recordWiki": "15-4",
       "bio": {
         "nacimiento": "1991-04-21",
@@ -12615,7 +12615,7 @@
     "max-holloway": {
       "ufcStatsId": "150ff4cc642270b9",
       "wikipedia": "Max_Holloway",
-      "actualizado": "2026-12-25T18:27:15.214Z",
+      "actualizado": "2026-12-26T17:27:42.073Z",
       "recordWiki": "28-9",
       "bio": {
         "nacimiento": "1991-12-04",
@@ -13603,7 +13603,7 @@
     "yair-rodriguez": {
       "ufcStatsId": "cbf5e6f231b55443",
       "wikipedia": "Yair_Rodríguez",
-      "actualizado": "2026-12-25T18:26:38.214Z",
+      "actualizado": "2026-12-26T17:27:20.778Z",
       "recordWiki": "20-5",
       "bio": {
         "nacimiento": "1992-10-06",
@@ -15937,7 +15937,7 @@
     "brandon-moreno": {
       "ufcStatsId": "792be9a24df82ed6",
       "wikipedia": "Brandon_Moreno",
-      "actualizado": "2026-12-25T18:26:50.731Z",
+      "actualizado": "2026-12-26T17:27:31.519Z",
       "recordWiki": "25-10-2",
       "bio": {
         "nacimiento": "1993-12-07",
@@ -21171,7 +21171,7 @@
     "maycee-barber": {
       "ufcStatsId": "6a740daf1b279661",
       "wikipedia": "Maycee_Barber",
-      "actualizado": "2026-12-25T18:27:10.825Z",
+      "actualizado": "2026-12-26T17:27:37.621Z",
       "recordWiki": "15-2",
       "bio": {
         "nacimiento": "1998-05-18",
@@ -22865,7 +22865,7 @@
     "gabriel-bonfim": {
       "ufcStatsId": "01641ba5df0c69b0",
       "wikipedia": "Gabriel_Bonfim",
-      "actualizado": "2026-12-25T18:26:40.087Z",
+      "actualizado": "2026-12-26T17:27:22.565Z",
       "recordWiki": "20-1",
       "bio": {
         "nacimiento": "1997-08-20",
@@ -24943,7 +24943,7 @@
     "jacqueline-cavalcanti": {
       "ufcStatsId": "e3964ece586e0635",
       "wikipedia": "Jacqueline_Cavalcanti",
-      "actualizado": "2026-12-25T18:26:52.510Z",
+      "actualizado": "2026-12-26T17:27:33.283Z",
       "recordWiki": "10-3",
       "bio": {
         "nacimiento": "1997-08-29",
@@ -25157,7 +25157,7 @@
     "edgar-chairez": {
       "ufcStatsId": "5ef94841c4bc3f86",
       "wikipedia": "Édgar_Cháirez",
-      "actualizado": "2026-12-25T18:27:11.986Z",
+      "actualizado": "2026-12-26T17:27:38.713Z",
       "recordWiki": "14-7",
       "bio": {
         "nacimiento": "1996-01-27",
@@ -25531,7 +25531,7 @@
     "macy-chiasson": {
       "ufcStatsId": "9cdd2da1a9104a0b",
       "wikipedia": "Macy_Chiasson",
-      "actualizado": "2026-12-25T18:27:09.574Z",
+      "actualizado": "2026-12-26T17:27:36.368Z",
       "recordWiki": "10-7",
       "bio": {
         "nacimiento": "1991-07-27",
@@ -31189,7 +31189,7 @@
     "tim-elliott": {
       "ufcStatsId": "c96d9178c9ed9e62",
       "wikipedia": "Tim_Elliott",
-      "actualizado": "2026-12-25T18:27:15.858Z",
+      "actualizado": "2026-12-26T17:27:42.770Z",
       "recordWiki": "22-14-1",
       "bio": {
         "nacimiento": "1986-12-24",
@@ -31803,7 +31803,7 @@
     "steve-erceg": {
       "ufcStatsId": "32ab52e5de93092d",
       "wikipedia": "Steve_Erceg",
-      "actualizado": "2026-12-25T18:27:16.186Z",
+      "actualizado": "2026-12-26T17:27:43.085Z",
       "recordWiki": "14-4",
       "bio": {
         "nacimiento": "1995-07-27",
@@ -33283,7 +33283,7 @@
     "steve-garcia": {
       "ufcStatsId": "97cf1a2c7c5e7889",
       "wikipedia": "Steve_Garcia",
-      "actualizado": "2026-12-25T18:26:34.613Z",
+      "actualizado": "2026-12-26T17:27:17.784Z",
       "recordWiki": "19-6",
       "bio": {
         "nacimiento": "1992-05-22",
@@ -33705,7 +33705,7 @@
     "rafa-garcia": {
       "ufcStatsId": "e132d47bd9efbbe0",
       "wikipedia": "Rafa_García_(fighter)",
-      "actualizado": "2026-12-25T18:27:13.128Z",
+      "actualizado": "2026-12-26T17:27:39.860Z",
       "recordWiki": "18-5",
       "bio": {
         "nacimiento": "1994-08-05",
@@ -36227,7 +36227,7 @@
     "angela-hill": {
       "ufcStatsId": "f0feeb2192937424",
       "wikipedia": "Angela_Hill",
-      "actualizado": "2026-12-25T18:26:52.192Z",
+      "actualizado": "2026-12-26T17:27:32.956Z",
       "recordWiki": "20-16",
       "bio": {
         "nacimiento": "1985-01-12",
@@ -40131,7 +40131,7 @@
     "charles-johnson": {
       "ufcStatsId": "814e5233e2acf2ee",
       "wikipedia": "Charles_Johnson_(fighter)",
-      "actualizado": "2026-12-25T18:26:51.889Z",
+      "actualizado": "2026-12-26T17:27:32.656Z",
       "recordWiki": "20-10",
       "bio": {
         "nacimiento": "1991-01-10",
@@ -41103,7 +41103,7 @@
     "manel-kape": {
       "ufcStatsId": "5d1b7e3dd9e11074",
       "wikipedia": "Manel_Kape",
-      "actualizado": "2026-12-25T18:26:33.680Z",
+      "actualizado": "2026-12-26T17:27:16.817Z",
       "recordWiki": "23-7",
       "bio": {
         "nacimiento": "1993-11-14",
@@ -45665,7 +45665,7 @@
     "miranda-maverick": {
       "ufcStatsId": "f29a6350c69f4a33",
       "wikipedia": "Miranda_Maverick",
-      "actualizado": "2026-12-25T18:27:16.483Z",
+      "actualizado": "2026-12-26T17:27:43.389Z",
       "recordWiki": "15-6",
       "bio": {
         "nacimiento": "1997-07-01",
@@ -46579,7 +46579,7 @@
     "alonzo-menifield": {
       "ufcStatsId": "a495f599e787614f",
       "wikipedia": "Alonzo_Menifield",
-      "actualizado": "2026-12-25T18:27:16.807Z",
+      "actualizado": "2026-12-26T17:27:43.688Z",
       "recordWiki": "18-6-1",
       "bio": {
         "nacimiento": "1987-10-18",
@@ -47167,7 +47167,7 @@
     "bryce-mitchell": {
       "ufcStatsId": "d9c6f19f958643e9",
       "wikipedia": "Bryce_Mitchell",
-      "actualizado": "2026-12-25T18:27:17.152Z",
+      "actualizado": "2026-12-26T17:27:43.998Z",
       "recordWiki": "19-3",
       "bio": {
         "nacimiento": "1994-10-04",
@@ -49379,7 +49379,7 @@
     "rose-namajunas": {
       "ufcStatsId": "47b63240018d5d86",
       "wikipedia": "Rose_Namajunas",
-      "actualizado": "2026-12-16T20:54:15.854Z",
+      "actualizado": "2026-12-26T17:27:34.009Z",
       "recordWiki": "14-8",
       "bio": {
         "nacimiento": "1992-06-29",
@@ -51212,8 +51212,8 @@
     },
     "julianna-pena": {
       "ufcStatsId": "3253b16d38ae087d",
-      "wikipedia": "Julianna_Pena",
-      "actualizado": "2026-12-16T20:54:16.309Z",
+      "wikipedia": "Julianna_Peña",
+      "actualizado": "2026-12-26T17:27:34.309Z",
       "recordWiki": "12-6",
       "bio": {
         "nacimiento": "1989-08-19",
@@ -51523,7 +51523,7 @@
     "raquel-pennington": {
       "ufcStatsId": "fc169c387b4b465d",
       "wikipedia": "Raquel_Pennington",
-      "actualizado": "2026-12-16T20:54:16.740Z",
+      "actualizado": "2026-12-26T17:27:34.624Z",
       "recordWiki": "16-9",
       "bio": {
         "nacimiento": "1988-09-05",
@@ -54339,7 +54339,7 @@
     "carlos-prates": {
       "ufcStatsId": "7ee0fd831c0fe7c3",
       "wikipedia": "Carlos_Prates",
-      "actualizado": "2026-12-25T18:26:52.805Z",
+      "actualizado": "2026-12-26T17:27:33.654Z",
       "recordWiki": "23-7",
       "bio": {
         "nacimiento": "1993-08-17",
@@ -57411,7 +57411,7 @@
     "daniel-rodriguez": {
       "ufcStatsId": "8a1f3b5c526cd6e6",
       "wikipedia": "Daniel_Rodriguez_(fighter)",
-      "actualizado": "2026-12-25T18:26:35.720Z",
+      "actualizado": "2026-12-26T17:27:18.926Z",
       "recordWiki": "20-6",
       "bio": {
         "nacimiento": "1986-12-31",
@@ -59943,7 +59943,7 @@
     "pat-sabatini": {
       "ufcStatsId": "b8bbdeff718dbb7d",
       "wikipedia": "Pat_Sabatini",
-      "actualizado": "2026-12-25T18:26:39.778Z",
+      "actualizado": "2026-12-26T17:27:22.255Z",
       "recordWiki": "22-5",
       "bio": {
         "nacimiento": "1990-11-09",
@@ -64131,7 +64131,7 @@
     "ryan-spann": {
       "ufcStatsId": "a67f5afa8d6a1b80",
       "wikipedia": "Ryan_Spann",
-      "actualizado": "2026-12-25T18:26:47.580Z",
+      "actualizado": "2026-12-26T17:27:29.031Z",
       "recordWiki": "24-12",
       "bio": {
         "nacimiento": "1991-08-24",
@@ -65365,7 +65365,7 @@
     "tatiana-suarez": {
       "ufcStatsId": "b08012bbe542592a",
       "wikipedia": "Tatiana_Suarez",
-      "actualizado": "2026-12-25T18:27:09.882Z",
+      "actualizado": "2026-12-26T17:27:36.669Z",
       "recordWiki": "13-1",
       "bio": {
         "nacimiento": "1990-12-19",
@@ -72433,7 +72433,7 @@
     "jamall-emmers": {
       "ufcStatsId": "e00a3dee329a51f7",
       "wikipedia": "Jamall_Emmers",
-      "actualizado": "2026-12-25T18:26:41.049Z",
+      "actualizado": "2026-12-26T17:27:22.884Z",
       "recordWiki": "23-8",
       "bio": {
         "nacimiento": "1989-07-24",
@@ -73709,7 +73709,7 @@
     "sam-hughes": {
       "ufcStatsId": "e94085e821bd81de",
       "wikipedia": "Sam_Hughes_(fighter)",
-      "actualizado": "2026-12-25T18:26:48.798Z",
+      "actualizado": "2026-12-26T17:27:30.231Z",
       "recordWiki": "11-7",
       "bio": {
         "nacimiento": "1992-06-28",
@@ -80834,7 +80834,7 @@
     "marvin-vettori": {
       "ufcStatsId": "7acbb0972e75281a",
       "wikipedia": "Marvin_Vettori",
-      "actualizado": "2026-12-25T18:27:10.203Z",
+      "actualizado": "2026-12-26T17:27:37.007Z",
       "recordWiki": "19-11-1",
       "bio": {
         "nacimiento": "1993-09-20",
@@ -83462,7 +83462,7 @@
     "matheus-nicolau": {
       "ufcStatsId": "1a31ef98efce7a79",
       "wikipedia": "Matheus_Nicolau",
-      "actualizado": "2026-12-25T18:27:10.520Z",
+      "actualizado": "2026-12-26T17:27:37.315Z",
       "recordWiki": "19-5-1",
       "bio": {
         "nacimiento": "1993-01-06",
@@ -88958,7 +88958,7 @@
     "amanda-nunes": {
       "ufcStatsId": "80fa8218c99f9c58",
       "wikipedia": "Amanda_Nunes",
-      "actualizado": "2026-12-25T18:27:09.219Z",
+      "actualizado": "2026-12-26T17:27:36.082Z",
       "recordWiki": "23-6",
       "bio": {
         "nacimiento": "1988-05-30",
@@ -89444,7 +89444,7 @@
     "junyong-park": {
       "ufcStatsId": "285ae0b4a68221f4",
       "wikipedia": "Jun_Yong_Park",
-      "actualizado": "2026-12-25T18:27:06.724Z",
+      "actualizado": "2026-12-26T17:27:35.747Z",
       "recordWiki": "20-7",
       "bio": {
         "nacimiento": "1991-02-27",
@@ -90630,7 +90630,7 @@
     "junior-tafa": {
       "ufcStatsId": "c15fa95b9a12fde4",
       "wikipedia": "Junior_Tafa",
-      "actualizado": "2026-12-25T18:26:37.901Z",
+      "actualizado": "2026-12-26T17:27:20.478Z",
       "recordWiki": "8-6",
       "bio": {
         "nacimiento": "1996-09-21",
@@ -90876,7 +90876,7 @@
     "tallison-teixeira": {
       "ufcStatsId": "17923f676f100e16",
       "wikipedia": "Tallison_Teixeira",
-      "actualizado": "2026-12-25T18:27:17.471Z",
+      "actualizado": "2026-12-26T17:27:44.324Z",
       "recordWiki": "10-2",
       "bio": {
         "nacimiento": "1999-12-07",
@@ -92950,7 +92950,7 @@
     "damian-pinas": {
       "ufcStatsId": "fdd22e895a70e4a8",
       "wikipedia": "Damian_Pinas",
-      "actualizado": "2026-12-25T18:26:34.313Z",
+      "actualizado": "2026-12-26T17:27:17.491Z",
       "recordWiki": "12-1",
       "bio": {
         "nacimiento": "2002-03-12",
@@ -93180,7 +93180,7 @@
     "kyler-phillips": {
       "ufcStatsId": "60425d07ef4b91a7",
       "wikipedia": "Kyler_Phillips",
-      "actualizado": "2026-12-25T18:26:37.522Z",
+      "actualizado": "2026-12-26T17:27:20.163Z",
       "recordWiki": "12-6",
       "bio": {
         "nacimiento": "1995-06-12",
@@ -94190,7 +94190,7 @@
     "jared-gordon": {
       "ufcStatsId": "7026eca45f65377b",
       "wikipedia": "Jared_Gordon",
-      "actualizado": "2026-12-25T18:26:41.657Z",
+      "actualizado": "2026-12-26T17:27:23.486Z",
       "recordWiki": "22-10",
       "bio": {
         "nacimiento": "1988-09-06",
@@ -94740,7 +94740,7 @@
     "chase-hooper": {
       "ufcStatsId": "971246648e162f0d",
       "wikipedia": "Chase_Hooper",
-      "actualizado": "2026-12-25T18:26:36.055Z",
+      "actualizado": "2026-12-26T17:27:19.233Z",
       "recordWiki": "17-5-1",
       "bio": {
         "nacimiento": "1999-09-13",
@@ -96198,7 +96198,7 @@
     "chidi-njokuani": {
       "ufcStatsId": "c68c68efaa5ca6ef",
       "wikipedia": "Chidi_Njokuani",
-      "actualizado": "2026-12-25T18:26:41.983Z",
+      "actualizado": "2026-12-26T17:27:23.789Z",
       "recordWiki": "25-12",
       "bio": {
         "nacimiento": "1988-12-31",
@@ -96828,7 +96828,7 @@
     "chris-curtis": {
       "ufcStatsId": "5442f1bc4b47eaf3",
       "wikipedia": "Chris_Curtis_(fighter)",
-      "actualizado": "2026-12-25T18:26:43.187Z",
+      "actualizado": "2026-12-26T17:27:24.925Z",
       "recordWiki": "32-13",
       "bio": {
         "nacimiento": "1987-07-15",
@@ -97586,7 +97586,7 @@
     "diego-ferreira": {
       "ufcStatsId": "f53d4f21d1b5f2dc",
       "wikipedia": "Carlos_Diego_Ferreira",
-      "actualizado": "2026-12-25T18:26:44.375Z",
+      "actualizado": "2026-12-26T17:27:26.044Z",
       "recordWiki": "20-7",
       "bio": {
         "nacimiento": "1985-01-18",
@@ -98040,7 +98040,7 @@
     "geoff-neal": {
       "ufcStatsId": "b997be68943010fc",
       "wikipedia": "Geoff_Neal",
-      "actualizado": "2026-12-25T18:26:44.714Z",
+      "actualizado": "2026-12-26T17:27:26.343Z",
       "recordWiki": "16-8",
       "bio": {
         "nacimiento": "1990-08-28",
@@ -98414,7 +98414,7 @@
     "ignacio-bahamondes": {
       "ufcStatsId": "e4a47b07044ddd72",
       "wikipedia": "Ignacio_Bahamondes",
-      "actualizado": "2026-12-25T18:26:45.048Z",
+      "actualizado": "2026-12-26T17:27:26.653Z",
       "recordWiki": "18-7",
       "bio": {
         "nacimiento": "1997-08-27",
@@ -98836,7 +98836,7 @@
     "karolina-kowalkiewicz": {
       "ufcStatsId": "d7c3816669784109",
       "wikipedia": "Karolina_Kowalkiewicz",
-      "actualizado": "2026-12-25T18:26:45.343Z",
+      "actualizado": "2026-12-26T17:27:26.951Z",
       "recordWiki": "16-10",
       "bio": {
         "nacimiento": "1985-10-15",
@@ -99274,7 +99274,7 @@
     "kennedy-nzechukwu": {
       "ufcStatsId": "8667caa0451d245b",
       "wikipedia": "Kennedy_Nzechukwu",
-      "actualizado": "2026-12-25T18:26:45.661Z",
+      "actualizado": "2026-12-26T17:27:27.288Z",
       "recordWiki": "14-7-1",
       "bio": {
         "nacimiento": "1992-06-13",
@@ -99648,7 +99648,7 @@
     "magomed-zaynukov": {
       "ufcStatsId": "04ff3a711504d6b3",
       "wikipedia": "Magomed_Zaynukov",
-      "actualizado": "2026-12-25T18:26:45.988Z",
+      "actualizado": "2026-12-26T17:27:27.590Z",
       "recordWiki": "9-0",
       "bio": {
         "nacimiento": "1995-01-02",
@@ -99814,7 +99814,7 @@
     "roberto-soldic": {
       "ufcStatsId": "5a229cbd9cdd28ca",
       "wikipedia": "Roberto_Soldić",
-      "actualizado": "2026-12-25T18:26:47.247Z",
+      "actualizado": "2026-12-26T17:27:28.704Z",
       "recordWiki": "21-4",
       "bio": {
         "nacimiento": "1995-01-25",
@@ -100252,7 +100252,7 @@
     "king-green": {
       "ufcStatsId": "887961364be5ceb3",
       "wikipedia": "King_Green",
-      "actualizado": "2026-12-25T18:26:41.347Z",
+      "actualizado": "2026-12-26T17:27:23.183Z",
       "recordWiki": "36-19-1",
       "bio": {
         "nacimiento": "1986-09-09",
@@ -101186,7 +101186,7 @@
     "azamat-bekoev": {
       "ufcStatsId": "3bc3f60b21cddc6a",
       "wikipedia": "Azamat_Bekoev",
-      "actualizado": "2026-12-25T18:26:38.512Z",
+      "actualizado": "2026-12-26T17:27:21.070Z",
       "recordWiki": "20-5",
       "bio": {
         "nacimiento": "1995-12-30",
@@ -101608,7 +101608,7 @@
     "neil-magny": {
       "ufcStatsId": "84b3e7d38f2d2ec5",
       "wikipedia": "Neil_Magny",
-      "actualizado": "2026-12-25T18:26:38.822Z",
+      "actualizado": "2026-12-26T17:27:21.367Z",
       "recordWiki": "31-14",
       "bio": {
         "nacimiento": "1987-08-03",
@@ -102414,7 +102414,7 @@
     "smilla-sundell": {
       "ufcStatsId": "b6a871a01c66438a",
       "wikipedia": "Smilla_Sundell",
-      "actualizado": "2026-12-25T18:26:39.132Z",
+      "actualizado": "2026-12-26T17:27:21.676Z",
       "recordWiki": "3-0",
       "bio": {
         "nacimiento": "2004-11-12",
@@ -102484,7 +102484,7 @@
     "vinicius-oliveira": {
       "ufcStatsId": "18d01f7f8338ae72",
       "wikipedia": "Vinicius_Oliveira",
-      "actualizado": "2026-12-25T18:26:39.443Z",
+      "actualizado": "2026-12-26T17:27:21.969Z",
       "recordWiki": "24-4",
       "bio": {
         "nacimiento": "1995-11-30",
@@ -102954,7 +102954,7 @@
     "damian-piwowarczyk": {
       "ufcStatsId": "30b7ef4026bd7c15",
       "wikipedia": "Damian_Piwowarczyk",
-      "actualizado": "2026-12-25T18:26:30.780Z",
+      "actualizado": "2026-12-26T17:27:14.365Z",
       "recordWiki": "12-4",
       "bio": {
         "nacimiento": "1997-09-14",
@@ -103232,7 +103232,7 @@
     "gable-steveson": {
       "ufcStatsId": "f7e856a73c96048e",
       "wikipedia": "Gable_Steveson",
-      "actualizado": "2026-12-25T18:26:31.125Z",
+      "actualizado": "2026-12-26T17:27:14.664Z",
       "recordWiki": "4-1",
       "bio": {
         "nacimiento": null,
@@ -103334,7 +103334,7 @@
     "marc-andre-barriault": {
       "ufcStatsId": "8e9eb3fc86db0f7d",
       "wikipedia": "Marc-André_Barriault",
-      "actualizado": "2026-12-25T18:26:31.431Z",
+      "actualizado": "2026-12-26T17:27:14.970Z",
       "recordWiki": "18-11",
       "bio": {
         "nacimiento": "1990-02-18",
@@ -103836,7 +103836,7 @@
     "michael-johnson": {
       "ufcStatsId": "511e82663651438d",
       "wikipedia": "Michael_Johnson_(fighter)",
-      "actualizado": "2026-12-25T18:26:33.029Z",
+      "actualizado": "2026-12-26T17:27:16.209Z",
       "recordWiki": "24-19",
       "bio": {
         "nacimiento": "1986-06-04",
@@ -104546,7 +104546,7 @@
     "tanner-boser": {
       "ufcStatsId": "04c8b08b16a5b99e",
       "wikipedia": "Tanner_Boser",
-      "actualizado": "2026-12-25T18:26:33.360Z",
+      "actualizado": "2026-12-26T17:27:16.522Z",
       "recordWiki": "23-11-1",
       "bio": {
         "nacimiento": "1991-08-02",
@@ -105142,6 +105142,7 @@
     "charles-radtke",
     "chelsea-chandler",
     "chris-ewert",
+    "chris-gutierrez",
     "chris-padilla",
     "christopher-alvidrez",
     "cody-haddon",
@@ -114833,6 +114834,10 @@
     },
     "diego-lopes": {
       "checkedAt": "2026-12-25T18:26:49.436Z",
+      "found": false
+    },
+    "chris-gutierrez": {
+      "checkedAt": "2026-12-26T17:27:19.847Z",
       "found": false
     }
   }

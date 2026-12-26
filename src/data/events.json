@@ -39,25 +39,12 @@
         "f2Id": "roberto-soldic"
       },
       {
-        "f1": "Geoff Neal",
-        "f2": "Chris Curtis",
-        "sourceFightId": "401936033",
-        "weightClass": "Welterweight",
-        "bout": "maincard",
-        "order": 2,
-        "sourceStartUTC": "2027-01-17T01:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "geoff-neal",
-        "f2Id": "chris-curtis"
-      },
-      {
         "f1": "Chidi Njokuani",
         "f2": "Ignacio Bahamondes",
         "sourceFightId": "401934436",
         "weightClass": "Welterweight",
         "bout": "maincard",
-        "order": 3,
+        "order": 2,
         "sourceStartUTC": "2027-01-17T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
@@ -65,63 +52,26 @@
         "f2Id": "ignacio-bahamondes"
       },
       {
-        "f1": "Ryan Spann",
-        "f2": "Louie Sutherland",
-        "sourceFightId": "401936034",
-        "weightClass": "Heavyweight",
+        "f1": "Geoff Neal",
+        "f2": "Chris Curtis",
+        "sourceFightId": "401936033",
+        "weightClass": "Welterweight",
         "bout": "maincard",
-        "order": 4,
+        "order": 3,
         "sourceStartUTC": "2027-01-17T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
-        "f1Id": "ryan-spann",
-        "f2Id": "louie-sutherland"
-      },
-      {
-        "f1": "Kennedy Nzechukwu",
-        "f2": "Elisha Ellison",
-        "sourceFightId": "401932035",
-        "weightClass": "Heavyweight",
-        "bout": "prelim",
-        "order": 5,
-        "sourceStartUTC": "2027-01-16T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "kennedy-nzechukwu",
-        "f2Id": "elisha-ellison"
-      },
-      {
-        "f1": "Gilbert Urbina",
-        "f2": "Robert Valentin",
-        "sourceFightId": "401936035",
-        "weightClass": "Middleweight",
-        "bout": "prelim",
-        "order": 6,
-        "sourceStartUTC": "2027-01-16T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
-      },
-      {
-        "f1": "Alden Coria",
-        "f2": "Michael Aljarouj",
-        "sourceFightId": "401936036",
-        "weightClass": "Flyweight",
-        "bout": "prelim",
-        "order": 7,
-        "sourceStartUTC": "2027-01-16T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "alden-coria",
-        "f2Id": "michael-aljarouj"
+        "f1Id": "geoff-neal",
+        "f2Id": "chris-curtis"
       },
       {
         "f1": "Diego Ferreira",
         "f2": "MarQuel Mederos",
         "sourceFightId": "401936037",
         "weightClass": "Lightweight",
-        "bout": "prelim",
-        "order": 8,
-        "sourceStartUTC": "2027-01-16T22:00Z",
+        "bout": "maincard",
+        "order": 4,
+        "sourceStartUTC": "2027-01-17T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true
       },
@@ -130,26 +80,13 @@
         "f2": "Piero Guaylupo",
         "sourceFightId": "401936038",
         "weightClass": "Lightweight",
-        "bout": "prelim",
-        "order": 9,
-        "sourceStartUTC": "2027-01-16T22:00Z",
+        "bout": "maincard",
+        "order": 5,
+        "sourceStartUTC": "2027-01-17T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "magomed-zaynukov",
         "f2Id": "piero-guaylupo"
-      },
-      {
-        "f1": "John Garza",
-        "f2": "Toshiomi Kazama",
-        "sourceFightId": "401936039",
-        "weightClass": "Bantamweight",
-        "bout": "prelim",
-        "order": 10,
-        "sourceStartUTC": "2027-01-16T22:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "john-garza",
-        "f2Id": "toshiomi-kazama"
       },
       {
         "f1": "Steven Asplund",
@@ -157,7 +94,7 @@
         "sourceFightId": "401936040",
         "weightClass": "Heavyweight",
         "bout": "prelim",
-        "order": 11,
+        "order": 6,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
@@ -165,32 +102,85 @@
         "f2Id": "gokhan-saricam"
       },
       {
+        "f1": "Gilbert Urbina",
+        "f2": "Robert Valentin",
+        "sourceFightId": "401936035",
+        "weightClass": "Middleweight",
+        "bout": "prelim",
+        "order": 7,
+        "sourceStartUTC": "2027-01-16T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true
+      },
+      {
+        "f1": "Ryan Spann",
+        "f2": "Louie Sutherland",
+        "sourceFightId": "401936034",
+        "weightClass": "Heavyweight",
+        "bout": "prelim",
+        "order": 8,
+        "sourceStartUTC": "2027-01-16T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "ryan-spann",
+        "f2Id": "louie-sutherland"
+      },
+      {
+        "f1": "Alden Coria",
+        "f2": "Michael Aljarouj",
+        "sourceFightId": "401936036",
+        "weightClass": "Flyweight",
+        "bout": "prelim",
+        "order": 9,
+        "sourceStartUTC": "2027-01-16T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "alden-coria",
+        "f2Id": "michael-aljarouj"
+      },
+      {
+        "f1": "Kennedy Nzechukwu",
+        "f2": "Elisha Ellison",
+        "sourceFightId": "401932035",
+        "weightClass": "Heavyweight",
+        "bout": "prelim",
+        "order": 10,
+        "sourceStartUTC": "2027-01-16T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "kennedy-nzechukwu",
+        "f2Id": "elisha-ellison"
+      },
+      {
         "f1": "Sam Hughes",
         "f2": "Karolina Kowalkiewicz",
         "sourceFightId": "401936041",
         "weightClass": "W Strawweight",
         "bout": "prelim",
-        "order": 12,
+        "order": 11,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "sam-hughes",
         "f2Id": "karolina-kowalkiewicz"
+      },
+      {
+        "f1": "John Garza",
+        "f2": "Toshiomi Kazama",
+        "sourceFightId": "401936039",
+        "weightClass": "Bantamweight",
+        "bout": "prelim",
+        "order": 12,
+        "sourceStartUTC": "2027-01-16T22:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "john-garza",
+        "f2Id": "toshiomi-kazama"
       }
     ],
-    "cardCheckedAt": "2026-12-25T18:26:29.688Z",
+    "cardCheckedAt": "2026-12-26T17:27:13.107Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-11-27T00:44:42.139Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-11-28T19:40:11.313Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -382,6 +372,17 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-26T17:27:13.107Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos",
+          "Gilbert Urbina vs. Robert Valentin"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -393,7 +394,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-25T18:26:29.688Z",
+    "scheduleCheckedAt": "2026-12-26T17:27:13.107Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -566,7 +567,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-25T18:26:29.769Z",
+    "cardCheckedAt": "2026-12-26T17:27:13.232Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -656,6 +657,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-26T17:27:13.232Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -667,7 +676,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-25T18:26:29.769Z",
+    "scheduleCheckedAt": "2026-12-26T17:27:13.232Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -803,7 +812,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-25T18:26:29.825Z",
+    "cardCheckedAt": "2026-12-26T17:27:13.297Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -827,7 +836,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-25T18:26:29.825Z",
+    "scheduleCheckedAt": "2026-12-26T17:27:13.297Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }
