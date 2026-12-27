@@ -73,7 +73,9 @@
         "order": 4,
         "sourceStartUTC": "2027-01-17T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "diego-ferreira",
+        "f2Id": "marquel-mederos"
       },
       {
         "f1": "Magomed Zaynukov",
@@ -110,7 +112,9 @@
         "order": 7,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "gilbert-urbina",
+        "f2Id": "robert-valentin"
       },
       {
         "f1": "Ryan Spann",
@@ -186,10 +190,12 @@
         "order": 13,
         "sourceStartUTC": "2027-01-16T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "jackson-mcvey",
+        "f2Id": "douglas-da-lapa"
       }
     ],
-    "cardCheckedAt": "2026-12-27T17:52:47.949Z",
+    "cardCheckedAt": "2026-12-27T22:25:41.429Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -407,7 +413,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-27T17:52:47.949Z",
+    "scheduleCheckedAt": "2026-12-27T22:25:41.429Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -473,7 +479,9 @@
         "order": 3,
         "sourceStartUTC": "2027-01-24T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "curtis-blaydes",
+        "f2Id": "tyrell-fortune"
       },
       {
         "f1": "Azamat Bekoev",
@@ -562,7 +570,9 @@
         "order": 10,
         "sourceStartUTC": "2027-01-23T22:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "ty-miller",
+        "f2Id": "christopher-alvidrez"
       },
       {
         "f1": "Smilla Sundell",
@@ -591,7 +601,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-27T17:52:48.098Z",
+    "cardCheckedAt": "2026-12-27T22:25:41.554Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -709,7 +719,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-27T17:52:48.098Z",
+    "scheduleCheckedAt": "2026-12-27T22:25:41.554Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -845,7 +855,7 @@
         "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-27T17:52:48.175Z",
+    "cardCheckedAt": "2026-12-27T22:25:41.629Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -869,7 +879,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-27T17:52:48.175Z",
+    "scheduleCheckedAt": "2026-12-27T22:25:41.629Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }
