@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T17:25:27.532Z",
+  "checkedAt": "2026-12-27T17:51:02.225Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -227,20 +227,20 @@
       "slug": "marlon-vera"
     },
     {
-      "name": "Deiveson Figueiredo",
-      "rank": "12",
-      "div": "Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
-      "sourceSlug": "deiveson-figueiredo",
-      "slug": "deiveson-figueiredo"
-    },
-    {
       "name": "Marcus McGhee",
       "rank": "12",
       "div": "Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
       "sourceSlug": "marcus-mcghee",
       "slug": "marcus-mcghee"
+    },
+    {
+      "name": "Deiveson Figueiredo",
+      "rank": "12",
+      "div": "Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
+      "sourceSlug": "deiveson-figueiredo",
+      "slug": "deiveson-figueiredo"
     },
     {
       "name": "Raoni Barcelos",
@@ -411,20 +411,20 @@
       "slug": "arman-tsarukyan"
     },
     {
-      "name": "Charles Oliveira",
-      "rank": "3",
-      "div": "Lightweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/charles-oliveira",
-      "sourceSlug": "charles-oliveira",
-      "slug": "charles-oliveira"
-    },
-    {
       "name": "Diego Lopes",
-      "rank": "4",
+      "rank": "3",
       "div": "Lightweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/diego-lopes",
       "sourceSlug": "diego-lopes",
       "slug": "diego-lopes"
+    },
+    {
+      "name": "Charles Oliveira",
+      "rank": "4",
+      "div": "Lightweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/charles-oliveira",
+      "sourceSlug": "charles-oliveira",
+      "slug": "charles-oliveira"
     },
     {
       "name": "Paddy Pimblett",
