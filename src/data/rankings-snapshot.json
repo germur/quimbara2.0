@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:24:03.265Z",
+  "checkedAt": "2026-12-28T22:02:15.623Z",
   "source": "https://www.ufc.com/rankings",
   "entries": [
     {
@@ -227,20 +227,20 @@
       "slug": "marlon-vera"
     },
     {
-      "name": "Marcus McGhee",
-      "rank": "12",
-      "div": "Bantamweight",
-      "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
-      "sourceSlug": "marcus-mcghee",
-      "slug": "marcus-mcghee"
-    },
-    {
       "name": "Deiveson Figueiredo",
       "rank": "12",
       "div": "Bantamweight",
       "ufcProfileUrl": "https://www.ufc.com/athlete/deiveson-figueiredo",
       "sourceSlug": "deiveson-figueiredo",
       "slug": "deiveson-figueiredo"
+    },
+    {
+      "name": "Marcus McGhee",
+      "rank": "12",
+      "div": "Bantamweight",
+      "ufcProfileUrl": "https://www.ufc.com/athlete/marcus-mcghee",
+      "sourceSlug": "marcus-mcghee",
+      "slug": "marcus-mcghee"
     },
     {
       "name": "Raoni Barcelos",
