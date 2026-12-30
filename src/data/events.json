@@ -189,19 +189,9 @@
         "segmentInferred": true
       }
     ],
-    "cardCheckedAt": "2026-12-28T22:04:01.862Z",
+    "cardCheckedAt": "2026-12-30T23:18:50.362Z",
     "cardSource": "ESPN",
     "cardHistory": [
-      {
-        "checkedAt": "2026-12-01T01:18:13.282Z",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-        "added": [
-          "Diego Ferreira vs. MarQuel Mederos"
-        ],
-        "removed": [
-          "Carlos Diego Ferreira vs. MarQuel Mederos"
-        ]
-      },
       {
         "checkedAt": "2026-12-02T10:18:21.690Z",
         "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
@@ -398,6 +388,18 @@
         "removed": [
           "Carlos Diego Ferreira vs. MarQuel Mederos"
         ]
+      },
+      {
+        "checkedAt": "2026-12-30T23:18:50.362Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
+        "added": [
+          "Diego Ferreira vs. MarQuel Mederos",
+          "Gilbert Urbina vs. Robert Valentin",
+          "Jackson McVey vs. Douglas da Lapa"
+        ],
+        "removed": [
+          "Carlos Diego Ferreira vs. MarQuel Mederos"
+        ]
       }
     ],
     "espnEventId": "600062421",
@@ -409,7 +411,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-16T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116",
-    "scheduleCheckedAt": "2026-12-28T22:04:01.862Z",
+    "scheduleCheckedAt": "2026-12-30T23:18:50.362Z",
     "cardSupplement": null,
     "bg": "#FFD600",
     "color": "#111"
@@ -475,7 +477,9 @@
         "order": 3,
         "sourceStartUTC": "2027-01-24T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true
+        "segmentInferred": true,
+        "f1Id": "curtis-blaydes",
+        "f2Id": "tyrell-fortune"
       },
       {
         "f1": "Azamat Bekoev",
@@ -593,7 +597,7 @@
         "f2Id": "felipe-franco"
       }
     ],
-    "cardCheckedAt": "2026-12-28T22:04:01.933Z",
+    "cardCheckedAt": "2026-12-30T23:18:50.467Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -709,6 +713,14 @@
           "Ty Miller vs. Christopher Alvidrez"
         ],
         "removed": []
+      },
+      {
+        "checkedAt": "2026-12-30T23:18:50.467Z",
+        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
+        "added": [
+          "Ty Miller vs. Christopher Alvidrez"
+        ],
+        "removed": []
       }
     ],
     "espnEventId": "600062900",
@@ -720,7 +732,7 @@
     "country": "USA",
     "programmingStartUTC": "2027-01-23T22:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270123",
-    "scheduleCheckedAt": "2026-12-28T22:04:01.933Z",
+    "scheduleCheckedAt": "2026-12-30T23:18:50.467Z",
     "cardSupplement": null,
     "bg": "#E53935",
     "color": "#fff"
@@ -745,7 +757,7 @@
         "weightClass": "Flyweight",
         "bout": "Main Event",
         "order": 0,
-        "sourceStartUTC": "2027-01-31T02:00Z",
+        "sourceStartUTC": "2027-01-31T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "joshua-van",
@@ -758,7 +770,7 @@
         "weightClass": "Welterweight",
         "bout": "maincard",
         "order": 1,
-        "sourceStartUTC": "2027-01-31T02:00Z",
+        "sourceStartUTC": "2027-01-31T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "carlos-prates",
@@ -771,7 +783,7 @@
         "weightClass": "Heavyweight",
         "bout": "maincard",
         "order": 2,
-        "sourceStartUTC": "2027-01-31T02:00Z",
+        "sourceStartUTC": "2027-01-31T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "gable-steveson",
@@ -784,7 +796,7 @@
         "weightClass": "Lightweight",
         "bout": "maincard",
         "order": 3,
-        "sourceStartUTC": "2027-01-31T02:00Z",
+        "sourceStartUTC": "2027-01-31T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "lance-gibson-jr",
@@ -797,7 +809,7 @@
         "weightClass": "Middleweight",
         "bout": "maincard",
         "order": 4,
-        "sourceStartUTC": "2027-01-31T02:00Z",
+        "sourceStartUTC": "2027-01-31T01:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "marc-andre-barriault",
@@ -808,9 +820,9 @@
         "f2": "Louis Lee Scott",
         "sourceFightId": "401930623",
         "weightClass": "Bantamweight",
-        "bout": "prelim",
+        "bout": "maincard",
         "order": 5,
-        "sourceStartUTC": "2027-01-31T00:00Z",
+        "sourceStartUTC": "2027-01-30T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "serhiy-sidey",
@@ -821,13 +833,26 @@
         "f2": "Cam Nelson",
         "sourceFightId": "401936141",
         "weightClass": "Welterweight",
-        "bout": "prelim",
+        "bout": "maincard",
         "order": 6,
-        "sourceStartUTC": "2027-01-31T00:00Z",
+        "sourceStartUTC": "2027-01-30T23:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "sean-clancy-jr",
         "f2Id": "cam-nelson"
+      },
+      {
+        "f1": "Julien Leblanc",
+        "f2": "Vlasto Čepo",
+        "sourceFightId": "401936460",
+        "weightClass": "Middleweight",
+        "bout": "maincard",
+        "order": 7,
+        "sourceStartUTC": "2027-01-30T23:00Z",
+        "sourceStatus": "STATUS_SCHEDULED",
+        "segmentInferred": true,
+        "f1Id": "julien-leblanc",
+        "f2Id": "vlasto-cepo"
       },
       {
         "f1": "Tanner Boser",
@@ -835,28 +860,15 @@
         "sourceFightId": "401936459",
         "weightClass": "Heavyweight",
         "bout": "prelim",
-        "order": 7,
-        "sourceStartUTC": "2027-01-31T00:00Z",
+        "order": 8,
+        "sourceStartUTC": "2027-01-30T21:00Z",
         "sourceStatus": "STATUS_SCHEDULED",
         "segmentInferred": true,
         "f1Id": "tanner-boser",
         "f2Id": "jose-montanha"
-      },
-      {
-        "f1": "Julien Leblanc",
-        "f2": "Vlasto Čepo",
-        "sourceFightId": "401936460",
-        "weightClass": "Middleweight",
-        "bout": "prelim",
-        "order": 8,
-        "sourceStartUTC": "2027-01-31T00:00Z",
-        "sourceStatus": "STATUS_SCHEDULED",
-        "segmentInferred": true,
-        "f1Id": "julien-leblanc",
-        "f2Id": "vlasto-cepo"
       }
     ],
-    "cardCheckedAt": "2026-12-28T22:04:02.010Z",
+    "cardCheckedAt": "2026-12-30T23:18:50.618Z",
     "cardSource": "ESPN",
     "cardHistory": [
       {
@@ -880,7 +892,7 @@
     "country": "Canada",
     "programmingStartUTC": "2027-01-30T21:00Z",
     "scheduleSourceUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270130",
-    "scheduleCheckedAt": "2026-12-28T22:04:02.010Z",
+    "scheduleCheckedAt": "2026-12-30T23:18:50.618Z",
     "bg": "#7B1FA2",
     "color": "#fff"
   }
