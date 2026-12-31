@@ -1,6 +1,6 @@
 {
   "event-details": {
-    "lastAttempt": "2026-12-30T23:18:51.420Z",
+    "lastAttempt": "2026-12-31T19:37:17.625Z",
     "ok": true,
     "detail": {
       "updated": 7,
@@ -8,102 +8,102 @@
       "partial": [],
       "deferred": []
     },
-    "lastSuccessfulFetch": "2026-12-30T23:18:51.420Z"
+    "lastSuccessfulFetch": "2026-12-31T19:37:17.625Z"
   },
   "Events": {
-    "lastAttempt": "2026-12-30T23:16:40.927Z",
+    "lastAttempt": "2026-12-31T19:35:23.116Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-30T23:16:40.926Z"
+      "completedAt": "2026-12-31T19:35:23.116Z"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:16:40.927Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:23.116Z"
   },
   "Fight Cards": {
-    "lastAttempt": "2026-12-30T23:16:48.653Z",
+    "lastAttempt": "2026-12-31T19:35:29.768Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-30T23:16:48.653Z"
+      "completedAt": "2026-12-31T19:35:29.768Z"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:16:48.653Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:29.768Z"
   },
   "Fighters": {
-    "lastAttempt": "2026-12-30T23:17:03.517Z",
+    "lastAttempt": "2026-12-31T19:35:31.691Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-30T23:17:03.517Z"
+      "completedAt": "2026-12-31T19:35:31.691Z"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:17:03.517Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:31.691Z"
   },
   "Results": {
-    "lastAttempt": "2026-12-30T23:17:02.675Z",
+    "lastAttempt": "2026-12-31T19:35:30.701Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-30T23:17:02.674Z",
+      "completedAt": "2026-12-31T19:35:30.701Z",
       "count": 4,
       "sourceUrl": "https://www.sherdog.com/events/UFC-335-Oliveira-vs-Lopes-114294"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:17:02.675Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:30.701Z"
   },
   "Event Photos": {
-    "lastAttempt": "2026-12-30T23:17:03.816Z",
+    "lastAttempt": "2026-12-31T19:35:31.919Z",
     "ok": true,
     "detail": {
-      "completedAt": "2026-12-30T23:17:03.816Z"
+      "completedAt": "2026-12-31T19:35:31.919Z"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:17:03.816Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:31.919Z"
   },
   "rankings": {
-    "lastAttempt": "2026-12-30T23:17:04.448Z",
+    "lastAttempt": "2026-12-31T19:35:32.544Z",
     "ok": true,
     "detail": {
       "sourceEntries": 176,
       "assigned": 174,
       "divisions": 11
     },
-    "lastSuccessfulFetch": "2026-12-30T23:17:04.448Z"
+    "lastSuccessfulFetch": "2026-12-31T19:35:32.544Z"
   },
   "fight-history": {
-    "lastAttempt": "2026-12-30T23:21:25.115Z",
+    "lastAttempt": "2026-12-31T19:38:06.566Z",
     "ok": true,
     "detail": {
-      "updated": 45,
+      "updated": 97,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-30T23:21:25.115Z"
+    "lastSuccessfulFetch": "2026-12-31T19:38:06.566Z"
   },
   "images": {
-    "lastAttempt": "2026-12-30T23:21:28.518Z",
+    "lastAttempt": "2026-12-31T19:38:08.649Z",
     "ok": true,
     "detail": {
-      "attempted": 9,
+      "attempted": 0,
       "downloaded": 0,
       "failed": 0,
-      "unavailable": 9,
+      "unavailable": 0,
       "pendingRetries": 10,
       "directoryProfiles": 3241,
       "remaining": 2086
     },
-    "lastSuccessfulFetch": "2026-12-30T23:21:28.518Z"
+    "lastSuccessfulFetch": "2026-12-31T19:38:08.649Z"
   },
   "records": {
-    "lastAttempt": "2026-12-30T23:18:49.675Z",
+    "lastAttempt": "2026-12-31T19:37:16.564Z",
     "ok": true,
     "detail": {
       "attempted": 100,
-      "updated": 99,
-      "unavailable": 1,
+      "updated": 100,
+      "unavailable": 0,
       "errors": 0
     },
-    "lastSuccessfulFetch": "2026-12-30T23:18:49.675Z"
+    "lastSuccessfulFetch": "2026-12-31T19:37:16.564Z"
   },
   "event-programs": {
-    "lastAttempt": "2026-12-30T23:18:51.570Z",
+    "lastAttempt": "2026-12-31T19:37:17.749Z",
     "ok": true,
     "detail": {
-      "checkedAt": "2026-12-30T23:18:51.566Z",
+      "checkedAt": "2026-12-31T19:37:17.745Z",
       "matched": 6,
       "sourceUrl": "https://www.ufc.com/events"
     },
-    "lastSuccessfulFetch": "2026-12-30T23:18:51.570Z"
+    "lastSuccessfulFetch": "2026-12-31T19:37:17.749Z"
   }
 }
